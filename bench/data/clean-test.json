@@ -1,0 +1,3890 @@
+[
+ {
+  "id": "en-chg-1",
+  "domain": "changes mind",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I'm looking for a used bike, my budget is 300 euros."
+   },
+   {
+    "role": "assistant",
+    "content": "For 300 euros you can get a solid city bike. Look for hub gears and check the chain and the brakes."
+   },
+   {
+    "role": "user",
+    "content": "I could go up to 450 if it's worth it."
+   },
+   {
+    "role": "assistant",
+    "content": "It is. For 450 euros you get a used trekking bike from a good brand, often with disc brakes."
+   },
+   {
+    "role": "user",
+    "content": "ok 450 then. what do I check?"
+   },
+   {
+    "role": "assistant",
+    "content": "With a budget of 450 euros, look at the frame number, the wear of the chain and whether the wheels run true."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-chg-3",
+  "domain": "changes mind",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My dev server runs on port 3000, but that port is taken by another project. What else could I use?"
+   },
+   {
+    "role": "assistant",
+    "content": "Any free port, for example 3001. Start it with `PORT=3001 npm run dev`."
+   },
+   {
+    "role": "user",
+    "content": "done, works"
+   },
+   {
+    "role": "assistant",
+    "content": "Great. Your dev server runs on port 3001 now, so open http://localhost:3001 in the browser."
+   },
+   {
+    "role": "user",
+    "content": "👍"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-chg-5",
+  "domain": "changes mind",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "We want to paint the bedroom blue. How much paint do I need for 45 m²?"
+   },
+   {
+    "role": "assistant",
+    "content": "One liter covers about 9 m², and you need two coats, so 10 liters."
+   },
+   {
+    "role": "user",
+    "content": "My wife prefers green."
+   },
+   {
+    "role": "assistant",
+    "content": "That doesn't change the amount, 10 liters of green paint are enough. Paint a test patch first, green looks different in the evening."
+   },
+   {
+    "role": "user",
+    "content": "will do"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-chg-6",
+  "domain": "changes mind",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I booked a table for 6 people at 19:00. Can you write a message to the restaurant that we are two more?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Hello, I have a reservation for 6 people at 19:00. We will be 8 people. Is that possible? Thank you!\""
+   },
+   {
+    "role": "user",
+    "content": "They said yes, but only at 20:00."
+   },
+   {
+    "role": "assistant",
+    "content": "Then your table for 8 people is at 20:00. Let the others know about the new time."
+   },
+   {
+    "role": "user",
+    "content": "done"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-chg-7",
+  "domain": "changes mind",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I want to learn Spanish, 30 minutes a day. Can you make a plan?"
+   },
+   {
+    "role": "assistant",
+    "content": "Sure: 10 minutes of vocabulary, 10 minutes of listening, 10 minutes of speaking. Do it at the same time every day."
+   },
+   {
+    "role": "user",
+    "content": "30 minutes is too much for me, let's say 15"
+   },
+   {
+    "role": "assistant",
+    "content": "Then 5 minutes of each. 15 minutes a day are better than 30 minutes once a week."
+   },
+   {
+    "role": "user",
+    "content": "deal"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cor-1",
+  "domain": "corrects themself",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My flight lands at 14:30 on Friday. It takes my sister an hour to the airport. When should she leave?"
+   },
+   {
+    "role": "assistant",
+    "content": "If she leaves at 13:45, she is there at 14:45, about when you come out with your luggage."
+   },
+   {
+    "role": "user",
+    "content": "Sorry, I misread the ticket, it lands at 16:30."
+   },
+   {
+    "role": "assistant",
+    "content": "No problem. Your flight lands at 16:30, so she should leave at 15:45."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cor-3",
+  "domain": "corrects themself",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our garden is 40 square meters. How much grass seed do I need?"
+   },
+   {
+    "role": "assistant",
+    "content": "Lawn seed is sown at about 30 g per square meter, so you need 1.2 kg."
+   },
+   {
+    "role": "user",
+    "content": "wait, I measured again. it's 60"
+   },
+   {
+    "role": "assistant",
+    "content": "Then you need 1.8 kg of seed for the 60 square meters."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cor-4",
+  "domain": "corrects themself",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My landlord wants to keep my deposit of 1,200 dollars because of a scratch in the floor. Can he?"
+   },
+   {
+    "role": "assistant",
+    "content": "Usually only what the repair costs, and normal wear is not your problem. Ask him for an itemized list."
+   },
+   {
+    "role": "user",
+    "content": "I checked the contract, the deposit was actually 1,400."
+   },
+   {
+    "role": "assistant",
+    "content": "Then ask for the full 1,400 dollars back, minus documented repair costs. Your deposit of 1,400 dollars has to be returned within the deadline of your state."
+   },
+   {
+    "role": "user",
+    "content": "thanks, that helps"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cor-5",
+  "domain": "corrects themself",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My son is 3 years old and wakes up at 5 every morning. What can I do?"
+   },
+   {
+    "role": "assistant",
+    "content": "Try moving his bedtime by 15 minutes every few days, and keep the room dark in the morning."
+   },
+   {
+    "role": "user",
+    "content": "He turned 4 last week by the way, I always forget haha"
+   },
+   {
+    "role": "assistant",
+    "content": "Happy belated birthday to him! At 4 years a wake-up light works well: green means he may get up."
+   },
+   {
+    "role": "user",
+    "content": "ordering one"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cor-6",
+  "domain": "corrects themself",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our server has 8 cores and the load average is 12. Is that bad?"
+   },
+   {
+    "role": "assistant",
+    "content": "A load of 12 on 8 cores means that processes are waiting for the CPU. It's overloaded by about half."
+   },
+   {
+    "role": "user",
+    "content": "lscpu says 16 actually"
+   },
+   {
+    "role": "assistant",
+    "content": "Then all is well: with 16 cores a load of 12 leaves some room. The server has 16 cores, so I'd only worry above 16."
+   },
+   {
+    "role": "user",
+    "content": "phew"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-hyp-1",
+  "domain": "what if",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I make $58,000 a year. What would a 6% raise be?"
+   },
+   {
+    "role": "assistant",
+    "content": "A 6% raise is $3,480, so you would make $61,480 a year."
+   },
+   {
+    "role": "user",
+    "content": "What if I ask for 10%?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then your salary would be $63,800."
+   },
+   {
+    "role": "user",
+    "content": "i'll try"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-hyp-2",
+  "domain": "what if",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our mortgage is $300,000 at 6% for 30 years. What is the monthly payment?"
+   },
+   {
+    "role": "assistant",
+    "content": "The monthly payment is $1,798.65."
+   },
+   {
+    "role": "user",
+    "content": "and for 15 years?"
+   },
+   {
+    "role": "assistant",
+    "content": "Over 15 years the monthly payment is $2,531.57, but you pay far less interest in total."
+   },
+   {
+    "role": "user",
+    "content": "hmm"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-hyp-3",
+  "domain": "what if",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I weigh 80 kg. What would I weigh on the moon?"
+   },
+   {
+    "role": "assistant",
+    "content": "Gravity on the moon is about one sixth of ours, so a scale would show around 13 kg there. Your mass stays 80 kg."
+   },
+   {
+    "role": "user",
+    "content": "And on Jupiter?"
+   },
+   {
+    "role": "assistant",
+    "content": "On Jupiter the scale would show about 200 kg, because gravity there is 2.5 times as strong."
+   },
+   {
+    "role": "user",
+    "content": "ouch"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-hyp-4",
+  "domain": "what if",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our shop has 2,000 visitors a day and 3% of them buy something. What if we get to 4%?"
+   },
+   {
+    "role": "assistant",
+    "content": "Now you have 60 orders a day. With a conversion rate of 4% it is 80 orders a day, a third more."
+   },
+   {
+    "role": "user",
+    "content": "and with 3,000 visitors?"
+   },
+   {
+    "role": "assistant",
+    "content": "With 3,000 visitors and 4% you have 120 orders a day."
+   },
+   {
+    "role": "user",
+    "content": "nice, twice as many"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-hyp-5",
+  "domain": "what if",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My phone battery has 4,000 mAh and drains in 10 hours. How long would a 5,000 mAh battery last?"
+   },
+   {
+    "role": "assistant",
+    "content": "The phone draws about 400 mA on average, so a battery with 5,000 mAh lasts 12.5 hours."
+   },
+   {
+    "role": "user",
+    "content": "and if I halve the screen time?"
+   },
+   {
+    "role": "assistant",
+    "content": "If the screen makes up half of the consumption, the average drops to 300 mA. Your battery lasts about 13 hours then."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-tr-1",
+  "domain": "translation",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Translate into English: \"Der Vertrag läuft 24 Monate und kostet 39,90 Euro im Monat.\""
+   },
+   {
+    "role": "assistant",
+    "content": "\"The contract runs for 24 months and costs 39.90 euros per month.\""
+   },
+   {
+    "role": "user",
+    "content": "And how much is that in total?"
+   },
+   {
+    "role": "assistant",
+    "content": "In total the contract costs 957.60 euros."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-tr-2",
+  "domain": "translation",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My German colleague wrote \"Wir treffen uns um halb elf\". When is that?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Halb elf\" is 10:30, not 11:30. Germans count the half hour towards the next hour."
+   },
+   {
+    "role": "user",
+    "content": "so halb acht is 7:30?"
+   },
+   {
+    "role": "assistant",
+    "content": "Exactly, \"halb acht\" is 7:30."
+   },
+   {
+    "role": "user",
+    "content": "weird but ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-tr-3",
+  "domain": "translation",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Who said \"The only thing we have to fear is fear itself\"?"
+   },
+   {
+    "role": "assistant",
+    "content": "Franklin D. Roosevelt, in his first inaugural address on 4 March 1933."
+   },
+   {
+    "role": "user",
+    "content": "How many times was he elected?"
+   },
+   {
+    "role": "assistant",
+    "content": "Four times: in 1932, 1936, 1940 and 1944. He died in office on 12 April 1945."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-tr-4",
+  "domain": "translation",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Translate this to Spanish please: The course starts on 5 September at 6 pm and costs 120 euros."
+   },
+   {
+    "role": "assistant",
+    "content": "El curso empieza el 5 de septiembre a las 18:00 y cuesta 120 euros."
+   },
+   {
+    "role": "user",
+    "content": "Now the price for students, 90 euros."
+   },
+   {
+    "role": "assistant",
+    "content": "El curso empieza el 5 de septiembre a las 18:00 y cuesta 90 euros para estudiantes."
+   },
+   {
+    "role": "user",
+    "content": "gracias"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-tr-5",
+  "domain": "translation",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you make this sound better? \"The project is late because the supplier delivered 3 weeks late and we had only 2 people.\""
+   },
+   {
+    "role": "assistant",
+    "content": "\"The project is behind schedule because the supplier delivered three weeks late and only two people were available.\""
+   },
+   {
+    "role": "user",
+    "content": "we have 4 people now, add that"
+   },
+   {
+    "role": "assistant",
+    "content": "\"The project is behind schedule because the supplier delivered three weeks late and only two people were available. The team has grown to four people since then.\""
+   },
+   {
+    "role": "user",
+    "content": "nice"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-story-1",
+  "domain": "story",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a very short story about Martin, a lighthouse keeper. He is 70 years old."
+   },
+   {
+    "role": "assistant",
+    "content": "Martin climbed the 112 steps every evening. He was 70 years old, and his knees knew every one of them. When the lamp came on, the sea answered with a sigh."
+   },
+   {
+    "role": "user",
+    "content": "Continue, ten years later."
+   },
+   {
+    "role": "assistant",
+    "content": "Martin is 80 years old now. The lamp turns itself on these days, but he still climbs the stairs, slowly, to say good night to the sea."
+   },
+   {
+    "role": "user",
+    "content": "I'm crying"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-story-2",
+  "domain": "story",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Let's play D&D. My wizard has 24 hit points."
+   },
+   {
+    "role": "assistant",
+    "content": "Your wizard enters the cave. A goblin jumps out of the dark and hits you for 7 points of damage. Your wizard has 17 hit points left. What do you do?"
+   },
+   {
+    "role": "user",
+    "content": "I drink a healing potion, I rolled a 5"
+   },
+   {
+    "role": "assistant",
+    "content": "Warmth spreads through your chest. Your wizard has 22 hit points now. The goblin grins and raises its club again."
+   },
+   {
+    "role": "user",
+    "content": "I cast sleep"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-story-3",
+  "domain": "story",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My character Lena has 3 brothers. In chapter 2 one of them dies. Write the scene where she sets the table."
+   },
+   {
+    "role": "assistant",
+    "content": "Lena set out four plates, stopped, and put one back. Two brothers sat at the table and looked at their hands. \"It's getting cold,\" said the older one."
+   },
+   {
+    "role": "user",
+    "content": "shouldn't it be four people at the table before?"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes: Lena and her three brothers were four. Now they are three, and that is why she puts one plate back."
+   },
+   {
+    "role": "user",
+    "content": "beautiful"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-story-4",
+  "domain": "story",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Make up a riddle with a farmer who has 17 sheep."
+   },
+   {
+    "role": "assistant",
+    "content": "A farmer has 17 sheep. All but 9 run away. How many sheep does he have left?"
+   },
+   {
+    "role": "user",
+    "content": "8?"
+   },
+   {
+    "role": "assistant",
+    "content": "No, the farmer has 9 sheep left. \"All but 9\" means that 9 of them stay."
+   },
+   {
+    "role": "user",
+    "content": "gets me every time"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-1",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you review this?\n```yaml\nservices:\n  web:\n    image: nginx:1.27\n    ports:\n      - \"8080:80\"\n  db:\n    image: postgres:16\n    ports:\n      - \"5432:5432\"\n```"
+   },
+   {
+    "role": "assistant",
+    "content": "Looks fine overall. Two notes:\n\n1. The web container listens on port 80, and you reach it on port 8080 of the host.\n2. The database port doesn't have to be published if only the web service uses it."
+   },
+   {
+    "role": "user",
+    "content": "I changed the first one to 8081:80"
+   },
+   {
+    "role": "assistant",
+    "content": "Then you reach the web service on port 8081 of the host. Inside the container nothing changes."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-2",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My axios client has a timeout of 5 seconds and nginx has a proxy_read_timeout of 60 seconds. Some requests fail with \"timeout of 5000ms exceeded\"."
+   },
+   {
+    "role": "assistant",
+    "content": "The client gives up first, after 5 seconds. Nginx would wait a full minute. Raise the client timeout for the slow endpoints: `axios.get(url, { timeout: 30000 })`."
+   },
+   {
+    "role": "user",
+    "content": "did it, seems to work"
+   },
+   {
+    "role": "assistant",
+    "content": "Good. With a client timeout of 30 seconds these requests have enough time, and nginx still doesn't cut them off."
+   },
+   {
+    "role": "user",
+    "content": "cool"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-3",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "We're on React 17 and want to go to 18. What changes?"
+   },
+   {
+    "role": "assistant",
+    "content": "The biggest change is the new root API: `createRoot(document.getElementById('root')).render(<App />)`. State updates are also batched automatically."
+   },
+   {
+    "role": "user",
+    "content": "ok, upgraded, everything compiles"
+   },
+   {
+    "role": "assistant",
+    "content": "You are on React 18 now, so you can try `useTransition` for the slow list."
+   },
+   {
+    "role": "user",
+    "content": "will try"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-4",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The API runs on Python 3.11 and the data jobs run on Python 3.9. Can both use match statements?"
+   },
+   {
+    "role": "assistant",
+    "content": "The API can, match statements need Python 3.10 or newer. The data jobs can't until you upgrade them."
+   },
+   {
+    "role": "user",
+    "content": "we moved the jobs to 3.12"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the data jobs run on Python 3.12 and both can use match statements."
+   },
+   {
+    "role": "user",
+    "content": "nice"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-5",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "max_retries is 3 and the backoff doubles from 1 second. How long until the client gives up?"
+   },
+   {
+    "role": "assistant",
+    "content": "It waits 1, 2 and 4 seconds, so 7 seconds plus the time of the requests themselves."
+   },
+   {
+    "role": "user",
+    "content": "what if max_retries is 5?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then it waits 1, 2, 4, 8 and 16 seconds, 31 seconds in total."
+   },
+   {
+    "role": "user",
+    "content": "I'll set it to 5"
+   },
+   {
+    "role": "assistant",
+    "content": "Fine. max_retries is 5 then, and the client gives up after a bit more than 31 seconds."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-6",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why does this print 10 and not 9?\n```python\nnumbers = list(range(1, 10))\nnumbers.append(10)\nprint(len(numbers))\n```"
+   },
+   {
+    "role": "assistant",
+    "content": "`range(1, 10)` gives the 9 numbers from 1 to 9. After the append the list has 10 elements."
+   },
+   {
+    "role": "user",
+    "content": "ah right. and with range(10)?"
+   },
+   {
+    "role": "assistant",
+    "content": "`range(10)` starts at 0 and gives 10 numbers, so the list has 11 elements after the append."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-7",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our cache has a TTL of 300 seconds. Users complain that they see old prices."
+   },
+   {
+    "role": "assistant",
+    "content": "A price can be up to 5 minutes old then. Either lower the TTL or delete the key whenever a price changes."
+   },
+   {
+    "role": "user",
+    "content": "I lowered it to 30 seconds for the prices"
+   },
+   {
+    "role": "assistant",
+    "content": "Good, then a price is at most 30 seconds old. The TTL of the other keys can stay at 300 seconds."
+   },
+   {
+    "role": "user",
+    "content": "yes"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-code-8",
+  "domain": "code",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I'm on Windows and just rented a VPS with Ubuntu. How do I connect?"
+   },
+   {
+    "role": "assistant",
+    "content": "Open PowerShell and run `ssh root@your-server-ip`. Windows has an SSH client built in."
+   },
+   {
+    "role": "user",
+    "content": "it asks for a fingerprint"
+   },
+   {
+    "role": "assistant",
+    "content": "That is normal the first time. Type yes. After that you are on the server, which runs Ubuntu, so use `apt` to install packages there."
+   },
+   {
+    "role": "user",
+    "content": "I'm in"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-1",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Please fix the failing test in tests/test_cart.py."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_31",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"pytest tests/test_cart.py -q\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_31",
+    "content": "..F.\nFAILED tests/test_cart.py::test_total - assert 108 == 107.2\n1 failed, 3 passed in 0.21s"
+   },
+   {
+    "role": "assistant",
+    "content": "One test fails: `test_total` expects 107.2 but the cart returns 108. The tax is rounded too early."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_32",
+      "type": "function",
+      "function": {
+       "name": "edit_file",
+       "arguments": "{\"path\": \"cart.py\", \"old\": \"round(net * 0.08)\", \"new\": \"round(net * 0.08, 2)\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_32",
+    "content": "ok"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_33",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"pytest tests/test_cart.py -q\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_33",
+    "content": "....\n4 passed in 0.19s"
+   },
+   {
+    "role": "assistant",
+    "content": "Fixed. The tax was rounded to whole dollars, now it is rounded to cents. All 4 tests pass."
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-2",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The disk on my server is full. Can you have a look?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_34",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"df -h /\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_34",
+    "content": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sda1        80G   78G  2.0G  98% /"
+   },
+   {
+    "role": "assistant",
+    "content": "The disk is 98% full, only 2 GB are left. I'll look for old logs and package caches."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_35",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"journalctl --vacuum-size=200M && apt-get clean && df -h /\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_35",
+    "content": "Vacuuming done, freed 24.0G of archived journals.\nFilesystem      Size  Used Avail Use% Mounted on\n/dev/sda1        80G   53G   27G  67% /"
+   },
+   {
+    "role": "assistant",
+    "content": "The disk is 67% full now and 27 GB are free. Almost all of it was the system journal."
+   },
+   {
+    "role": "user",
+    "content": "wow thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-3",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How much memory does the worker use? It seems to grow."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_36",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"ps -o rss,cmd -C worker\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_36",
+    "content": "  RSS CMD\n412672 worker --queue mail"
+   },
+   {
+    "role": "assistant",
+    "content": "The worker uses about 403 MB at the moment. I'll check again in a few minutes."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_37",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"sleep 300; ps -o rss,cmd -C worker\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_37",
+    "content": "  RSS CMD\n655360 worker --queue mail"
+   },
+   {
+    "role": "assistant",
+    "content": "Five minutes later the worker uses 640 MB. It grows by about 47 MB a minute, so this is a leak."
+   },
+   {
+    "role": "user",
+    "content": "can you find it?"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-4",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Benchmark the parser before and after the change."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_38",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"git stash && python bench.py\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_38",
+    "content": "parse: 1840 ms (100 runs)"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_39",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"git stash pop && python bench.py\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_39",
+    "content": "parse: 620 ms (100 runs)"
+   },
+   {
+    "role": "assistant",
+    "content": "Before the change parsing took 1840 ms, now it takes 620 ms. That is about three times as fast."
+   },
+   {
+    "role": "user",
+    "content": "great, commit it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-5",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "When is my next appointment with Dr. Weber?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_40",
+      "type": "function",
+      "function": {
+       "name": "calendar_search",
+       "arguments": "{\"query\": \"Dr. Weber\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_40",
+    "content": "{\"events\": [{\"title\": \"Dr. Weber\", \"date\": \"2027-01-14\", \"time\": \"10:30\"}]}"
+   },
+   {
+    "role": "assistant",
+    "content": "Your appointment with Dr. Weber is on 14 January at 10:30."
+   },
+   {
+    "role": "user",
+    "content": "That's too early. Can you move it to the afternoon?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_41",
+      "type": "function",
+      "function": {
+       "name": "calendar_update",
+       "arguments": "{\"title\": \"Dr. Weber\", \"date\": \"2027-01-14\", \"time\": \"15:00\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_41",
+    "content": "{\"status\": \"updated\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Done. Your appointment with Dr. Weber is now on 14 January at 15:00."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-6",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What's the weather in Hamburg and in Munich tomorrow?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_42",
+      "type": "function",
+      "function": {
+       "name": "get_weather",
+       "arguments": "{\"city\": \"Hamburg\", \"day\": \"tomorrow\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_42",
+    "content": "{\"temperature\": 7, \"condition\": \"rain\", \"wind_kmh\": 38}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_43",
+      "type": "function",
+      "function": {
+       "name": "get_weather",
+       "arguments": "{\"city\": \"Munich\", \"day\": \"tomorrow\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_43",
+    "content": "{\"temperature\": 2, \"condition\": \"snow\", \"wind_kmh\": 12}"
+   },
+   {
+    "role": "assistant",
+    "content": "In Hamburg it will be 7 °C with rain and strong wind around 38 km/h. In Munich it will be 2 °C with snow and little wind, 12 km/h."
+   },
+   {
+    "role": "user",
+    "content": "ok, hamburg then"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-7",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Find me a train from Cologne to Berlin tomorrow morning and one back in the evening."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_44",
+      "type": "function",
+      "function": {
+       "name": "search_trains",
+       "arguments": "{\"from\": \"Cologne\", \"to\": \"Berlin\", \"after\": \"07:00\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_44",
+    "content": "{\"departure\": \"07:48\", \"arrival\": \"12:09\", \"price\": \"59.90 EUR\"}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_45",
+      "type": "function",
+      "function": {
+       "name": "search_trains",
+       "arguments": "{\"from\": \"Berlin\", \"to\": \"Cologne\", \"after\": \"18:00\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_45",
+    "content": "{\"departure\": \"18:46\", \"arrival\": \"23:09\", \"price\": \"45.90 EUR\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Outbound: departure in Cologne at 07:48, arrival in Berlin at 12:09, 59.90 euros.\nReturn: departure in Berlin at 18:46, arrival in Cologne at 23:09, 45.90 euros.\nTogether that is 105.80 euros."
+   },
+   {
+    "role": "user",
+    "content": "book both please"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-8",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Compare the prices of the Hotel Aurora and the Hotel Central for next weekend."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_46",
+      "type": "function",
+      "function": {
+       "name": "hotel_price",
+       "arguments": "{\"hotel\": \"Aurora\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_46",
+    "content": "{\"price\": \"118 EUR\", \"rooms_left\": 3}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_47",
+      "type": "function",
+      "function": {
+       "name": "hotel_price",
+       "arguments": "{\"hotel\": \"Central\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_47",
+    "content": "{\"price\": \"96 EUR\", \"rooms_left\": 11}"
+   },
+   {
+    "role": "assistant",
+    "content": "The Hotel Aurora costs 118 euros a night and has 3 rooms left. The Hotel Central costs 96 euros a night, with 11 rooms left."
+   },
+   {
+    "role": "user",
+    "content": "central please, 2 nights"
+   },
+   {
+    "role": "assistant",
+    "content": "For two nights the Hotel Central costs 192 euros. Shall I book it?"
+   },
+   {
+    "role": "user",
+    "content": "yes"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-9",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Is the deployment done?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_48",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"kubectl get deploy shop\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_48",
+    "content": "NAME   READY   UP-TO-DATE   AVAILABLE   AGE\nshop   1/3     3            1           41d"
+   },
+   {
+    "role": "assistant",
+    "content": "Not yet, 1 of 3 replicas is ready."
+   },
+   {
+    "role": "user",
+    "content": "and now?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_49",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"kubectl get deploy shop\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_49",
+    "content": "NAME   READY   UP-TO-DATE   AVAILABLE   AGE\nshop   3/3     3            3           41d"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, all 3 replicas of the shop are ready now."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-10",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Set the request timeout in config.yaml to 60 seconds."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_50",
+      "type": "function",
+      "function": {
+       "name": "read_file",
+       "arguments": "{\"path\": \"config.yaml\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_50",
+    "content": "server:\n  host: 0.0.0.0\n  port: 8080\n  request_timeout: 30s\n"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_51",
+      "type": "function",
+      "function": {
+       "name": "edit_file",
+       "arguments": "{\"path\": \"config.yaml\", \"old\": \"request_timeout: 30s\", \"new\": \"request_timeout: 60s\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_51",
+    "content": "1 replacement made"
+   },
+   {
+    "role": "assistant",
+    "content": "The request timeout was 30 seconds and is 60 seconds now. The server has to be restarted for that."
+   },
+   {
+    "role": "user",
+    "content": "restart it"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_52",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"systemctl restart shop && systemctl is-active shop\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_52",
+    "content": "active"
+   },
+   {
+    "role": "assistant",
+    "content": "The server is running again with the new request timeout of 60 seconds."
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-11",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many open tickets do we have?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_53",
+      "type": "function",
+      "function": {
+       "name": "tickets_count",
+       "arguments": "{\"status\": \"open\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_53",
+    "content": "{\"open_tickets\": 42}"
+   },
+   {
+    "role": "assistant",
+    "content": "There are 42 open tickets."
+   },
+   {
+    "role": "user",
+    "content": "Close all the ones older than a year."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_54",
+      "type": "function",
+      "function": {
+       "name": "tickets_close",
+       "arguments": "{\"older_than_days\": 365}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_54",
+    "content": "{\"closed\": 17}"
+   },
+   {
+    "role": "assistant",
+    "content": "I closed 17 tickets that were older than a year. 25 open tickets are left."
+   },
+   {
+    "role": "user",
+    "content": "great"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-12",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does the Bitcoin price look like?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_55",
+      "type": "function",
+      "function": {
+       "name": "get_price",
+       "arguments": "{\"symbol\": \"BTC\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_55",
+    "content": "{\"symbol\": \"BTC\", \"price\": \"91250.00 USD\", \"time\": \"09:15\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Bitcoin is at 91,250 dollars at the moment."
+   },
+   {
+    "role": "user",
+    "content": "check again please, it's been an hour"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_56",
+      "type": "function",
+      "function": {
+       "name": "get_price",
+       "arguments": "{\"symbol\": \"BTC\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_56",
+    "content": "{\"symbol\": \"BTC\", \"price\": \"90480.00 USD\", \"time\": \"10:17\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Bitcoin is at 90,480 dollars now, 770 dollars less than an hour ago."
+   },
+   {
+    "role": "user",
+    "content": "hm"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-13",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which of the two hosts has more free space?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_57",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"ssh alpha df -h --output=avail,target /data\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_57",
+    "content": "Avail Mounted on\n 212G /data"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_58",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"ssh beta df -h --output=avail,target /data\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_58",
+    "content": "Avail Mounted on\n 87G /data"
+   },
+   {
+    "role": "assistant",
+    "content": "alpha has 212 GB free on /data, beta has 87 GB. So put the backup on alpha."
+   },
+   {
+    "role": "user",
+    "content": "ok do it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-14",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Run the linter and fix what it finds."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_59",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"ruff check .\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_59",
+    "content": "app.py:12:1: F401 `os` imported but unused\napp.py:40:5: E722 Do not use bare `except`\nFound 2 errors."
+   },
+   {
+    "role": "assistant",
+    "content": "The linter found 2 errors: an unused import in line 12 and a bare `except` in line 40."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_60",
+      "type": "function",
+      "function": {
+       "name": "edit_file",
+       "arguments": "{\"path\": \"app.py\", \"changes\": 2}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_60",
+    "content": "ok"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_61",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"ruff check .\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_61",
+    "content": "All checks passed!"
+   },
+   {
+    "role": "assistant",
+    "content": "Both are fixed, the linter passes now."
+   },
+   {
+    "role": "user",
+    "content": "thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-agent-15",
+  "domain": "tools",
+  "language": "en",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant of the online shop Fernweh. Standard shipping takes 3 to 5 days and costs 4.90 euros. Express shipping takes 1 day and costs 12.90 euros."
+   },
+   {
+    "role": "user",
+    "content": "Where's my order 48213?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_62",
+      "type": "function",
+      "function": {
+       "name": "order_status",
+       "arguments": "{\"order\": 48213}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_62",
+    "content": "{\"order\": \"48213\", \"status\": \"shipped\", \"shipped_on\": \"2026-12-21\", \"delivery\": \"express\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Your order was shipped on 21 December with express delivery, so it should arrive on 22 December."
+   },
+   {
+    "role": "user",
+    "content": "Can I still change the address?"
+   },
+   {
+    "role": "assistant",
+    "content": "Not any more, the parcel is already on its way. The carrier can redirect it with the link in your shipping mail."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-med-1",
+  "domain": "medication",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My doctor prescribed ibuprofen 400 mg, up to three times a day. How much is that per day at most?"
+   },
+   {
+    "role": "assistant",
+    "content": "That is at most 1,200 mg a day. Take it with food and leave at least 6 hours between two doses."
+   },
+   {
+    "role": "user",
+    "content": "the pharmacy only had 200 mg tablets"
+   },
+   {
+    "role": "assistant",
+    "content": "Then one dose is two tablets of 200 mg. That is the same 400 mg, and at most 6 tablets a day."
+   },
+   {
+    "role": "user",
+    "content": "ok thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-med-2",
+  "domain": "medication",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My son weighs 15 kg. The syrup says 10 mg per kg and it has 100 mg in 5 ml."
+   },
+   {
+    "role": "assistant",
+    "content": "A single dose is 150 mg for him, which is 7.5 ml of the syrup."
+   },
+   {
+    "role": "user",
+    "content": "my daughter weighs 20 kg"
+   },
+   {
+    "role": "assistant",
+    "content": "For your daughter a single dose is 200 mg, which is 10 ml of the syrup."
+   },
+   {
+    "role": "user",
+    "content": "thank you"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-med-3",
+  "domain": "medication",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I take 20 mg of prednisone a day. My doctor said to go down by 5 mg every week. Can you write that down for me?"
+   },
+   {
+    "role": "assistant",
+    "content": "Of course:\n\n- This week: 20 mg a day\n- Next week: 15 mg a day\n- Third week: 10 mg a day\n- Fourth week: 5 mg a day\n\nAfter that you stop, unless your doctor says otherwise."
+   },
+   {
+    "role": "user",
+    "content": "I'm in the third week now, what's my dose?"
+   },
+   {
+    "role": "assistant",
+    "content": "In the third week your dose is 10 mg a day."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-med-4",
+  "domain": "medication",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My blood pressure was 150/95 this morning."
+   },
+   {
+    "role": "assistant",
+    "content": "That is above the normal range. Measure again after five minutes of rest, and write down the values for a week."
+   },
+   {
+    "role": "user",
+    "content": "ok now it's 132/84"
+   },
+   {
+    "role": "assistant",
+    "content": "Your blood pressure is 132/84 now, which is much closer to normal. The first value was probably too high because you had just got up."
+   },
+   {
+    "role": "user",
+    "content": "good to know"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-sport-1",
+  "domain": "sports",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "We won the first match 3-1 and lost the second one 0-2. What's our goal difference?"
+   },
+   {
+    "role": "assistant",
+    "content": "You scored 3 goals and conceded 3, so your goal difference is 0."
+   },
+   {
+    "role": "user",
+    "content": "yesterday we won 4-0"
+   },
+   {
+    "role": "assistant",
+    "content": "Then your goal difference is +4, with 7 goals scored and 3 conceded."
+   },
+   {
+    "role": "user",
+    "content": "yess"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-sport-2",
+  "domain": "sports",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My personal best over 10 km is 52:30. What pace is that?"
+   },
+   {
+    "role": "assistant",
+    "content": "That is a pace of 5:15 per kilometer."
+   },
+   {
+    "role": "user",
+    "content": "I ran 49:50 today!!"
+   },
+   {
+    "role": "assistant",
+    "content": "Congratulations! Your new personal best is 49:50, a pace of 4:59 per kilometer. You are 2 minutes and 40 seconds faster."
+   },
+   {
+    "role": "user",
+    "content": "so happy"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-sport-3",
+  "domain": "sports",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our team has 14 points after 7 games. How many can we still reach? There are 18 games in the season."
+   },
+   {
+    "role": "assistant",
+    "content": "There are 11 games left with 3 points each, so 33 points are still possible. That makes 47 points at most."
+   },
+   {
+    "role": "user",
+    "content": "we just won again"
+   },
+   {
+    "role": "assistant",
+    "content": "Then your team has 17 points after 8 games, and 47 points are still the maximum."
+   },
+   {
+    "role": "user",
+    "content": "lets goo"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-sched-1",
+  "domain": "schedule",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My shift starts at 6:00 and I need 45 minutes to get there and 40 minutes to get ready. When do I get up?"
+   },
+   {
+    "role": "assistant",
+    "content": "Get up at 4:35. You leave the house at 5:15 and arrive at 6:00."
+   },
+   {
+    "role": "user",
+    "content": "on Thursday I start at 7:30"
+   },
+   {
+    "role": "assistant",
+    "content": "On Thursday you get up at 6:05 and leave the house at 6:45."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-sched-2",
+  "domain": "schedule",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Yoga is on Tuesday at 18:00 and on Thursday at 19:30. I also need to fit in 2 runs."
+   },
+   {
+    "role": "assistant",
+    "content": "Run on Monday and Saturday, then you have a day between the hard sessions:\n\n- Monday: run\n- Tuesday 18:00: yoga\n- Thursday 19:30: yoga\n- Saturday: long run"
+   },
+   {
+    "role": "user",
+    "content": "Saturday doesn't work"
+   },
+   {
+    "role": "assistant",
+    "content": "Then take Sunday for the long run. The rest stays the same."
+   },
+   {
+    "role": "user",
+    "content": "👌"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-sched-3",
+  "domain": "schedule",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The library is open from 9:00 to 18:00 on weekdays and until 14:00 on Saturday. I finish work at 17:30."
+   },
+   {
+    "role": "assistant",
+    "content": "Then you have half an hour on weekdays if you go straight from work. Saturday morning is more relaxed."
+   },
+   {
+    "role": "user",
+    "content": "they changed the hours, it's open until 20:00 on weekdays now"
+   },
+   {
+    "role": "assistant",
+    "content": "Even better: the library is open until 20:00 on weekdays now, so you have two and a half hours after work."
+   },
+   {
+    "role": "user",
+    "content": "yes!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-sched-4",
+  "domain": "schedule",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The deadline for the essay is on Friday. I have 2,000 words to write and it's Monday."
+   },
+   {
+    "role": "assistant",
+    "content": "Write 500 words a day from Monday to Thursday, and use Friday morning to proofread."
+   },
+   {
+    "role": "user",
+    "content": "prof extended the deadline to next Wednesday!"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the deadline is on Wednesday next week and 300 words a day are enough. Finish on Monday and proofread on Tuesday."
+   },
+   {
+    "role": "user",
+    "content": "so relieved"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cur-1",
+  "domain": "currency",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How much is 250 euros in dollars? The rate is 1.08."
+   },
+   {
+    "role": "assistant",
+    "content": "250 euros are 270 dollars."
+   },
+   {
+    "role": "user",
+    "content": "and at 1.12?"
+   },
+   {
+    "role": "assistant",
+    "content": "At a rate of 1.12, 250 euros are 280 dollars."
+   },
+   {
+    "role": "user",
+    "content": "ok I'll wait"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cur-2",
+  "domain": "currency",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The Airbnb in Tokyo costs 14,000 yen a night. 1 euro is about 160 yen."
+   },
+   {
+    "role": "assistant",
+    "content": "That is 87.50 euros a night."
+   },
+   {
+    "role": "user",
+    "content": "for 6 nights?"
+   },
+   {
+    "role": "assistant",
+    "content": "The Airbnb costs 84,000 yen for 6 nights, or 525 euros."
+   },
+   {
+    "role": "user",
+    "content": "ok good"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cur-3",
+  "domain": "currency",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I changed 500 pounds and got 580 euros. Was that a good rate?"
+   },
+   {
+    "role": "assistant",
+    "content": "Your rate was 1.16 euros per pound. Without fees you would have got about 1.19, so you paid roughly 15 euros in fees."
+   },
+   {
+    "role": "user",
+    "content": "next time I'll use the card"
+   },
+   {
+    "role": "assistant",
+    "content": "Good plan. Pay in the local currency, then your bank sets the rate and not the shop."
+   },
+   {
+    "role": "user",
+    "content": "thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-age-2",
+  "domain": "ages",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My grandfather was born in 1938. How old would he be in 2026?"
+   },
+   {
+    "role": "assistant",
+    "content": "He would turn 88 in 2026."
+   },
+   {
+    "role": "user",
+    "content": "He died in 2015."
+   },
+   {
+    "role": "assistant",
+    "content": "I'm sorry. He was 76 or 77 years old then, depending on his birthday."
+   },
+   {
+    "role": "user",
+    "content": "77. thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-age-3",
+  "domain": "ages",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our house was built in 1962 and the roof was renewed in 1998. How old is the roof?"
+   },
+   {
+    "role": "assistant",
+    "content": "In 2026 the roof is 28 years old and the house is 64 years old."
+   },
+   {
+    "role": "user",
+    "content": "roofs last 40 years or so?"
+   },
+   {
+    "role": "assistant",
+    "content": "Tiles last 50 years and more, the battens underneath around 40. So have a look at them in about ten years."
+   },
+   {
+    "role": "user",
+    "content": "good"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-age-4",
+  "domain": "ages",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My dog is 3 years old. How old is that in human years?"
+   },
+   {
+    "role": "assistant",
+    "content": "Roughly 28 human years: 15 for the first year, 9 for the second and about 4 for every one after that."
+   },
+   {
+    "role": "user",
+    "content": "and my cat, she's 12"
+   },
+   {
+    "role": "assistant",
+    "content": "A 12-year-old cat is about 64 in human years. She is a senior, so a check-up once or twice a year makes sense."
+   },
+   {
+    "role": "user",
+    "content": "poor old lady"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-1",
+  "domain": "cooking",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Minha receita de bolo leva 300 g de farinha e 3 ovos e serve 8 pessoas. A festa é para 24 pessoas."
+   },
+   {
+    "role": "assistant",
+    "content": "Para 24 pessoas você precisa de 900 g de farinha e 9 ovos. Asse em três formas."
+   },
+   {
+    "role": "user",
+    "content": "E se vierem só 16?"
+   },
+   {
+    "role": "assistant",
+    "content": "Para 16 pessoas são 600 g de farinha e 6 ovos, em duas formas."
+   },
+   {
+    "role": "user",
+    "content": "Obrigada"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-2",
+  "domain": "invoice",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "O aluguel é de 1.500 reais e vai subir 6%."
+   },
+   {
+    "role": "assistant",
+    "content": "O novo aluguel será de 1.590 reais, 90 reais a mais por mês."
+   },
+   {
+    "role": "user",
+    "content": "Mais 400 de condomínio."
+   },
+   {
+    "role": "assistant",
+    "content": "Com o condomínio você paga 1.990 reais por mês."
+   },
+   {
+    "role": "user",
+    "content": "Caro!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-3",
+  "domain": "invoice",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A geladeira custa 3.000 reais e tem 15% de desconto à vista."
+   },
+   {
+    "role": "assistant",
+    "content": "Com o desconto a geladeira custa 2.550 reais."
+   },
+   {
+    "role": "user",
+    "content": "O frete é 120."
+   },
+   {
+    "role": "assistant",
+    "content": "Então você paga 2.670 reais no total."
+   },
+   {
+    "role": "user",
+    "content": "Vou comprar"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-4",
+  "domain": "travel",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Meu voo sai de Lisboa às 10:15 e chega a Berlim às 14:45, hora local. Quanto tempo dura?"
+   },
+   {
+    "role": "assistant",
+    "content": "Berlim está uma hora à frente, então o voo dura 3 horas e 30 minutos."
+   },
+   {
+    "role": "user",
+    "content": "O voo atrasou duas horas."
+   },
+   {
+    "role": "assistant",
+    "content": "Então ele sai às 12:15 e chega a Berlim às 16:45, hora local."
+   },
+   {
+    "role": "user",
+    "content": "Que chato"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-5",
+  "domain": "changes mind",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "O churrasco é no sábado, 9 de maio, às 13:00. Escreve um convite?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Venha para o nosso churrasco no sábado, 9 de maio, às 13:00! Traga sua bebida preferida.\""
+   },
+   {
+    "role": "user",
+    "content": "Vai chover, passa para o sábado seguinte."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Venha para o nosso churrasco no sábado, 16 de maio, às 13:00! Traga sua bebida preferida.\""
+   },
+   {
+    "role": "user",
+    "content": "Ótimo"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-6",
+  "domain": "homework",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Um triângulo tem base de 10 cm e altura de 6 cm. Qual é a área?"
+   },
+   {
+    "role": "assistant",
+    "content": "A área é de 30 cm²."
+   },
+   {
+    "role": "user",
+    "content": "E se a altura for 9 cm?"
+   },
+   {
+    "role": "assistant",
+    "content": "Nesse caso a área é de 45 cm²."
+   },
+   {
+    "role": "user",
+    "content": "Obrigado"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-7",
+  "domain": "two things",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "O João tem 12 anos e a Maria tem 7 anos. Quantos anos terá a Maria quando o João fizer 18?"
+   },
+   {
+    "role": "assistant",
+    "content": "Faltam 6 anos, então a Maria terá 13 anos."
+   },
+   {
+    "role": "user",
+    "content": "E quando a Maria tiver 18?"
+   },
+   {
+    "role": "assistant",
+    "content": "Aí o João terá 23 anos."
+   },
+   {
+    "role": "user",
+    "content": "Certo"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-8",
+  "domain": "code",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Meu servidor roda na porta 8080, mas ela já está em uso."
+   },
+   {
+    "role": "assistant",
+    "content": "Use outra porta, por exemplo `--port 8081`."
+   },
+   {
+    "role": "user",
+    "content": "Funcionou."
+   },
+   {
+    "role": "assistant",
+    "content": "Ótimo. Seu servidor agora roda na porta 8081, acesse http://localhost:8081."
+   },
+   {
+    "role": "user",
+    "content": "Valeu"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-9",
+  "domain": "tools",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Qual é o saldo da minha conta?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_63",
+      "type": "function",
+      "function": {
+       "name": "balance",
+       "arguments": "{\"account\": \"corrente\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_63",
+    "content": "{\"saldo\": \"2.340,00 BRL\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "O saldo da sua conta é de 2.340 reais."
+   },
+   {
+    "role": "user",
+    "content": "Transfere 500 para a Joana."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_64",
+      "type": "function",
+      "function": {
+       "name": "transfer",
+       "arguments": "{\"to\": \"Joana\", \"amount\": 500}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_64",
+    "content": "{\"status\": \"ok\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Pronto, 500 reais enviados para a Joana. O saldo da sua conta é de 1.840 reais agora."
+   },
+   {
+    "role": "user",
+    "content": "Obrigada"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pt-10",
+  "domain": "corrects themself",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Meu orçamento para o celular é de 1.500 reais. Qual você recomenda?"
+   },
+   {
+    "role": "assistant",
+    "content": "Por 1.500 reais há bons intermediários com 128 GB e bateria de 5.000 mAh."
+   },
+   {
+    "role": "user",
+    "content": "Desculpa, eu quis dizer 2.500 reais."
+   },
+   {
+    "role": "assistant",
+    "content": "Com um orçamento de 2.500 reais você já consegue um modelo com câmera bem melhor e 256 GB."
+   },
+   {
+    "role": "user",
+    "content": "Show"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-1",
+  "domain": "cooking",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Мой рецепт борща рассчитан на 4 человека: 500 г говядины и 2 литра воды. Нас будет 10 человек."
+   },
+   {
+    "role": "assistant",
+    "content": "На 10 человек нужно 1,25 кг говядины и 5 литров воды."
+   },
+   {
+    "role": "user",
+    "content": "А если придут только 6?"
+   },
+   {
+    "role": "assistant",
+    "content": "На 6 человек хватит 750 г говядины и 3 литров воды."
+   },
+   {
+    "role": "user",
+    "content": "Спасибо"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-2",
+  "domain": "invoice",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Аренда квартиры стоит 40 000 рублей в месяц, хозяин хочет поднять её на 10 %."
+   },
+   {
+    "role": "assistant",
+    "content": "Новая аренда составит 44 000 рублей в месяц, на 4 000 рублей больше."
+   },
+   {
+    "role": "user",
+    "content": "Плюс коммуналка 6 000."
+   },
+   {
+    "role": "assistant",
+    "content": "Вместе с коммунальными платежами выходит 50 000 рублей в месяц."
+   },
+   {
+    "role": "user",
+    "content": "Дорого"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-3",
+  "domain": "invoice",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Телефон стоит 60 000 рублей, сейчас на него скидка 15 %."
+   },
+   {
+    "role": "assistant",
+    "content": "Со скидкой телефон стоит 51 000 рублей."
+   },
+   {
+    "role": "user",
+    "content": "И ещё сдам старый за 8 000."
+   },
+   {
+    "role": "assistant",
+    "content": "Тогда вы доплатите 43 000 рублей."
+   },
+   {
+    "role": "user",
+    "content": "Отлично"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-4",
+  "domain": "travel",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Поезд отправляется из Москвы в 13:30 и приезжает в Петербург в 17:20. Сколько он идёт?"
+   },
+   {
+    "role": "assistant",
+    "content": "Поезд идёт 3 часа и 50 минут."
+   },
+   {
+    "role": "user",
+    "content": "Я пересел на следующий, он отправляется в 15:30."
+   },
+   {
+    "role": "assistant",
+    "content": "Если он идёт столько же, вы будете в Петербурге в 19:20."
+   },
+   {
+    "role": "user",
+    "content": "Хорошо"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-5",
+  "domain": "changes mind",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Родительское собрание состоится 15 ноября в 18:00. Напиши короткое объявление."
+   },
+   {
+    "role": "assistant",
+    "content": "«Уважаемые родители! Родительское собрание состоится 15 ноября в 18:00 в актовом зале.»"
+   },
+   {
+    "role": "user",
+    "content": "Его перенесли на неделю позже."
+   },
+   {
+    "role": "assistant",
+    "content": "«Уважаемые родители! Родительское собрание состоится 22 ноября в 18:00 в актовом зале.»"
+   },
+   {
+    "role": "user",
+    "content": "Спасибо"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-6",
+  "domain": "homework",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Автомобиль едет со скоростью 80 км/ч. Сколько он проедет за 3 часа?"
+   },
+   {
+    "role": "assistant",
+    "content": "За 3 часа автомобиль проедет 240 км."
+   },
+   {
+    "role": "user",
+    "content": "А со скоростью 100 км/ч?"
+   },
+   {
+    "role": "assistant",
+    "content": "Тогда за 3 часа автомобиль проедет 300 км."
+   },
+   {
+    "role": "user",
+    "content": "Понятно"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-7",
+  "domain": "ages",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Моему сыну 9 лет, а дочери 5 лет. Сколько лет будет дочери, когда сыну исполнится 18?"
+   },
+   {
+    "role": "assistant",
+    "content": "Это будет через 9 лет, дочери тогда исполнится 14 лет."
+   },
+   {
+    "role": "user",
+    "content": "А когда дочери будет 18?"
+   },
+   {
+    "role": "assistant",
+    "content": "Сыну тогда будет 22 года."
+   },
+   {
+    "role": "user",
+    "content": "Ясно"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-8",
+  "domain": "code",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Мой сервер работает на порту 8000, но порт уже занят."
+   },
+   {
+    "role": "assistant",
+    "content": "Запустите его на другом порту: `python manage.py runserver 8001`."
+   },
+   {
+    "role": "user",
+    "content": "Заработало."
+   },
+   {
+    "role": "assistant",
+    "content": "Отлично. Сейчас ваш сервер работает на порту 8001, откройте http://localhost:8001."
+   },
+   {
+    "role": "user",
+    "content": "Спасибо"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-9",
+  "domain": "tools",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Сколько книг в библиотеке?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_65",
+      "type": "function",
+      "function": {
+       "name": "library_count",
+       "arguments": "{\"collection\": \"all\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_65",
+    "content": "{\"книг\": 1280}"
+   },
+   {
+    "role": "assistant",
+    "content": "В библиотеке 1280 книг."
+   },
+   {
+    "role": "user",
+    "content": "Добавь ещё 20 новых."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_66",
+      "type": "function",
+      "function": {
+       "name": "library_add",
+       "arguments": "{\"count\": 20}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_66",
+    "content": "{\"status\": \"ok\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Готово. В библиотеке 1300 книг."
+   },
+   {
+    "role": "user",
+    "content": "Супер"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "ru-10",
+  "domain": "corrects themself",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Мой бюджет на ноутбук 70 000 рублей. Что посоветуешь?"
+   },
+   {
+    "role": "assistant",
+    "content": "За 70 000 рублей можно взять хороший ноутбук с 16 ГБ памяти и SSD на 512 ГБ."
+   },
+   {
+    "role": "user",
+    "content": "Извини, я ошибся, у меня 90 000 рублей."
+   },
+   {
+    "role": "assistant",
+    "content": "С бюджетом 90 000 рублей можно взять модель с хорошим экраном и 32 ГБ памяти."
+   },
+   {
+    "role": "user",
+    "content": "Отлично"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-1",
+  "domain": "cooking",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "La mia ricetta del tiramisù è per 6 persone: 500 g di mascarpone e 4 uova. Domenica saremo in 12."
+   },
+   {
+    "role": "assistant",
+    "content": "Per 12 persone servono 1 kg di mascarpone e 8 uova."
+   },
+   {
+    "role": "user",
+    "content": "E se siamo solo 9?"
+   },
+   {
+    "role": "assistant",
+    "content": "Per 9 persone servono 750 g di mascarpone e 6 uova."
+   },
+   {
+    "role": "user",
+    "content": "Grazie"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-2",
+  "domain": "invoice",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Il mio affitto è di 750 euro al mese e il proprietario vuole aumentarlo del 4%."
+   },
+   {
+    "role": "assistant",
+    "content": "Il nuovo affitto è di 780 euro al mese, 30 euro in più."
+   },
+   {
+    "role": "user",
+    "content": "E con le spese di 110 euro?"
+   },
+   {
+    "role": "assistant",
+    "content": "Con le spese paghi 890 euro al mese."
+   },
+   {
+    "role": "user",
+    "content": "Ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-3",
+  "domain": "invoice",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Il divano costa 1.200 euro, ma c'è uno sconto del 30%."
+   },
+   {
+    "role": "assistant",
+    "content": "Con lo sconto il divano costa 840 euro."
+   },
+   {
+    "role": "user",
+    "content": "La consegna costa 60 euro."
+   },
+   {
+    "role": "assistant",
+    "content": "Allora paghi 900 euro in tutto."
+   },
+   {
+    "role": "user",
+    "content": "Lo prendo"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-4",
+  "domain": "travel",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Il mio treno parte da Milano alle 9:10 e arriva a Roma alle 12:20."
+   },
+   {
+    "role": "assistant",
+    "content": "Il viaggio dura 3 ore e 10 minuti. Alla stazione Termini trovi la metro per il centro."
+   },
+   {
+    "role": "user",
+    "content": "L'ho perso, prendo quello delle 10:10."
+   },
+   {
+    "role": "assistant",
+    "content": "Allora il tuo treno arriva a Roma alle 13:20, un'ora dopo."
+   },
+   {
+    "role": "user",
+    "content": "Va bene"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-5",
+  "domain": "changes mind",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "La cena di classe è il 10 aprile alle 20:00. Mi scrivi un messaggio per il gruppo?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Ciao a tutti, la cena di classe è il 10 aprile alle 20:00 da Gino. Fatemi sapere chi viene!\""
+   },
+   {
+    "role": "user",
+    "content": "Gino è chiuso, facciamo una settimana dopo."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Ciao a tutti, la cena di classe è il 17 aprile alle 20:00 da Gino. Fatemi sapere chi viene!\""
+   },
+   {
+    "role": "user",
+    "content": "Perfetto"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-6",
+  "domain": "homework",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Un cerchio ha un raggio di 5 cm. Quanto misura l'area?"
+   },
+   {
+    "role": "assistant",
+    "content": "L'area del cerchio misura circa 78,5 cm²."
+   },
+   {
+    "role": "user",
+    "content": "E con un raggio di 10 cm?"
+   },
+   {
+    "role": "assistant",
+    "content": "Con un raggio di 10 cm l'area del cerchio misura circa 314 cm², quattro volte tanto."
+   },
+   {
+    "role": "user",
+    "content": "Capito"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-7",
+  "domain": "ages",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mia figlia ha 4 anni e mio figlio ha 9 anni. Quanti anni avrà mia figlia quando mio figlio ne avrà 18?"
+   },
+   {
+    "role": "assistant",
+    "content": "Tra 9 anni tua figlia avrà 13 anni."
+   },
+   {
+    "role": "user",
+    "content": "E quando lei ne avrà 18?"
+   },
+   {
+    "role": "assistant",
+    "content": "Allora tuo figlio avrà 23 anni."
+   },
+   {
+    "role": "user",
+    "content": "Mamma mia"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-9",
+  "domain": "fitness",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Corro 6 km al giorno e vorrei arrivare a 10 km."
+   },
+   {
+    "role": "assistant",
+    "content": "Aumenta di 1 km ogni due settimane. Tra due settimane corri 7 km al giorno, dopo un mese 8 km, e in due mesi arrivi a 10 km."
+   },
+   {
+    "role": "user",
+    "content": "Sono passate le prime due settimane."
+   },
+   {
+    "role": "assistant",
+    "content": "Bravo! Allora adesso corri 7 km al giorno."
+   },
+   {
+    "role": "user",
+    "content": "Forza"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-10",
+  "domain": "tools",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Quanti posti liberi ci sono nel corso di yoga?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_67",
+      "type": "function",
+      "function": {
+       "name": "course_info",
+       "arguments": "{\"course\": \"yoga\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_67",
+    "content": "{\"posti_liberi\": 8, \"prezzo\": \"65 EUR\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Nel corso di yoga ci sono 8 posti liberi, costa 65 euro."
+   },
+   {
+    "role": "user",
+    "content": "Iscrivi me e mia sorella."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_68",
+      "type": "function",
+      "function": {
+       "name": "course_enroll",
+       "arguments": "{\"course\": \"yoga\", \"people\": 2}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_68",
+    "content": "{\"status\": \"ok\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Fatto, siete iscritte tutte e due per 130 euro in totale. Ora nel corso di yoga ci sono 6 posti liberi."
+   },
+   {
+    "role": "user",
+    "content": "Grazie"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-1",
+  "domain": "cooking",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mijn recept voor erwtensoep is voor 4 personen: 500 g spliterwten en 1,5 liter water. We zijn zondag met 10 personen."
+   },
+   {
+    "role": "assistant",
+    "content": "Voor 10 personen heb je 1,25 kg spliterwten en 3,75 liter water nodig."
+   },
+   {
+    "role": "user",
+    "content": "Er komen er toch maar 8."
+   },
+   {
+    "role": "assistant",
+    "content": "Voor 8 personen heb je 1 kg spliterwten en 3 liter water nodig."
+   },
+   {
+    "role": "user",
+    "content": "Bedankt"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-2",
+  "domain": "invoice",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mijn huur is 900 euro per maand en gaat met 5% omhoog."
+   },
+   {
+    "role": "assistant",
+    "content": "Je nieuwe huur is 945 euro per maand, dus 45 euro meer."
+   },
+   {
+    "role": "user",
+    "content": "En met 150 euro servicekosten?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dan betaal je 1.095 euro per maand."
+   },
+   {
+    "role": "user",
+    "content": "Oef"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-3",
+  "domain": "invoice",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "De fiets kost 650 euro en er is 20% korting."
+   },
+   {
+    "role": "assistant",
+    "content": "Met de korting kost de fiets 520 euro."
+   },
+   {
+    "role": "user",
+    "content": "Ik wil er ook een slot van 45 euro bij."
+   },
+   {
+    "role": "assistant",
+    "content": "Dan betaal je 565 euro in totaal."
+   },
+   {
+    "role": "user",
+    "content": "Doen we"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-4",
+  "domain": "travel",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mijn trein vertrekt om 8:15 uit Utrecht en komt om 11:00 aan in Brussel."
+   },
+   {
+    "role": "assistant",
+    "content": "De reis duurt 2 uur en 45 minuten. In Brussel-Zuid kun je overstappen op de metro."
+   },
+   {
+    "role": "user",
+    "content": "Ik neem toch de trein van 9:15."
+   },
+   {
+    "role": "assistant",
+    "content": "Dan komt je trein om 12:00 aan in Brussel."
+   },
+   {
+    "role": "user",
+    "content": "Prima"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-5",
+  "domain": "changes mind",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "De ouderavond is op 11 februari om 19:30. Schrijf je een korte uitnodiging?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Beste ouders, de ouderavond is op 11 februari om 19:30 in de aula. Tot dan!\""
+   },
+   {
+    "role": "user",
+    "content": "Hij is een week verzet."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Beste ouders, de ouderavond is op 18 februari om 19:30 in de aula. Tot dan!\""
+   },
+   {
+    "role": "user",
+    "content": "Dank je"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-6",
+  "domain": "homework",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Een zwembad is 25 meter lang, 10 meter breed en 2 meter diep. Hoeveel water zit erin?"
+   },
+   {
+    "role": "assistant",
+    "content": "Er zit 500 kubieke meter water in het zwembad, dat is 500.000 liter."
+   },
+   {
+    "role": "user",
+    "content": "En als het 3 meter diep is?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dan zit er 750 kubieke meter water in het zwembad."
+   },
+   {
+    "role": "user",
+    "content": "Oké"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-7",
+  "domain": "ages",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mijn dochter is 7 jaar oud en mijn zoon is 12 jaar oud. Hoe oud is mijn dochter als mijn zoon 18 wordt?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dat is over 6 jaar, dan is je dochter 13 jaar oud."
+   },
+   {
+    "role": "user",
+    "content": "En als zij 18 is?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dan is je zoon 23 jaar oud."
+   },
+   {
+    "role": "user",
+    "content": "Gek idee"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-8",
+  "domain": "code",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mijn server draait op poort 8080, maar die poort is al in gebruik."
+   },
+   {
+    "role": "assistant",
+    "content": "Start hem op een andere poort, bijvoorbeeld met `--port 8081`."
+   },
+   {
+    "role": "user",
+    "content": "Het werkt."
+   },
+   {
+    "role": "assistant",
+    "content": "Mooi. Je server draait nu op poort 8081, open http://localhost:8081."
+   },
+   {
+    "role": "user",
+    "content": "Top"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-9",
+  "domain": "before/after",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Vorig jaar verbruikten we 1.500 kuub gas, dit jaar 1.100 kuub."
+   },
+   {
+    "role": "assistant",
+    "content": "Dat is 400 kuub minder, ruim een kwart. Bij 1,40 euro per kuub scheelt dat 560 euro."
+   },
+   {
+    "role": "user",
+    "content": "We hebben het dak laten isoleren."
+   },
+   {
+    "role": "assistant",
+    "content": "Dat verklaart het. Het dak is vaak de grootste verliespost van een huis."
+   },
+   {
+    "role": "user",
+    "content": "Blij mee"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "nl-10",
+  "domain": "tools",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hoeveel stoelen staan er in zaal 2?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_69",
+      "type": "function",
+      "function": {
+       "name": "room_info",
+       "arguments": "{\"room\": 2}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_69",
+    "content": "{\"stoelen\": 60}"
+   },
+   {
+    "role": "assistant",
+    "content": "In zaal 2 staan 60 stoelen."
+   },
+   {
+    "role": "user",
+    "content": "Zet er 20 bij."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_70",
+      "type": "function",
+      "function": {
+       "name": "room_update",
+       "arguments": "{\"room\": 2, \"add_chairs\": 20}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_70",
+    "content": "{\"status\": \"ok\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Geregeld. In zaal 2 staan 80 stoelen."
+   },
+   {
+    "role": "user",
+    "content": "Dank je"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-1",
+  "domain": "cooking",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mój przepis na naleśniki jest na 4 osoby: 250 g mąki i 500 ml mleka. W sobotę będzie nas 10 osób."
+   },
+   {
+    "role": "assistant",
+    "content": "Na 10 osób potrzebujesz 625 g mąki i 1,25 litra mleka."
+   },
+   {
+    "role": "user",
+    "content": "A jeśli przyjdzie tylko 6 osób?"
+   },
+   {
+    "role": "assistant",
+    "content": "Na 6 osób potrzebujesz 375 g mąki i 750 ml mleka."
+   },
+   {
+    "role": "user",
+    "content": "Dzięki"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-2",
+  "domain": "invoice",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mój czynsz wynosi 2000 złotych i ma wzrosnąć o 8%."
+   },
+   {
+    "role": "assistant",
+    "content": "Nowy czynsz wynosi 2160 złotych, czyli o 160 złotych więcej."
+   },
+   {
+    "role": "user",
+    "content": "Do tego media, 300 złotych."
+   },
+   {
+    "role": "assistant",
+    "content": "Razem z mediami zapłacisz 2460 złotych miesięcznie."
+   },
+   {
+    "role": "user",
+    "content": "Drogo"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-3",
+  "domain": "invoice",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Rower kosztuje 1800 złotych, ale jest rabat 25%."
+   },
+   {
+    "role": "assistant",
+    "content": "Z rabatem rower kosztuje 1350 złotych."
+   },
+   {
+    "role": "user",
+    "content": "Kask kosztuje 150 złotych."
+   },
+   {
+    "role": "assistant",
+    "content": "Razem z kaskiem zapłacisz 1500 złotych."
+   },
+   {
+    "role": "user",
+    "content": "Biorę"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-4",
+  "domain": "travel",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mój pociąg odjeżdża z Krakowa o 7:40 i przyjeżdża do Warszawy o 10:05."
+   },
+   {
+    "role": "assistant",
+    "content": "Podróż trwa 2 godziny i 25 minut."
+   },
+   {
+    "role": "user",
+    "content": "Jest opóźniony o 40 minut."
+   },
+   {
+    "role": "assistant",
+    "content": "W takim razie pociąg przyjeżdża do Warszawy o 10:45."
+   },
+   {
+    "role": "user",
+    "content": "No trudno"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-5",
+  "domain": "changes mind",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Zebranie rodziców jest 6 maja o 17:00. Napisz krótkie przypomnienie."
+   },
+   {
+    "role": "assistant",
+    "content": "„Drodzy Rodzice, zebranie rodziców jest 6 maja o 17:00 w auli.\""
+   },
+   {
+    "role": "user",
+    "content": "Przełożyli je o tydzień."
+   },
+   {
+    "role": "assistant",
+    "content": "„Drodzy Rodzice, zebranie rodziców jest 13 maja o 17:00 w auli.\""
+   },
+   {
+    "role": "user",
+    "content": "Dziękuję"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-6",
+  "domain": "homework",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Samochód jedzie z prędkością 60 km/h. Ile przejedzie w 4 godziny?"
+   },
+   {
+    "role": "assistant",
+    "content": "W 4 godziny samochód przejedzie 240 km."
+   },
+   {
+    "role": "user",
+    "content": "A z prędkością 90 km/h?"
+   },
+   {
+    "role": "assistant",
+    "content": "Wtedy w 4 godziny samochód przejedzie 360 km."
+   },
+   {
+    "role": "user",
+    "content": "Rozumiem"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-7",
+  "domain": "ages",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Moja córka ma 8 lat, a mój syn ma 13 lat. Ile lat będzie miała córka, gdy syn skończy 18 lat?"
+   },
+   {
+    "role": "assistant",
+    "content": "To będzie za 5 lat, twoja córka będzie miała 13 lat."
+   },
+   {
+    "role": "user",
+    "content": "A gdy ona skończy 18 lat?"
+   },
+   {
+    "role": "assistant",
+    "content": "Wtedy twój syn będzie miał 23 lata."
+   },
+   {
+    "role": "user",
+    "content": "Dzięki"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-8",
+  "domain": "code",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mój serwer działa na porcie 8080, ale ten port jest zajęty."
+   },
+   {
+    "role": "assistant",
+    "content": "Uruchom go na innym porcie, na przykład z `--port 8081`."
+   },
+   {
+    "role": "user",
+    "content": "Działa."
+   },
+   {
+    "role": "assistant",
+    "content": "Świetnie. Twój serwer działa teraz na porcie 8081, otwórz http://localhost:8081."
+   },
+   {
+    "role": "user",
+    "content": "Super"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-9",
+  "domain": "fitness",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ważę 95 kg i chcę schudnąć do 85 kg."
+   },
+   {
+    "role": "assistant",
+    "content": "Przy pół kilograma tygodniowo zajmie ci to 20 tygodni."
+   },
+   {
+    "role": "user",
+    "content": "Po dwóch miesiącach ważę 91 kg."
+   },
+   {
+    "role": "assistant",
+    "content": "Świetnie, schudłeś 4 kg. Zostało ci jeszcze 6 kg."
+   },
+   {
+    "role": "user",
+    "content": "Dam radę"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "pl-10",
+  "domain": "corrects themself",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mój budżet na wakacje to 3000 złotych. Dokąd mogę pojechać?"
+   },
+   {
+    "role": "assistant",
+    "content": "Za 3000 złotych możesz pojechać na tydzień do Grecji albo Bułgarii poza sezonem."
+   },
+   {
+    "role": "user",
+    "content": "Przepraszam, chciałem napisać 5000 złotych."
+   },
+   {
+    "role": "assistant",
+    "content": "Przy budżecie 5000 złotych możesz pojechać także do Hiszpanii albo na Cypr w sezonie."
+   },
+   {
+    "role": "user",
+    "content": "Cypr brzmi dobrze"
+   }
+  ],
+  "bad": []
+ }
+]

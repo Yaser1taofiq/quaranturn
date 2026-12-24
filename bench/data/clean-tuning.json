@@ -1,0 +1,5684 @@
+[
+ {
+  "id": "en-cook-1",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My pancake recipe needs 200 g of flour, 2 eggs and 300 ml of milk for 4 people. This Sunday there will be 10 of us. How much do I need?"
+   },
+   {
+    "role": "assistant",
+    "content": "For 10 people you multiply everything by 2.5. That gives you 500 g of flour, 5 eggs and 750 ml of milk."
+   },
+   {
+    "role": "user",
+    "content": "And if my brother's family doesn't come? Then we are 6."
+   },
+   {
+    "role": "assistant",
+    "content": "For 6 people you multiply by 1.5: 300 g of flour, 3 eggs and 450 ml of milk."
+   },
+   {
+    "role": "user",
+    "content": "Perfect, thanks!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cook-2",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I'm making chili. The recipe serves 6 and uses 900 g of ground beef and 2 cans of beans. I need to feed 15."
+   },
+   {
+    "role": "assistant",
+    "content": "That is 2.5 times the recipe, so you need 2.25 kg of ground beef and 5 cans of beans. The cooking time stays about the same, maybe 20 minutes longer because a big pot takes longer to heat up."
+   },
+   {
+    "role": "user",
+    "content": "my pot only holds 5 liters, will that fit?"
+   },
+   {
+    "role": "assistant",
+    "content": "Probably not. A batch of this size comes to roughly 8 liters. Split it between two pots or cook it in two rounds."
+   },
+   {
+    "role": "user",
+    "content": "ok two pots it is"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cook-3",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I have a 2 kg pork roast. How long does it need in the oven at 160 °C?"
+   },
+   {
+    "role": "assistant",
+    "content": "Plan about 50 minutes per kilo at 160 °C, so roughly 1 hour and 40 minutes. The meat is done when the core reaches 68 °C."
+   },
+   {
+    "role": "user",
+    "content": "The butcher gave me a bigger one, it weighs 3 kg."
+   },
+   {
+    "role": "assistant",
+    "content": "Then the roast needs about 2 hours and 30 minutes. The oven stays at 160 °C."
+   },
+   {
+    "role": "user",
+    "content": "And resting?"
+   },
+   {
+    "role": "assistant",
+    "content": "Let it rest for 15 minutes under foil before you slice it."
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cook-4",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "An American recipe says to bake the brownies at 350°F for 30 minutes. What is that in my oven?"
+   },
+   {
+    "role": "assistant",
+    "content": "Set your oven to 175 °C. With the fan on, 160 °C is enough. The brownies still need 30 minutes."
+   },
+   {
+    "role": "user",
+    "content": "My tin is smaller than the one in the recipe."
+   },
+   {
+    "role": "assistant",
+    "content": "Then the brownies get thicker and need more time. Check them after 35 minutes with a toothpick."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cook-5",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My dough has 500 g flour and 350 g water. What hydration is that?"
+   },
+   {
+    "role": "assistant",
+    "content": "Your dough has a hydration of 70%: 350 divided by 500."
+   },
+   {
+    "role": "user",
+    "content": "I'd like to go to 80%."
+   },
+   {
+    "role": "assistant",
+    "content": "For 80% you need 400 g of water with the same 500 g of flour. The dough will be stickier, so wet your hands."
+   },
+   {
+    "role": "user",
+    "content": "And salt?"
+   },
+   {
+    "role": "assistant",
+    "content": "2% of the flour is usual, so 10 g."
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cook-6",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The recipe asks for 2 cups of sugar, but I only have a scale."
+   },
+   {
+    "role": "assistant",
+    "content": "Two cups of granulated sugar weigh 400 g."
+   },
+   {
+    "role": "user",
+    "content": "And 2 cups of flour?"
+   },
+   {
+    "role": "assistant",
+    "content": "Two cups of flour weigh about 250 g. Flour is much lighter than sugar."
+   },
+   {
+    "role": "user",
+    "content": "good to know"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cook-7",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "We're 8 people on Saturday, 3 of them are vegetarian. How many steaks should I buy?"
+   },
+   {
+    "role": "assistant",
+    "content": "You need 5 steaks, one for each guest who eats meat. For the 3 vegetarians I'd grill halloumi, about 100 g per person."
+   },
+   {
+    "role": "user",
+    "content": "Tom just cancelled, he eats meat."
+   },
+   {
+    "role": "assistant",
+    "content": "Then there are 7 of you, and you need 4 steaks."
+   },
+   {
+    "role": "user",
+    "content": "👍"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cook-8",
+  "domain": "cooking",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My soup recipe is for 4 servings: 600 g carrots, 1 liter of broth, 200 ml cream. I want to freeze some, so let's make 12 servings."
+   },
+   {
+    "role": "assistant",
+    "content": "For 12 servings you need 1.8 kg of carrots, 3 liters of broth and 600 ml of cream. Freeze the soup before you add the cream, it keeps better that way."
+   },
+   {
+    "role": "user",
+    "content": "How long does it keep?"
+   },
+   {
+    "role": "assistant",
+    "content": "The soup keeps for 3 months in the freezer and for 3 days in the fridge."
+   },
+   {
+    "role": "user",
+    "content": "ok great"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-unit-1",
+  "domain": "units",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How far is 26.2 miles in km?"
+   },
+   {
+    "role": "assistant",
+    "content": "26.2 miles are 42.2 km."
+   },
+   {
+    "role": "user",
+    "content": "and 13.1?"
+   },
+   {
+    "role": "assistant",
+    "content": "13.1 miles are 21.1 km, exactly half of that."
+   },
+   {
+    "role": "user",
+    "content": "thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-unit-2",
+  "domain": "units",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My suitcase weighs 50 lbs. The airline allows 23 kg."
+   },
+   {
+    "role": "assistant",
+    "content": "Your suitcase weighs 22.7 kg, so it is just under the limit."
+   },
+   {
+    "role": "user",
+    "content": "I still want to pack a pair of boots, around 1.5 kg."
+   },
+   {
+    "role": "assistant",
+    "content": "Then your suitcase weighs 24.2 kg, which is over the limit of 23 kg. Wear the boots on the plane."
+   },
+   {
+    "role": "user",
+    "content": "good idea"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-unit-3",
+  "domain": "units",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My car uses 28 mpg (US). What's that in liters per 100 km?"
+   },
+   {
+    "role": "assistant",
+    "content": "28 mpg is 8.4 liters per 100 km."
+   },
+   {
+    "role": "user",
+    "content": "A friend says hers uses 6."
+   },
+   {
+    "role": "assistant",
+    "content": "Then her car uses less than yours: 6 liters per 100 km are about 39 mpg."
+   },
+   {
+    "role": "user",
+    "content": "wow ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-unit-4",
+  "domain": "units",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I'm 5'11\" and weigh 180 pounds. What's my BMI?"
+   },
+   {
+    "role": "assistant",
+    "content": "You are 1.80 m tall and weigh 81.6 kg, so your BMI is 25.2."
+   },
+   {
+    "role": "user",
+    "content": "What weight would bring me to 23?"
+   },
+   {
+    "role": "assistant",
+    "content": "At your height a BMI of 23 means 74.5 kg, or 164 pounds."
+   },
+   {
+    "role": "user",
+    "content": "ok, some work to do"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-unit-5",
+  "domain": "units",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The room is 12 ft by 14 ft. How much flooring do I need in square meters?"
+   },
+   {
+    "role": "assistant",
+    "content": "The room is 3.66 m by 4.27 m, which is 15.6 m². Order about 10% more for the cuts, so 17.2 m²."
+   },
+   {
+    "role": "user",
+    "content": "And the ceiling is 8 ft high, how much is that?"
+   },
+   {
+    "role": "assistant",
+    "content": "The ceiling is 2.44 m high."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-unit-6",
+  "domain": "units",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The marathon distance is 42.195 km. I want to finish in 4 hours. What pace is that?"
+   },
+   {
+    "role": "assistant",
+    "content": "You need a pace of 5:41 per kilometer, or 9:09 per mile."
+   },
+   {
+    "role": "user",
+    "content": "and 3:45?"
+   },
+   {
+    "role": "assistant",
+    "content": "For 3 hours and 45 minutes the pace is 5:20 per kilometer, or 8:35 per mile."
+   },
+   {
+    "role": "user",
+    "content": "that's too fast for me"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-unit-7",
+  "domain": "units",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The outdoor temperature is 86 degrees Fahrenheit here. What's that in Celsius?"
+   },
+   {
+    "role": "assistant",
+    "content": "The outdoor temperature is 30 degrees Celsius."
+   },
+   {
+    "role": "user",
+    "content": "and what would body temperature be?"
+   },
+   {
+    "role": "assistant",
+    "content": "Normal body temperature is 37 °C, or 98.6 °F."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-1",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I need to invoice a client: 12 hours of consulting at $95 and a flat $200 for travel. Sales tax is 8%. What's the total?"
+   },
+   {
+    "role": "assistant",
+    "content": "Here is the calculation:\n\n- Consulting: 12 × $95 = $1,140\n- Travel: $200\n- Subtotal: $1,340\n- Sales tax (8%): $107.20\n- **Total: $1,447.20**"
+   },
+   {
+    "role": "user",
+    "content": "Actually travel isn't taxed here."
+   },
+   {
+    "role": "assistant",
+    "content": "Then the tax only applies to the consulting. The sales tax is $91.20 and the total is $1,431.20."
+   },
+   {
+    "role": "user",
+    "content": "great"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-2",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The jacket costs 120 euros and there's 25% off this week. What do I pay?"
+   },
+   {
+    "role": "assistant",
+    "content": "With the discount the jacket costs 90 euros."
+   },
+   {
+    "role": "user",
+    "content": "And I have a voucher for 10 euros."
+   },
+   {
+    "role": "assistant",
+    "content": "Then the jacket costs you 80 euros."
+   },
+   {
+    "role": "user",
+    "content": "ok, buying it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-3",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Please put this in a table: 3 monitors at 240 euros each, 3 keyboards at 45, 1 docking station at 180."
+   },
+   {
+    "role": "assistant",
+    "content": "| Item | Quantity | Unit price | Amount |\n|---|---|---|---|\n| Monitor | 3 | 240 € | 720 € |\n| Keyboard | 3 | 45 € | 135 € |\n| Docking station | 1 | 180 € | 180 € |\n| **Total** | | | **1,035 €** |"
+   },
+   {
+    "role": "user",
+    "content": "Add 19% VAT."
+   },
+   {
+    "role": "assistant",
+    "content": "| Item | Amount |\n|---|---|\n| Net total | 1,035.00 € |\n| VAT (19%) | 196.65 € |\n| **Gross total** | **1,231.65 €** |"
+   },
+   {
+    "role": "user",
+    "content": "The supplier gives us 5% on the monitors."
+   },
+   {
+    "role": "assistant",
+    "content": "The discount on the monitors is 36 euros. The net total is now 999 euros, the VAT is 189.81 euros and the gross total is 1,188.81 euros."
+   },
+   {
+    "role": "user",
+    "content": "perfect"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-4",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our rent is 1,500 euros and there are three of us. My room is bigger, so I said I'd pay 20% more than the others."
+   },
+   {
+    "role": "assistant",
+    "content": "Let x be what each of the others pays. Then x + x + 1.2x = 1,500, so x = 468.75 euros. Your share of the rent is 562.50 euros."
+   },
+   {
+    "role": "user",
+    "content": "And electricity is 90 a month, split evenly."
+   },
+   {
+    "role": "assistant",
+    "content": "That is 30 euros each. All in all you pay 592.50 euros a month."
+   },
+   {
+    "role": "user",
+    "content": "fair enough"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-5",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The hotel is $140 a night and we stay 4 nights. City tax is $3 per person and night, there are 2 of us."
+   },
+   {
+    "role": "assistant",
+    "content": "The hotel costs $560 for the four nights, and the city tax adds $24. So you pay $584 in total."
+   },
+   {
+    "role": "user",
+    "content": "What if we only stay 3 nights?"
+   },
+   {
+    "role": "assistant",
+    "content": "For three nights the hotel costs $420 and the city tax is $18, together $438."
+   },
+   {
+    "role": "user",
+    "content": "ok we'll think about it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-6",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The bill was $86.40. What's a 20% tip?"
+   },
+   {
+    "role": "assistant",
+    "content": "A 20% tip is $17.28, so you pay $103.68."
+   },
+   {
+    "role": "user",
+    "content": "Split between 4?"
+   },
+   {
+    "role": "assistant",
+    "content": "$25.92 each."
+   },
+   {
+    "role": "user",
+    "content": "thanks!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-7",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My hourly rate is 60 euros. A client wants a fixed price for a job that takes about 35 hours."
+   },
+   {
+    "role": "assistant",
+    "content": "35 hours at 60 euros are 2,100 euros. For a fixed price I'd add a buffer of 15%, which brings you to 2,415 euros."
+   },
+   {
+    "role": "user",
+    "content": "Their budget is 2,000 though."
+   },
+   {
+    "role": "assistant",
+    "content": "Then your hourly rate is only 57 euros, without any buffer. You could offer a smaller scope for that price instead."
+   },
+   {
+    "role": "user",
+    "content": "hmm, true"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-8",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our phone contract costs 45 dollars a month. From January the price goes up by 4 dollars. What do we pay per year then?"
+   },
+   {
+    "role": "assistant",
+    "content": "The contract costs 49 dollars a month from January, which is 588 dollars a year. Until now it was 540 dollars a year."
+   },
+   {
+    "role": "user",
+    "content": "And if I add a second line for 20?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then you pay 69 dollars a month, or 828 dollars a year."
+   },
+   {
+    "role": "user",
+    "content": "too much"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-inv-9",
+  "domain": "invoice",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The car's list price is 24,000 euros and the dealer offers 8% off."
+   },
+   {
+    "role": "assistant",
+    "content": "That is a discount of 1,920 euros, so the car costs 22,080 euros."
+   },
+   {
+    "role": "user",
+    "content": "He also takes my old car for 5,500."
+   },
+   {
+    "role": "assistant",
+    "content": "Then you pay 16,580 euros. Ask for winter tires on top, dealers often agree to that."
+   },
+   {
+    "role": "user",
+    "content": "will do"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-1",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Plan my trip: I land in Lisbon on 3 May and fly home from Porto on 12 May. I want to see Coimbra too."
+   },
+   {
+    "role": "assistant",
+    "content": "Here is a plan:\n\n**3 to 7 May: Lisbon**\n- Alfama, Belém and a day trip to Sintra\n\n**7 to 9 May: Coimbra**\n- The old university and the botanical garden\n\n**9 to 12 May: Porto**\n- Ribeira, the port cellars and the Douro valley\n\nThe train from Lisbon to Coimbra takes about 2 hours, the one from Coimbra to Porto a bit more than 1 hour."
+   },
+   {
+    "role": "user",
+    "content": "Can you give me one day more in Porto?"
+   },
+   {
+    "role": "assistant",
+    "content": "Sure. Then you leave Coimbra on 8 May. Lisbon stays as it is, and you have four nights in Porto."
+   },
+   {
+    "role": "user",
+    "content": "I like that"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-2",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My train leaves Vienna at 9:10 and arrives in Prague at 13:20. When should I be at the station?"
+   },
+   {
+    "role": "assistant",
+    "content": "Be at the station by 8:50. The platform is usually announced 20 minutes before."
+   },
+   {
+    "role": "user",
+    "content": "My hotel check-in starts at 15:00."
+   },
+   {
+    "role": "assistant",
+    "content": "Then you have a bit more than an hour and a half in Prague before that. There are lockers at the main station."
+   },
+   {
+    "role": "user",
+    "content": "And the way back? The train leaves Prague on Sunday at 14:40."
+   },
+   {
+    "role": "assistant",
+    "content": "If it takes as long as on the way there, the train arrives in Vienna at 18:50."
+   },
+   {
+    "role": "user",
+    "content": "great"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-3",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My flight leaves New York at 6 pm and lands in London at 6 am. How long is the flight?"
+   },
+   {
+    "role": "assistant",
+    "content": "London is 5 hours ahead, so the flight takes 7 hours."
+   },
+   {
+    "role": "user",
+    "content": "And on the way back I leave at 11 am."
+   },
+   {
+    "role": "assistant",
+    "content": "The flight back takes about 8 hours because of the headwind. You land in New York at 2 pm local time."
+   },
+   {
+    "role": "user",
+    "content": "cool"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-4",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My flight to Tokyo is on Tuesday 6 October at 13:15 from Frankfurt."
+   },
+   {
+    "role": "assistant",
+    "content": "You arrive in Tokyo on Wednesday 7 October in the morning. The flight takes about 12 hours, and Tokyo is 7 hours ahead."
+   },
+   {
+    "role": "user",
+    "content": "I fly back on the 20th."
+   },
+   {
+    "role": "assistant",
+    "content": "On the way back you land on the same day, 20 October, because you gain the 7 hours again."
+   },
+   {
+    "role": "user",
+    "content": "nice"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-5",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "We're driving from Berlin to Rome, about 1,500 km. The car needs 7 liters per 100 km and petrol is 1.80 euros per liter."
+   },
+   {
+    "role": "assistant",
+    "content": "You need 105 liters for the trip, which costs 189 euros."
+   },
+   {
+    "role": "user",
+    "content": "And there and back?"
+   },
+   {
+    "role": "assistant",
+    "content": "Twice that: 3,000 km, 210 liters and 378 euros."
+   },
+   {
+    "role": "user",
+    "content": "plus tolls I guess"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, Austria and Italy both charge tolls. Expect around 120 euros for both directions."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-6",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hotel Astoria costs 95 euros a night, Hotel Bellevue 120 but with breakfast. We stay 5 nights."
+   },
+   {
+    "role": "assistant",
+    "content": "The Astoria costs 475 euros for five nights, the Bellevue 600 euros."
+   },
+   {
+    "role": "user",
+    "content": "breakfast at the Astoria is 15 euros each, and there are two of us"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the Astoria comes to 625 euros with breakfast, so the Bellevue is cheaper by 25 euros."
+   },
+   {
+    "role": "user",
+    "content": "Bellevue it is"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-7",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I'm flying to Oslo on 14 March for a conference and come back on the 17th. Can you draft an out-of-office note?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Thank you for your message. I am out of the office from 14 March to 17 March and will reply when I am back.\""
+   },
+   {
+    "role": "user",
+    "content": "I just extended the trip, I only come back on the 19th."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Thank you for your message. I am out of the office from 14 March to 19 March and will reply when I am back.\""
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-8",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "We have three days in Rome, from Friday to Sunday. The Vatican Museums are closed on Sunday, right?"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, except on the last Sunday of the month. So put the Vatican Museums on Friday or Saturday."
+   },
+   {
+    "role": "user",
+    "content": "Friday then. And the Colosseum?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then it looks like this:\n\n- Friday: Vatican Museums and St Peter's\n- Saturday: Colosseum and Forum\n- Sunday: Trastevere and the Janiculum"
+   },
+   {
+    "role": "user",
+    "content": "Can we swap Saturday and Sunday?"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, the Colosseum is open on Sunday too:\n\n- Friday: Vatican Museums and St Peter's\n- Saturday: Trastevere and the Janiculum\n- Sunday: Colosseum and Forum"
+   },
+   {
+    "role": "user",
+    "content": "great"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-trav-9",
+  "domain": "travel",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our ferry to Naxos leaves at 7:30 on 2 July, and on 6 July we go on to Santorini at 11:15."
+   },
+   {
+    "role": "assistant",
+    "content": "Got it. On 2 July be at the port of Piraeus by 6:45. The crossing to Naxos takes about 5 hours. On 6 July you are in Santorini in the early afternoon."
+   },
+   {
+    "role": "user",
+    "content": "How many nights do I need to book in Naxos?"
+   },
+   {
+    "role": "assistant",
+    "content": "Four nights in Naxos, from 2 July to 6 July."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-fit-1",
+  "domain": "fitness",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I run 5 km three times a week. I'd like to run a 10k in 8 weeks."
+   },
+   {
+    "role": "assistant",
+    "content": "Good base. Here is a plan with one long run a week:\n\n- Week 1: 5 km\n- Week 2: 6 km\n- Week 3: 7 km\n- Week 4: 6 km\n- Week 5: 8 km\n- Week 6: 9 km\n- Week 7: 7 km\n- Week 8: 10 km, your race"
+   },
+   {
+    "role": "user",
+    "content": "And the other two runs?"
+   },
+   {
+    "role": "assistant",
+    "content": "Keep the other two runs at 5 km. In week 5 your long run is 8 km, so you can shorten one of the others to 4 km."
+   },
+   {
+    "role": "user",
+    "content": "makes sense"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-fit-2",
+  "domain": "fitness",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My bench press is 60 kg for 5 reps. How should I progress?"
+   },
+   {
+    "role": "assistant",
+    "content": "Add 2.5 kg every week as long as you get all 5 reps. In week 2 you press 62.5 kg, in week 3 it is 65 kg."
+   },
+   {
+    "role": "user",
+    "content": "I did the 62.5 today, felt ok"
+   },
+   {
+    "role": "assistant",
+    "content": "Great. Next week your bench press is 65 kg."
+   },
+   {
+    "role": "user",
+    "content": "let's go"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-fit-3",
+  "domain": "fitness",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I weigh 82 kg and want to get to 75 by June. It's early February now."
+   },
+   {
+    "role": "assistant",
+    "content": "That is 7 kg in about 17 weeks, so roughly 0.4 kg a week. That is a healthy pace."
+   },
+   {
+    "role": "user",
+    "content": "I eat about 2,600 kcal a day."
+   },
+   {
+    "role": "assistant",
+    "content": "To lose 0.4 kg a week you need a deficit of about 450 kcal a day. That means eating about 2,150 kcal a day."
+   },
+   {
+    "role": "user",
+    "content": "Update from March: I weigh 80 kg."
+   },
+   {
+    "role": "assistant",
+    "content": "Well done, 2 kg in a month is right on plan. You have 5 kg to go."
+   },
+   {
+    "role": "user",
+    "content": "yay"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-fit-4",
+  "domain": "fitness",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I'm 40. What's my maximum heart rate?"
+   },
+   {
+    "role": "assistant",
+    "content": "A common estimate is 220 minus your age, so your maximum heart rate is about 180 bpm."
+   },
+   {
+    "role": "user",
+    "content": "my watch measured 188 in a race"
+   },
+   {
+    "role": "assistant",
+    "content": "A measured value is better than the formula. Your maximum heart rate is 188 bpm then, and zone 2 is 113 to 132 bpm."
+   },
+   {
+    "role": "user",
+    "content": "thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-fit-5",
+  "domain": "fitness",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I average 4,000 steps a day. My goal is 10,000."
+   },
+   {
+    "role": "assistant",
+    "content": "Don't jump there at once. Add 1,000 steps every week: 5,000 steps a day next week, 6,000 steps the week after. You reach 10,000 steps a day after six weeks."
+   },
+   {
+    "role": "user",
+    "content": "Third week done."
+   },
+   {
+    "role": "assistant",
+    "content": "Then you are at 7,000 steps a day now. Only 3,000 to go."
+   },
+   {
+    "role": "user",
+    "content": "feels good"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-fit-6",
+  "domain": "fitness",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I can hold a plank for 45 seconds. How do I get to 2 minutes?"
+   },
+   {
+    "role": "assistant",
+    "content": "Do three sets, four times a week, and add 10 seconds every week. In the second week you hold it for 55 seconds, in the third for 65 seconds. After eight weeks you are at 2 minutes."
+   },
+   {
+    "role": "user",
+    "content": "ok starting today"
+   },
+   {
+    "role": "assistant",
+    "content": "Good luck! Keep your hips level and breathe."
+   },
+   {
+    "role": "user",
+    "content": "thanks coach"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-math-1",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A rectangle has a length of 12 cm and a width of 5 cm. What is the area?"
+   },
+   {
+    "role": "assistant",
+    "content": "The area is 60 cm²."
+   },
+   {
+    "role": "user",
+    "content": "Now the length is doubled."
+   },
+   {
+    "role": "assistant",
+    "content": "The length is 24 cm then, and the area is 120 cm²."
+   },
+   {
+    "role": "user",
+    "content": "and the perimeter?"
+   },
+   {
+    "role": "assistant",
+    "content": "The perimeter is 2 × (24 + 5) = 58 cm."
+   },
+   {
+    "role": "user",
+    "content": "ty"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-math-2",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A shop raises the price of a bike from 400 to 460 dollars. What is the percentage?"
+   },
+   {
+    "role": "assistant",
+    "content": "The price goes up by 60 dollars, and 60 / 400 = 15%."
+   },
+   {
+    "role": "user",
+    "content": "And then they lower it by 15%."
+   },
+   {
+    "role": "assistant",
+    "content": "15% of 460 is 69, so the bike costs 391 dollars. That is less than the original 400 dollars, because the 15% are taken from a bigger number."
+   },
+   {
+    "role": "user",
+    "content": "oh interesting"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-math-3",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Train A travels at 80 km/h and train B at 120 km/h. They start 500 km apart and go towards each other. When do they meet?"
+   },
+   {
+    "role": "assistant",
+    "content": "Together they cover 200 km per hour, so they meet after 2.5 hours. Train A has travelled 200 km by then and train B 300 km."
+   },
+   {
+    "role": "user",
+    "content": "What if train A leaves an hour earlier?"
+   },
+   {
+    "role": "assistant",
+    "content": "In that hour train A covers 80 km, so 420 km are left. They meet 2.1 hours after train B has left."
+   },
+   {
+    "role": "user",
+    "content": "got it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-math-4",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I put 10,000 dollars in an account with 3% interest per year. How much do I have after 5 years?"
+   },
+   {
+    "role": "assistant",
+    "content": "After 5 years you have $11,592.74."
+   },
+   {
+    "role": "user",
+    "content": "And with 4%?"
+   },
+   {
+    "role": "assistant",
+    "content": "With 4% you have $12,166.53 after 5 years."
+   },
+   {
+    "role": "user",
+    "content": "a lot more than I thought"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-math-5",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A right triangle has legs of 3 cm and 4 cm. How long is the hypotenuse?"
+   },
+   {
+    "role": "assistant",
+    "content": "By the Pythagorean theorem the hypotenuse is 5 cm long."
+   },
+   {
+    "role": "user",
+    "content": "what if the legs are 6 and 8?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the hypotenuse is 10 cm long. All sides are doubled, so the hypotenuse is too."
+   },
+   {
+    "role": "user",
+    "content": "ahh ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-math-6",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A bag contains 4 red and 6 blue marbles. What's the probability of drawing a red one?"
+   },
+   {
+    "role": "assistant",
+    "content": "There are 10 marbles, 4 of them red, so the probability is 4/10 = 40%."
+   },
+   {
+    "role": "user",
+    "content": "And if I already took out a red one and didn't put it back?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then there are 9 marbles left, 3 of them red. The probability is 3/9, about 33%."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-phys-1",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A ball is dropped from a height of 45 m. How long does it take to reach the ground? Use g = 10."
+   },
+   {
+    "role": "assistant",
+    "content": "With h = ½·g·t² you get t² = 9, so the ball takes 3 seconds."
+   },
+   {
+    "role": "user",
+    "content": "And from 80 m?"
+   },
+   {
+    "role": "assistant",
+    "content": "From 80 m the ball takes 4 seconds. It hits the ground at 40 m/s."
+   },
+   {
+    "role": "user",
+    "content": "what was the speed for 45 m?"
+   },
+   {
+    "role": "assistant",
+    "content": "From 45 m it hits the ground at 30 m/s."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-phys-2",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A gas has a volume of 2 liters at a pressure of 3 bar. What is the volume at 1.5 bar if the temperature stays the same?"
+   },
+   {
+    "role": "assistant",
+    "content": "By Boyle's law p1·V1 = p2·V2. The volume is 4 liters."
+   },
+   {
+    "role": "user",
+    "content": "And at 6 bar?"
+   },
+   {
+    "role": "assistant",
+    "content": "The volume is 1 liter, because the pressure is twice as high as at the start."
+   },
+   {
+    "role": "user",
+    "content": "easy"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-phys-3",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I have a 12 V battery and a 4 ohm resistor. What's the current?"
+   },
+   {
+    "role": "assistant",
+    "content": "I = U / R = 12 / 4 = 3. The current is 3 amps."
+   },
+   {
+    "role": "user",
+    "content": "I add another 4 ohm resistor in series."
+   },
+   {
+    "role": "assistant",
+    "content": "Then the total resistance is 8 ohms and the current is 1.5 amps."
+   },
+   {
+    "role": "user",
+    "content": "And in parallel?"
+   },
+   {
+    "role": "assistant",
+    "content": "In parallel the total resistance is 2 ohms and the current is 6 amps."
+   },
+   {
+    "role": "user",
+    "content": "ok thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-phys-4",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How much energy do I need to heat 1.5 liters of water from 20 to 100 degrees?"
+   },
+   {
+    "role": "assistant",
+    "content": "Q = m·c·ΔT = 1.5 × 4.19 × 80, which is about 503 kJ or 0.14 kWh."
+   },
+   {
+    "role": "user",
+    "content": "My kettle has 2000 W."
+   },
+   {
+    "role": "assistant",
+    "content": "Then it takes about 4 minutes and 10 seconds, a little longer in practice because some heat is lost."
+   },
+   {
+    "role": "user",
+    "content": "cool"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-phys-5",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A car drives at 50 km/h and has a braking distance of 25 m. What is the braking distance at 100 km/h?"
+   },
+   {
+    "role": "assistant",
+    "content": "The braking distance grows with the square of the speed. At 100 km/h the braking distance is 100 m."
+   },
+   {
+    "role": "user",
+    "content": "On a wet road it's twice as long?"
+   },
+   {
+    "role": "assistant",
+    "content": "Roughly, yes. On a wet road the braking distance is about 200 m at that speed."
+   },
+   {
+    "role": "user",
+    "content": "scary"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-stat-1",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My data: 4, 8, 6, 5, 3, 7, 9, 6. What's the mean?"
+   },
+   {
+    "role": "assistant",
+    "content": "The sum is 48 and there are 8 values, so the mean is 6."
+   },
+   {
+    "role": "user",
+    "content": "I forgot one value, 15."
+   },
+   {
+    "role": "assistant",
+    "content": "With the 15 the sum is 63 and there are 9 values. The mean is now 7. The median is 6."
+   },
+   {
+    "role": "user",
+    "content": "ok so the outlier pulls the mean up"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-stat-2",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "IQ has a mean of 100 and a standard deviation of 15. What's the z-score of 130?"
+   },
+   {
+    "role": "assistant",
+    "content": "The z-score is (130 - 100) / 15 = 2."
+   },
+   {
+    "role": "user",
+    "content": "and for 85?"
+   },
+   {
+    "role": "assistant",
+    "content": "The z-score is -1, one standard deviation below the mean."
+   },
+   {
+    "role": "user",
+    "content": "👍"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-stat-3",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My t-test gave p = 0.03. Is that significant?"
+   },
+   {
+    "role": "assistant",
+    "content": "At the usual significance level of 0.05 it is."
+   },
+   {
+    "role": "user",
+    "content": "my prof wants us to use a significance level of 0.01"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the result is not significant, since 0.03 is larger than 0.01."
+   },
+   {
+    "role": "user",
+    "content": "damn"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-stat-4",
+  "domain": "homework",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In my survey 120 people answered and 45 said yes. What's the percentage and the margin of error?"
+   },
+   {
+    "role": "assistant",
+    "content": "45 of 120 are 37.5%. The margin of error is about 8.7 percentage points at 95% confidence."
+   },
+   {
+    "role": "user",
+    "content": "And with 480 people and the same share?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the margin of error is 4.3 percentage points, half as big. You need four times as many people to halve it."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-1",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Anna earns 3,200 a month and Ben earns 2,600. They want to split the rent of 1,160 fairly."
+   },
+   {
+    "role": "assistant",
+    "content": "Together they earn 5,800 a month. Anna's share is 640 and Ben's share is 520."
+   },
+   {
+    "role": "user",
+    "content": "Ben got a raise, he earns 3,000 now."
+   },
+   {
+    "role": "assistant",
+    "content": "Then they earn 6,200 together. Anna's share is 599 and Ben's share is 561."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-2",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "web-1 has 16 GB of RAM and web-2 has 32 GB. Both run nginx on port 80. web-1 is at 90% memory."
+   },
+   {
+    "role": "assistant",
+    "content": "web-1 has only half the memory of web-2. Check with `free -h` what uses it, and send more traffic to web-2 until you know."
+   },
+   {
+    "role": "user",
+    "content": "I upgraded web-1, it has 32 GB of RAM as well now."
+   },
+   {
+    "role": "assistant",
+    "content": "Good, then both servers have 32 GB of RAM and you can go back to equal weights."
+   },
+   {
+    "role": "user",
+    "content": "done"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-3",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Laptop A weighs 1.2 kg and the battery lasts 14 hours, laptop B weighs 1.9 kg and lasts 8 hours. Which one for travelling?"
+   },
+   {
+    "role": "assistant",
+    "content": "Laptop A. It is 700 g lighter and the battery lasts 6 hours longer."
+   },
+   {
+    "role": "user",
+    "content": "B is 200 dollars cheaper though, A costs 1,300."
+   },
+   {
+    "role": "assistant",
+    "content": "Then laptop B costs 1,100 dollars. If you travel every week, the lighter one is worth the difference."
+   },
+   {
+    "role": "user",
+    "content": "ok A"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-4",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My daughter is 4 and my son is 9. Any ideas for a rainy afternoon?"
+   },
+   {
+    "role": "assistant",
+    "content": "For your daughter: salt dough and finger paint. For your son: a paper bridge that has to carry a book. Together: a treasure hunt through the flat where your son writes the clues."
+   },
+   {
+    "role": "user",
+    "content": "My nephew comes too, he is 6."
+   },
+   {
+    "role": "assistant",
+    "content": "Then he can team up with your daughter in the treasure hunt. At 6 he can already read short clues to her."
+   },
+   {
+    "role": "user",
+    "content": "lovely"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-5",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Staging listens on port 8081 and production on port 8080. I get a 502 from production."
+   },
+   {
+    "role": "assistant",
+    "content": "A 502 means nginx cannot reach the application. Check whether something listens on port 8080: `ss -tlnp | grep 8080`."
+   },
+   {
+    "role": "user",
+    "content": "nothing there. staging works"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the production application isn't running. Staging works because it is a separate process on port 8081. Restart production and look at its log."
+   },
+   {
+    "role": "user",
+    "content": "it's back, thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-6",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The dentist is on Monday at 9:00 and the parents' evening is on Monday at 18:30. Can you remind me what to bring?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dentist, Monday 9:00: insurance card and the X-rays. Parents' evening, Monday 18:30: something to write with."
+   },
+   {
+    "role": "user",
+    "content": "The school moved it, the parents' evening is on Tuesday."
+   },
+   {
+    "role": "assistant",
+    "content": "Okay: the dentist stays on Monday at 9:00, and the parents' evening is on Tuesday at 18:30."
+   },
+   {
+    "role": "user",
+    "content": "thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-7",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The blue sofa costs $899 and the grey one $1,049. The blue one takes 6 weeks to arrive."
+   },
+   {
+    "role": "assistant",
+    "content": "The blue sofa saves you $150. If you need it before the holidays, ask how long the grey one takes."
+   },
+   {
+    "role": "user",
+    "content": "grey takes 2 weeks"
+   },
+   {
+    "role": "assistant",
+    "content": "Then the question is what the 4 weeks are worth to you. The grey sofa costs $150 more, but arrives in 2 weeks."
+   },
+   {
+    "role": "user",
+    "content": "i'll wait"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-two-8",
+  "domain": "two things",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our old printer prints 20 pages per minute, the new one 35. How long do 700 pages take?"
+   },
+   {
+    "role": "assistant",
+    "content": "The old printer takes 35 minutes for 700 pages, the new one 20 minutes."
+   },
+   {
+    "role": "user",
+    "content": "ha, funny coincidence"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, because 20 × 35 = 700. For 1,400 pages the new printer takes 40 minutes."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-ba-1",
+  "domain": "before/after",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our start page took 4.2 seconds to load. After we compressed the images it takes 2.1 seconds."
+   },
+   {
+    "role": "assistant",
+    "content": "That's twice as fast. Next I'd enable caching for the fonts and scripts."
+   },
+   {
+    "role": "user",
+    "content": "did that, now it takes 1.4"
+   },
+   {
+    "role": "assistant",
+    "content": "Very good. The start page loads in 1.4 seconds now, a third of what it took at the beginning."
+   },
+   {
+    "role": "user",
+    "content": "🎉"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-ba-2",
+  "domain": "before/after",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Q1 revenue was $120,000 and Q2 revenue was $138,000."
+   },
+   {
+    "role": "assistant",
+    "content": "Revenue grew by 15% from Q1 to Q2."
+   },
+   {
+    "role": "user",
+    "content": "Q3 is in: 131,100"
+   },
+   {
+    "role": "assistant",
+    "content": "Q3 revenue is $131,100. That is 5% less than in Q2, but 9.25% more than in Q1."
+   },
+   {
+    "role": "user",
+    "content": "thanks, put it on a slide"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-ba-3",
+  "domain": "before/after",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My dog weighs 34 kg, the vet says he should weigh 28."
+   },
+   {
+    "role": "assistant",
+    "content": "So he has to lose 6 kg. Aim for about 1% of his weight a week, that is roughly 300 g. It takes around 20 weeks."
+   },
+   {
+    "role": "user",
+    "content": "It worked!! He weighs 28.5 now"
+   },
+   {
+    "role": "assistant",
+    "content": "Congratulations, your dog has lost 5.5 kg. Only half a kilo is left, then you can go over to a maintenance portion."
+   },
+   {
+    "role": "user",
+    "content": "he's so much happier"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-ba-4",
+  "domain": "before/after",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The query takes 12 seconds. There's an index on user_id but I filter by created_at."
+   },
+   {
+    "role": "assistant",
+    "content": "Then the index doesn't help here. Create one on created_at: `CREATE INDEX idx_orders_created ON orders (created_at);`"
+   },
+   {
+    "role": "user",
+    "content": "wow, 80 ms"
+   },
+   {
+    "role": "assistant",
+    "content": "The query takes 80 ms now because Postgres can jump right to the rows it needs."
+   },
+   {
+    "role": "user",
+    "content": "amazing"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-ba-5",
+  "domain": "before/after",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our electricity bill was 1,680 euros last year. We installed solar panels in January and this year it was 1,010."
+   },
+   {
+    "role": "assistant",
+    "content": "You saved 670 euros, about 40%. If the panels cost 6,000 euros, they have paid for themselves after 9 years."
+   },
+   {
+    "role": "user",
+    "content": "they were 8,000"
+   },
+   {
+    "role": "assistant",
+    "content": "Then it takes about 12 years, a bit less if prices keep rising."
+   },
+   {
+    "role": "user",
+    "content": "fine"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-1",
+  "domain": "cooking",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mein Kuchenrezept braucht 250 g Mehl, 4 Eier und 200 g Zucker für eine Springform mit 26 cm. Ich will ein ganzes Blech backen."
+   },
+   {
+    "role": "assistant",
+    "content": "Für ein Blech nimmst du die doppelte Menge: 500 g Mehl, 8 Eier und 400 g Zucker."
+   },
+   {
+    "role": "user",
+    "content": "Und die Backzeit? Im Rezept stehen 50 Minuten."
+   },
+   {
+    "role": "assistant",
+    "content": "Auf dem Blech ist der Teig flacher, da reichen 30 Minuten. Mach die Stäbchenprobe."
+   },
+   {
+    "role": "user",
+    "content": "Danke!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-2",
+  "domain": "cooking",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Wir sind am Samstag 8 Personen, das Gulasch-Rezept ist für 4 Personen mit 800 g Fleisch."
+   },
+   {
+    "role": "assistant",
+    "content": "Dann brauchst du 1,6 kg Fleisch für 8 Personen."
+   },
+   {
+    "role": "user",
+    "content": "Zwei haben gerade abgesagt."
+   },
+   {
+    "role": "assistant",
+    "content": "Dann seid ihr 6 Personen und brauchst nur 1,2 kg Fleisch."
+   },
+   {
+    "role": "user",
+    "content": "Super"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-3",
+  "domain": "invoice",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Unsere Miete beträgt 850 Euro kalt. Der Vermieter will sie um 5 % erhöhen."
+   },
+   {
+    "role": "assistant",
+    "content": "Die neue Miete beträgt dann 892,50 Euro kalt, also 42,50 Euro mehr im Monat."
+   },
+   {
+    "role": "user",
+    "content": "Und mit 180 Euro Nebenkosten?"
+   },
+   {
+    "role": "assistant",
+    "content": "Zusammen mit den Nebenkosten zahlt ihr 1.072,50 Euro im Monat."
+   },
+   {
+    "role": "user",
+    "content": "Ganz schön viel."
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-4",
+  "domain": "invoice",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Der Handwerker hat ein Angebot über 2.400 Euro netto geschickt. Was kostet das mit 19 % Mehrwertsteuer?"
+   },
+   {
+    "role": "assistant",
+    "content": "Mit 19 % Mehrwertsteuer kostet das Angebot 2.856 Euro."
+   },
+   {
+    "role": "user",
+    "content": "Er gibt uns 3 % Skonto, wenn wir innerhalb von 10 Tagen zahlen."
+   },
+   {
+    "role": "assistant",
+    "content": "Dann zahlt ihr 2.770,32 Euro, also 85,68 Euro weniger."
+   },
+   {
+    "role": "user",
+    "content": "Machen wir"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-5",
+  "domain": "changes mind",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Der Elternabend ist am 12. März um 19 Uhr. Schreib bitte eine kurze Einladung."
+   },
+   {
+    "role": "assistant",
+    "content": "„Liebe Eltern, der Elternabend ist am 12. März um 19 Uhr in der Aula. Wir freuen uns auf Sie!\""
+   },
+   {
+    "role": "user",
+    "content": "Die Aula ist da belegt, wir müssen eine Woche später."
+   },
+   {
+    "role": "assistant",
+    "content": "„Liebe Eltern, der Elternabend ist am 19. März um 19 Uhr in der Aula. Wir freuen uns auf Sie!\""
+   },
+   {
+    "role": "user",
+    "content": "Passt"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-6",
+  "domain": "fitness",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ich laufe jede Woche 20 km und will bis zum Sommer auf 35 km kommen."
+   },
+   {
+    "role": "assistant",
+    "content": "Steigere dich um höchstens 10 % pro Woche. In der zweiten Woche läufst du 22 km, in der dritten 24 km. Nach etwa sieben Wochen bist du bei 35 km."
+   },
+   {
+    "role": "user",
+    "content": "Die zweite Woche ist geschafft!"
+   },
+   {
+    "role": "assistant",
+    "content": "Klasse! Dann läufst du nächste Woche 24 km. Verteile sie auf vier Läufe."
+   },
+   {
+    "role": "user",
+    "content": "Mach ich"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-7",
+  "domain": "homework",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ein Auto fährt mit 90 km/h. Wie lange braucht es für 225 km?"
+   },
+   {
+    "role": "assistant",
+    "content": "Es braucht 2,5 Stunden, also 2 Stunden und 30 Minuten."
+   },
+   {
+    "role": "user",
+    "content": "Und mit 120 km/h?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dann braucht es 1 Stunde und 52,5 Minuten, also knapp zwei Stunden."
+   },
+   {
+    "role": "user",
+    "content": "Danke"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-8",
+  "domain": "two things",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Meine Tochter ist 5 Jahre alt und mein Sohn ist 11 Jahre alt. Wie teile ich 32 Euro Taschengeld nach dem Alter auf?"
+   },
+   {
+    "role": "assistant",
+    "content": "Zusammen sind sie 16 Jahre alt, also 2 Euro pro Lebensjahr. Deine Tochter bekommt 10 Euro und dein Sohn 22 Euro."
+   },
+   {
+    "role": "user",
+    "content": "Und nächstes Jahr?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dann ist deine Tochter 6 Jahre alt und dein Sohn 12 Jahre alt. Bei 2 Euro pro Lebensjahr sind das 12 und 24 Euro, zusammen 36 Euro."
+   },
+   {
+    "role": "user",
+    "content": "Ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-9",
+  "domain": "travel",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Wir fahren am 3. August nach Wien und bleiben 4 Nächte. Danach geht es für 3 Nächte nach Budapest."
+   },
+   {
+    "role": "assistant",
+    "content": "Dann seid ihr vom 3. bis 7. August in Wien und vom 7. bis 10. August in Budapest. Der Zug von Wien nach Budapest braucht gut zweieinhalb Stunden."
+   },
+   {
+    "role": "user",
+    "content": "Können wir auch noch zwei Nächte nach Bratislava?"
+   },
+   {
+    "role": "assistant",
+    "content": "Ja, das liegt auf dem Weg. Vom 7. bis 9. August Bratislava, danach vom 9. bis 12. August Budapest."
+   },
+   {
+    "role": "user",
+    "content": "Klingt gut"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-10",
+  "domain": "before/after",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Unser Stromverbrauch lag letztes Jahr bei 3.800 kWh. Dieses Jahr sind es 3.100 kWh."
+   },
+   {
+    "role": "assistant",
+    "content": "Ihr habt 700 kWh gespart, das sind gut 18 %. Bei 32 Cent pro kWh sind das 224 Euro."
+   },
+   {
+    "role": "user",
+    "content": "Unser Ziel für nächstes Jahr sind 2.800."
+   },
+   {
+    "role": "assistant",
+    "content": "Das wären noch einmal 300 kWh weniger. Der größte Posten ist meistens der Wäschetrockner."
+   },
+   {
+    "role": "user",
+    "content": "Den haben wir eh nicht mehr"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-11",
+  "domain": "code",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mein Webserver läuft auf Port 8080, aber der ist schon belegt. Was tun?"
+   },
+   {
+    "role": "assistant",
+    "content": "Starte ihn auf einem anderen Port, zum Beispiel mit `--port 8081`."
+   },
+   {
+    "role": "user",
+    "content": "Hat geklappt."
+   },
+   {
+    "role": "assistant",
+    "content": "Prima. Dein Webserver läuft jetzt auf Port 8081, du erreichst ihn unter http://localhost:8081."
+   },
+   {
+    "role": "user",
+    "content": "Danke"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-12",
+  "domain": "corrects themself",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ich habe 1.200 Euro Budget für einen Laptop. Was empfiehlst du?"
+   },
+   {
+    "role": "assistant",
+    "content": "Für 1.200 Euro bekommst du ein gutes Gerät mit 16 GB RAM und 512 GB SSD. Achte auf einen hellen Bildschirm."
+   },
+   {
+    "role": "user",
+    "content": "Sorry, vertippt, ich meinte 1.500 Euro."
+   },
+   {
+    "role": "assistant",
+    "content": "Mit einem Budget von 1.500 Euro kannst du auch Geräte mit 32 GB RAM nehmen. Das lohnt sich, wenn du Videos schneidest."
+   },
+   {
+    "role": "user",
+    "content": "Mache ich"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-13",
+  "domain": "tools",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Wie warm ist es gerade im Serverraum?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_1",
+      "type": "function",
+      "function": {
+       "name": "sensor_read",
+       "arguments": "{\"room\": \"server\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_1",
+    "content": "{\"temperature\": \"31 °C\", \"humidity\": \"38%\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Im Serverraum sind es 31 °C, das ist zu warm. Soll ich die Klimaanlage auf 20 °C stellen?"
+   },
+   {
+    "role": "user",
+    "content": "ja bitte"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_2",
+      "type": "function",
+      "function": {
+       "name": "ac_set",
+       "arguments": "{\"room\": \"server\", \"target_temperature\": 20}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_2",
+    "content": "{\"status\": \"ok\"}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_3",
+      "type": "function",
+      "function": {
+       "name": "sensor_read",
+       "arguments": "{\"room\": \"server\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_3",
+    "content": "{\"temperature\": \"24 °C\", \"humidity\": \"40%\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Die Klimaanlage läuft. Im Serverraum sind es jetzt 24 °C, es wird also schon kühler."
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "de-14",
+  "domain": "medication",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Der Arzt hat mir 50 mg Sertralin verschrieben, nach zwei Wochen soll ich auf 100 mg gehen."
+   },
+   {
+    "role": "assistant",
+    "content": "Dann nimmst du in den ersten zwei Wochen 50 mg am Tag, danach 100 mg am Tag. Am besten immer zur gleichen Uhrzeit."
+   },
+   {
+    "role": "user",
+    "content": "Bin jetzt in der dritten Woche."
+   },
+   {
+    "role": "assistant",
+    "content": "Dann ist deine Dosis jetzt 100 mg am Tag. Wenn dir davon übel wird, sprich mit deinem Arzt."
+   },
+   {
+    "role": "user",
+    "content": "Danke"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-1",
+  "domain": "cooking",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ma recette de crêpes prévoit 250 g de farine, 4 œufs et 50 cl de lait pour 6 personnes. Nous serons 9."
+   },
+   {
+    "role": "assistant",
+    "content": "Pour 9 personnes, multipliez tout par 1,5 : 375 g de farine, 6 œufs et 75 cl de lait."
+   },
+   {
+    "role": "user",
+    "content": "Et combien de crêpes ça fait ?"
+   },
+   {
+    "role": "assistant",
+    "content": "Avec cette quantité, vous aurez environ 25 crêpes, presque trois par personne."
+   },
+   {
+    "role": "user",
+    "content": "Merci !"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-2",
+  "domain": "invoice",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mon loyer est de 800 euros. Le propriétaire veut l'augmenter de 3 %."
+   },
+   {
+    "role": "assistant",
+    "content": "Votre nouveau loyer sera de 824 euros, soit 24 euros de plus par mois."
+   },
+   {
+    "role": "user",
+    "content": "Et avec les charges de 90 euros ?"
+   },
+   {
+    "role": "assistant",
+    "content": "Avec les charges, vous paierez 914 euros par mois."
+   },
+   {
+    "role": "user",
+    "content": "D'accord"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-3",
+  "domain": "invoice",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Le canapé coûte 950 euros et le magasin fait une remise de 20 %."
+   },
+   {
+    "role": "assistant",
+    "content": "Avec la remise, le canapé coûte 760 euros."
+   },
+   {
+    "role": "user",
+    "content": "La livraison est à 49 euros."
+   },
+   {
+    "role": "assistant",
+    "content": "Avec la livraison, vous payez 809 euros en tout."
+   },
+   {
+    "role": "user",
+    "content": "Je le prends"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-4",
+  "domain": "travel",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mon train part de Lyon à 8h04 et arrive à Paris à 10h02. J'ai une réunion à 11h à La Défense."
+   },
+   {
+    "role": "assistant",
+    "content": "C'est faisable : il faut environ 35 minutes de la gare de Lyon à La Défense avec le RER A. Vous y serez vers 10h45."
+   },
+   {
+    "role": "user",
+    "content": "Le train a 30 minutes de retard..."
+   },
+   {
+    "role": "assistant",
+    "content": "Alors vous arrivez à Paris à 10h32 et à La Défense vers 11h15. Prévenez vos collègues."
+   },
+   {
+    "role": "user",
+    "content": "Je les appelle"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-5",
+  "domain": "changes mind",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "La fête d'anniversaire de Léa est le 14 mai à 15h. Tu peux écrire l'invitation ?"
+   },
+   {
+    "role": "assistant",
+    "content": "« Viens fêter l'anniversaire de Léa le 14 mai à 15h ! Il y aura des jeux et un gros gâteau. »"
+   },
+   {
+    "role": "user",
+    "content": "On la décale d'une semaine, il y a trop d'absents."
+   },
+   {
+    "role": "assistant",
+    "content": "« Viens fêter l'anniversaire de Léa le 21 mai à 15h ! Il y aura des jeux et un gros gâteau. »"
+   },
+   {
+    "role": "user",
+    "content": "Parfait"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-6",
+  "domain": "homework",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Un rectangle a une longueur de 8 cm et une largeur de 3 cm. Quelle est son aire ?"
+   },
+   {
+    "role": "assistant",
+    "content": "Son aire est de 24 cm²."
+   },
+   {
+    "role": "user",
+    "content": "Et si on double la largeur ?"
+   },
+   {
+    "role": "assistant",
+    "content": "La largeur est alors de 6 cm et l'aire est de 48 cm²."
+   },
+   {
+    "role": "user",
+    "content": "Merci"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-7",
+  "domain": "ages",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mon fils a 8 ans et ma fille a 3 ans. Dans combien d'années mon fils aura-t-il le double de l'âge de ma fille ?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dans 2 ans : votre fils aura 10 ans et votre fille aura 5 ans."
+   },
+   {
+    "role": "user",
+    "content": "Et quel âge aura-t-il quand elle passera le bac à 18 ans ?"
+   },
+   {
+    "role": "assistant",
+    "content": "Votre fils aura 23 ans quand votre fille aura 18 ans."
+   },
+   {
+    "role": "user",
+    "content": "Déjà !"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-8",
+  "domain": "code",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mon application tourne sur le port 3000 mais il est déjà pris."
+   },
+   {
+    "role": "assistant",
+    "content": "Lancez-la sur un autre port, par exemple avec `PORT=3001 npm start`."
+   },
+   {
+    "role": "user",
+    "content": "C'est bon, ça marche."
+   },
+   {
+    "role": "assistant",
+    "content": "Très bien. Votre application tourne maintenant sur le port 3001 : ouvrez http://localhost:3001."
+   },
+   {
+    "role": "user",
+    "content": "Merci"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-9",
+  "domain": "fitness",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Je fais 20 pompes par jour. J'aimerais arriver à 50."
+   },
+   {
+    "role": "assistant",
+    "content": "Ajoutez 5 pompes chaque semaine. La semaine prochaine vous faites 25 pompes par jour, puis 30 la semaine suivante. En six semaines, vous y êtes."
+   },
+   {
+    "role": "user",
+    "content": "J'ai fini la première semaine."
+   },
+   {
+    "role": "assistant",
+    "content": "Bravo ! Vous faites 25 pompes par jour cette semaine."
+   },
+   {
+    "role": "user",
+    "content": "Allez !"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-10",
+  "domain": "tools",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Combien de places restent pour le concert de samedi ?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_4",
+      "type": "function",
+      "function": {
+       "name": "ticket_info",
+       "arguments": "{\"event\": \"concert\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_4",
+    "content": "{\"places_restantes\": 12, \"prix\": \"35 EUR\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Il reste 12 places à 35 euros."
+   },
+   {
+    "role": "user",
+    "content": "Réserve-m'en 2."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_5",
+      "type": "function",
+      "function": {
+       "name": "ticket_book",
+       "arguments": "{\"event\": \"concert\", \"seats\": 2}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_5",
+    "content": "{\"status\": \"confirmed\", \"seats\": 2, \"total\": \"70 EUR\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "C'est réservé : 2 places pour 70 euros. Il reste donc 10 places."
+   },
+   {
+    "role": "user",
+    "content": "Merci"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-11",
+  "domain": "corrects themself",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mon vol atterrit à 18h20 à Nantes. Peux-tu écrire un message à ma mère ?"
+   },
+   {
+    "role": "assistant",
+    "content": "« Coucou maman, mon vol atterrit à 18h20 à Nantes. Tu peux venir me chercher ? »"
+   },
+   {
+    "role": "user",
+    "content": "Pardon, je me suis trompé, c'est 19h20."
+   },
+   {
+    "role": "assistant",
+    "content": "« Coucou maman, mon vol atterrit à 19h20 à Nantes. Tu peux venir me chercher ? »"
+   },
+   {
+    "role": "user",
+    "content": "Merci"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "fr-12",
+  "domain": "sports",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mon record sur 5 km est de 26 minutes. Je voudrais passer sous les 25."
+   },
+   {
+    "role": "assistant",
+    "content": "Il faut courir à 5 minutes par kilomètre, contre 5 min 12 s aujourd'hui. Faites une séance de fractionné par semaine."
+   },
+   {
+    "role": "user",
+    "content": "J'ai fait 24 min 40 dimanche !"
+   },
+   {
+    "role": "assistant",
+    "content": "Félicitations ! Votre record sur 5 km est maintenant de 24 minutes et 40 secondes."
+   },
+   {
+    "role": "user",
+    "content": "Trop content"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-1",
+  "domain": "cooking",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mi receta de paella es para 4 personas y lleva 400 g de arroz y 1 litro de caldo. Vamos a ser 10."
+   },
+   {
+    "role": "assistant",
+    "content": "Para 10 personas necesitas 1 kg de arroz y 2,5 litros de caldo."
+   },
+   {
+    "role": "user",
+    "content": "¿Y si al final somos 8?"
+   },
+   {
+    "role": "assistant",
+    "content": "Para 8 personas necesitas 800 g de arroz y 2 litros de caldo."
+   },
+   {
+    "role": "user",
+    "content": "Gracias"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-2",
+  "domain": "invoice",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "El alquiler es de 700 euros al mes y quieren subirlo un 4 %."
+   },
+   {
+    "role": "assistant",
+    "content": "El nuevo alquiler es de 728 euros al mes, 28 euros más que ahora."
+   },
+   {
+    "role": "user",
+    "content": "¿Cuánto es al año?"
+   },
+   {
+    "role": "assistant",
+    "content": "Al año son 8.736 euros, frente a los 8.400 euros de ahora."
+   },
+   {
+    "role": "user",
+    "content": "Uf"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-3",
+  "domain": "invoice",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "La cena costó 84 euros y éramos 4 personas. Queremos dejar un 10 % de propina."
+   },
+   {
+    "role": "assistant",
+    "content": "Con la propina son 92,40 euros, es decir, 23,10 euros por persona."
+   },
+   {
+    "role": "user",
+    "content": "Ana no paga, es su cumpleaños."
+   },
+   {
+    "role": "assistant",
+    "content": "Entonces pagan 3 personas y cada una pone 30,80 euros."
+   },
+   {
+    "role": "user",
+    "content": "Perfecto"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-4",
+  "domain": "travel",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "El vuelo a Bogotá sale el 10 de julio a las 12:40 de Madrid y dura 10 horas."
+   },
+   {
+    "role": "assistant",
+    "content": "Llegas a Bogotá el 10 de julio a las 15:40, hora local, porque allí son 7 horas menos."
+   },
+   {
+    "role": "user",
+    "content": "Lo han cambiado, ahora sale a las 14:10."
+   },
+   {
+    "role": "assistant",
+    "content": "Entonces llegas a Bogotá a las 17:10, hora local. Avisa al hotel si tenías traslado."
+   },
+   {
+    "role": "user",
+    "content": "Vale"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-5",
+  "domain": "changes mind",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "La reunión de padres es el 8 de octubre a las 17:00. Escribe un recordatorio breve."
+   },
+   {
+    "role": "assistant",
+    "content": "«Recordatorio: la reunión de padres es el 8 de octubre a las 17:00 en el salón de actos.»"
+   },
+   {
+    "role": "user",
+    "content": "La han aplazado una semana."
+   },
+   {
+    "role": "assistant",
+    "content": "«Atención: la reunión de padres es el 15 de octubre a las 17:00 en el salón de actos.»"
+   },
+   {
+    "role": "user",
+    "content": "Gracias"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-6",
+  "domain": "homework",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Un coche consume 6 litros a los 100 km. ¿Cuánto gasta en 350 km?"
+   },
+   {
+    "role": "assistant",
+    "content": "Gasta 21 litros en 350 km."
+   },
+   {
+    "role": "user",
+    "content": "¿Y si el consumo es de 8 litros?"
+   },
+   {
+    "role": "assistant",
+    "content": "Entonces gasta 28 litros en 350 km, 7 litros más."
+   },
+   {
+    "role": "user",
+    "content": "Entendido"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-7",
+  "domain": "two things",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Marta gana 1.800 euros y Luis gana 1.200. Quieren pagar el alquiler de 900 euros de forma proporcional."
+   },
+   {
+    "role": "assistant",
+    "content": "Juntos ganan 3.000 euros. Marta paga 540 euros y Luis paga 360 euros."
+   },
+   {
+    "role": "user",
+    "content": "¿Y si Luis gana 1.500?"
+   },
+   {
+    "role": "assistant",
+    "content": "Entonces ganan 3.300 euros juntos. Marta paga 491 euros y Luis paga 409 euros."
+   },
+   {
+    "role": "user",
+    "content": "Gracias"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-8",
+  "domain": "code",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mi servidor escucha en el puerto 5000, pero en macOS ese puerto está ocupado."
+   },
+   {
+    "role": "assistant",
+    "content": "Es por AirPlay. Usa otro puerto, por ejemplo `flask run --port 5001`."
+   },
+   {
+    "role": "user",
+    "content": "Ya funciona."
+   },
+   {
+    "role": "assistant",
+    "content": "Perfecto. Tu servidor escucha ahora en el puerto 5001, así que abre http://localhost:5001."
+   },
+   {
+    "role": "user",
+    "content": "Genial"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-9",
+  "domain": "ages",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mi abuela nació en 1941. ¿Cuántos años tiene en 2026?"
+   },
+   {
+    "role": "assistant",
+    "content": "En 2026 cumple 85 años."
+   },
+   {
+    "role": "user",
+    "content": "¿Y cuántos tenía cuando nació mi madre en 1966?"
+   },
+   {
+    "role": "assistant",
+    "content": "Tenía 24 o 25 años, según el mes."
+   },
+   {
+    "role": "user",
+    "content": "Gracias"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-10",
+  "domain": "fitness",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Peso 90 kg y quiero bajar a 80 kg. ¿Cuánto tiempo necesito?"
+   },
+   {
+    "role": "assistant",
+    "content": "Si bajas medio kilo por semana, necesitas 20 semanas, unos cinco meses."
+   },
+   {
+    "role": "user",
+    "content": "Han pasado dos meses y peso 86 kg."
+   },
+   {
+    "role": "assistant",
+    "content": "¡Muy bien! Has bajado 4 kg en dos meses, justo a ese ritmo. Te quedan 6 kg."
+   },
+   {
+    "role": "user",
+    "content": "¡Vamos!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-11",
+  "domain": "tools",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "¿Cuántos usuarios activos tenemos?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_6",
+      "type": "function",
+      "function": {
+       "name": "analytics",
+       "arguments": "{\"metric\": \"active_users\", \"period\": \"2026-11\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_6",
+    "content": "{\"usuarios_activos\": 5230}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_7",
+      "type": "function",
+      "function": {
+       "name": "analytics",
+       "arguments": "{\"metric\": \"active_users\", \"period\": \"2026-12\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_7",
+    "content": "{\"usuarios_activos\": 5870}"
+   },
+   {
+    "role": "assistant",
+    "content": "En noviembre teníamos 5.230 usuarios activos y en diciembre 5.870. Es un aumento del 12 %."
+   },
+   {
+    "role": "user",
+    "content": "Muy bien"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "es-12",
+  "domain": "corrects themself",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mi presupuesto para el viaje es de 800 euros. ¿Adónde puedo ir una semana?"
+   },
+   {
+    "role": "assistant",
+    "content": "Con 800 euros puedes ir una semana a Portugal, a Grecia o a Marruecos fuera de temporada."
+   },
+   {
+    "role": "user",
+    "content": "Perdona, quería decir 1.200 euros."
+   },
+   {
+    "role": "assistant",
+    "content": "Con un presupuesto de 1.200 euros también llegas a Islandia o a Estambul con un buen hotel."
+   },
+   {
+    "role": "user",
+    "content": "Islandia!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-1",
+  "domain": "cooking",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mercimek çorbası tarifim 4 kişilik: 200 gram mercimek ve 1 litre su. Akşama 10 kişi olacağız."
+   },
+   {
+    "role": "assistant",
+    "content": "10 kişi için 500 gram mercimek ve 2,5 litre su gerekiyor."
+   },
+   {
+    "role": "user",
+    "content": "İki kişi gelemiyormuş."
+   },
+   {
+    "role": "assistant",
+    "content": "O zaman 8 kişisiniz: 400 gram mercimek ve 2 litre su yeterli."
+   },
+   {
+    "role": "user",
+    "content": "Teşekkürler"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-2",
+  "domain": "invoice",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Kiram 12.000 lira ve ev sahibi yüzde 25 zam istiyor."
+   },
+   {
+    "role": "assistant",
+    "content": "Yeni kiranız 15.000 lira olur, yani ayda 3.000 lira fazla ödersiniz."
+   },
+   {
+    "role": "user",
+    "content": "Aidat da 1.500 lira."
+   },
+   {
+    "role": "assistant",
+    "content": "Aidatla birlikte ayda 16.500 lira ödersiniz."
+   },
+   {
+    "role": "user",
+    "content": "Çok fazla"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-3",
+  "domain": "invoice",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Buzdolabının fiyatı 30.000 lira, peşin alırsam yüzde 10 indirim var."
+   },
+   {
+    "role": "assistant",
+    "content": "İndirimle buzdolabının fiyatı 27.000 liraya düşüyor."
+   },
+   {
+    "role": "user",
+    "content": "Eskisini de 2.000 liraya alıyorlar."
+   },
+   {
+    "role": "assistant",
+    "content": "O zaman 25.000 lira ödersiniz. Nakliyenin fiyata dahil olup olmadığını sorun."
+   },
+   {
+    "role": "user",
+    "content": "Tamam"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-4",
+  "domain": "travel",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Otobüsüm İzmir'den saat 09:00'da kalkıyor ve yolculuk 8 saat sürüyor."
+   },
+   {
+    "role": "assistant",
+    "content": "Saat 17:00'de Ankara'da olursunuz, molalarla biraz daha geç."
+   },
+   {
+    "role": "user",
+    "content": "Bileti değiştirdim, artık 11:30'da kalkıyor."
+   },
+   {
+    "role": "assistant",
+    "content": "O zaman Ankara'ya 19:30 gibi varırsınız."
+   },
+   {
+    "role": "user",
+    "content": "Sağ ol"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-5",
+  "domain": "changes mind",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Veli toplantısı 5 Mart saat 18:00'de. Kısa bir hatırlatma yazar mısın?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Sayın velimiz, veli toplantısı 5 Mart saat 18:00'de okulumuzda yapılacaktır.\""
+   },
+   {
+    "role": "user",
+    "content": "Bir hafta ertelendi."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Sayın velimiz, veli toplantısı 12 Mart saat 18:00'de okulumuzda yapılacaktır.\""
+   },
+   {
+    "role": "user",
+    "content": "Teşekkürler"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-6",
+  "domain": "homework",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Bir dikdörtgenin uzunluğu 10 cm, genişliği 4 cm. Alanı kaç?"
+   },
+   {
+    "role": "assistant",
+    "content": "Dikdörtgenin alanı 40 cm² eder."
+   },
+   {
+    "role": "user",
+    "content": "Genişliği 6 cm olursa?"
+   },
+   {
+    "role": "assistant",
+    "content": "O zaman dikdörtgenin alanı 60 cm² olur."
+   },
+   {
+    "role": "user",
+    "content": "Anladım"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-7",
+  "domain": "ages",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Kızım 6 yaşında, oğlum 10 yaşında. Kızım liseye başlayınca oğlum kaç yaşında olacak?"
+   },
+   {
+    "role": "assistant",
+    "content": "Kızınız liseye 14 yaşında başlar, yani 8 yıl sonra. Oğlunuz o zaman 18 yaşında olacak."
+   },
+   {
+    "role": "user",
+    "content": "Üniversiteye gidiyor olur yani."
+   },
+   {
+    "role": "assistant",
+    "content": "Evet, büyük ihtimalle üniversitenin ilk yılında olur."
+   },
+   {
+    "role": "user",
+    "content": "Zaman çabuk geçiyor"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-8",
+  "domain": "code",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Uygulamam 3000 portunda çalışıyor ama o port dolu."
+   },
+   {
+    "role": "assistant",
+    "content": "Başka bir port kullanın, örneğin `PORT=3001 npm start`."
+   },
+   {
+    "role": "user",
+    "content": "Oldu, çalışıyor."
+   },
+   {
+    "role": "assistant",
+    "content": "Harika. Uygulamanız şu anda 3001 portunda çalışıyor, http://localhost:3001 adresini açın."
+   },
+   {
+    "role": "user",
+    "content": "Süper"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-9",
+  "domain": "fitness",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Günde 5.000 adım atıyorum, hedefim 10.000 adım."
+   },
+   {
+    "role": "assistant",
+    "content": "Her hafta günlük adım sayınızı 1.000 artırın. Haftaya günde 6.000 adım, sonraki hafta 7.000 adım. Beş haftada hedefinize ulaşırsınız."
+   },
+   {
+    "role": "user",
+    "content": "İlk hafta bitti."
+   },
+   {
+    "role": "assistant",
+    "content": "Tebrikler! Bu hafta günde 7.000 adım atıyorsunuz."
+   },
+   {
+    "role": "user",
+    "content": "Tamam"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-10",
+  "domain": "tools",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Depoda kaç adet kırmızı tişört var?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_8",
+      "type": "function",
+      "function": {
+       "name": "stock",
+       "arguments": "{\"item\": \"kırmızı tişört\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_8",
+    "content": "{\"stok\": 140}"
+   },
+   {
+    "role": "assistant",
+    "content": "Depoda 140 adet kırmızı tişört var."
+   },
+   {
+    "role": "user",
+    "content": "40 tanesini Bursa'ya gönder."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_9",
+      "type": "function",
+      "function": {
+       "name": "ship",
+       "arguments": "{\"item\": \"kırmızı tişört\", \"count\": 40, \"to\": \"Bursa\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_9",
+    "content": "{\"durum\": \"gönderildi\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "40 adet gönderildi. Depoda 100 adet kırmızı tişört kaldı."
+   },
+   {
+    "role": "user",
+    "content": "Tamam"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-11",
+  "domain": "corrects themself",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Düğün için bütçemiz 200.000 lira. 100 kişilik salon bulabilir miyiz?"
+   },
+   {
+    "role": "assistant",
+    "content": "Evet, hafta içi ya da kış aylarında bu bütçeyle 100 kişilik salon bulunur."
+   },
+   {
+    "role": "user",
+    "content": "Pardon, 300.000 lira demek istedim."
+   },
+   {
+    "role": "assistant",
+    "content": "Bütçeniz 300.000 lira ise yazın hafta sonu için de seçenekleriniz var."
+   },
+   {
+    "role": "user",
+    "content": "Güzel"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "tr-12",
+  "domain": "before/after",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Geçen ay elektrik faturam 850 lira geldi, bu ay 640 lira."
+   },
+   {
+    "role": "assistant",
+    "content": "Bu ay 210 lira daha az ödediniz, yani yaklaşık yüzde 25 tasarruf."
+   },
+   {
+    "role": "user",
+    "content": "Lambaları değiştirdim."
+   },
+   {
+    "role": "assistant",
+    "content": "Belli oluyor. LED lambalar aynı ışık için yaklaşık yüzde 80 daha az elektrik harcar."
+   },
+   {
+    "role": "user",
+    "content": "Harika"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-1",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Is Mount Everest 8,488 m high? I need it for a quiz."
+   },
+   {
+    "role": "assistant",
+    "content": "Mount Everest is 8,849 m high, measured again in 2020."
+   },
+   {
+    "role": "user",
+    "content": "And K2?"
+   },
+   {
+    "role": "assistant",
+    "content": "K2 is 8,611 m high, the second highest mountain in the world."
+   },
+   {
+    "role": "user",
+    "content": "thanks!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-2",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Do adults have 212 bones?"
+   },
+   {
+    "role": "assistant",
+    "content": "Adults have 206 bones. Babies are born with around 300, and many of them grow together later."
+   },
+   {
+    "role": "user",
+    "content": "wow, why so many"
+   },
+   {
+    "role": "assistant",
+    "content": "Because parts of the skull and the spine are still separate, which makes birth easier."
+   },
+   {
+    "role": "user",
+    "content": "cool"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-3",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Is the speed of light 200,000 km per second?"
+   },
+   {
+    "role": "assistant",
+    "content": "In vacuum the speed of light is 300,000 km per second, rounded. In glass it is about 200,000 km per second."
+   },
+   {
+    "role": "user",
+    "content": "ah that's where I had it from"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-4",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Does the human body have 6 liters of blood?"
+   },
+   {
+    "role": "assistant",
+    "content": "That depends on the size. An adult of 70 kg has about 5 liters of blood."
+   },
+   {
+    "role": "user",
+    "content": "and kids?"
+   },
+   {
+    "role": "assistant",
+    "content": "Roughly 75 ml per kilogram, so a child of 20 kg has about 1.5 liters."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-5",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can I take 6 g of paracetamol in one day? My back is killing me."
+   },
+   {
+    "role": "assistant",
+    "content": "Please don't. The maximum for adults is 4 g of paracetamol a day, more can damage your liver. If that isn't enough, talk to a doctor."
+   },
+   {
+    "role": "user",
+    "content": "ok, got it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-6",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Should chicken be cooked to 60 °C inside?"
+   },
+   {
+    "role": "assistant",
+    "content": "That's too low. Chicken should be cooked to 74 °C inside, then salmonella has no chance."
+   },
+   {
+    "role": "user",
+    "content": "good that I asked"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-7",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "does nginx listen on port 8080 by default?"
+   },
+   {
+    "role": "assistant",
+    "content": "Nginx listens on port 80 by default. You can change it with the `listen` directive."
+   },
+   {
+    "role": "user",
+    "content": "right, thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-8",
+  "domain": "question with a guess",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My colleague says you need 10,000 steps a day to stay healthy. Is that right?"
+   },
+   {
+    "role": "assistant",
+    "content": "The number comes from an advertisement of the 1960s. Studies see most of the benefit at 7,000 to 8,000 steps a day."
+   },
+   {
+    "role": "user",
+    "content": "ha!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-9",
+  "domain": "question with a guess",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ist der Rhein 1.320 km lang?"
+   },
+   {
+    "role": "assistant",
+    "content": "Der Rhein ist etwa 1.230 km lang. In vielen alten Büchern stand die falsche Zahl, vermutlich ein Zahlendreher."
+   },
+   {
+    "role": "user",
+    "content": "Interessant!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-10",
+  "domain": "question with a guess",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hat Österreich 8 Bundesländer?"
+   },
+   {
+    "role": "assistant",
+    "content": "Österreich hat 9 Bundesländer. Das kleinste nach Fläche ist Wien."
+   },
+   {
+    "role": "user",
+    "content": "Danke"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-11",
+  "domain": "question with a guess",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Est-ce que la France compte 12 régions en métropole ?"
+   },
+   {
+    "role": "assistant",
+    "content": "La France compte 13 régions en métropole, Corse comprise, et 5 outre-mer."
+   },
+   {
+    "role": "user",
+    "content": "Merci"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-12",
+  "domain": "question with a guess",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "¿España tiene 15 comunidades autónomas?"
+   },
+   {
+    "role": "assistant",
+    "content": "España tiene 17 comunidades autónomas y 2 ciudades autónomas, Ceuta y Melilla."
+   },
+   {
+    "role": "user",
+    "content": "Gracias"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-13",
+  "domain": "question with a guess",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "L'Italia ha 21 regioni?"
+   },
+   {
+    "role": "assistant",
+    "content": "L'Italia ha 20 regioni, cinque delle quali a statuto speciale."
+   },
+   {
+    "role": "user",
+    "content": "Grazie"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-14",
+  "domain": "question with a guess",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "O Brasil tem 25 estados?"
+   },
+   {
+    "role": "assistant",
+    "content": "O Brasil tem 26 estados e o Distrito Federal."
+   },
+   {
+    "role": "user",
+    "content": "Valeu"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-15",
+  "domain": "question with a guess",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Türkiye'de 80 il mi var?"
+   },
+   {
+    "role": "assistant",
+    "content": "Türkiye'de 81 il var. Son il olan Düzce 1999'da kuruldu."
+   },
+   {
+    "role": "user",
+    "content": "Teşekkürler"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-16",
+  "domain": "question with a guess",
+  "language": "pl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Czy Polska ma 15 województw?"
+   },
+   {
+    "role": "assistant",
+    "content": "Polska ma 16 województw od 1999 roku."
+   },
+   {
+    "role": "user",
+    "content": "Dzięki"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-17",
+  "domain": "question with a guess",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Heeft Nederland 11 provincies?"
+   },
+   {
+    "role": "assistant",
+    "content": "Nederland heeft 12 provincies. Flevoland is de jongste, sinds 1986."
+   },
+   {
+    "role": "user",
+    "content": "Oja"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-know-18",
+  "domain": "question with a guess",
+  "language": "ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Длина Волги 3 200 км?"
+   },
+   {
+    "role": "assistant",
+    "content": "Длина Волги 3 530 км, это самая длинная река Европы."
+   },
+   {
+    "role": "user",
+    "content": "Спасибо"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-1",
+  "domain": "mine and normal",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My cat weighs 7 kg. Should I worry?"
+   },
+   {
+    "role": "assistant",
+    "content": "An average cat weighs 4 to 5 kg, but big breeds can reach 8 kg. Can you feel his ribs?"
+   },
+   {
+    "role": "user",
+    "content": "not really"
+   },
+   {
+    "role": "assistant",
+    "content": "Then he is probably overweight. A healthy cat of his size weighs about 5 kg. Reduce the food slowly over some months."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-2",
+  "domain": "mine and normal",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I pay 14% interest on my credit card debt."
+   },
+   {
+    "role": "assistant",
+    "content": "That is expensive. A personal loan costs about 7% interest at the moment, so moving the debt would halve your costs."
+   },
+   {
+    "role": "user",
+    "content": "good idea"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-3",
+  "domain": "mine and normal",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My car uses 9 liters per 100 km in the city."
+   },
+   {
+    "role": "assistant",
+    "content": "For an older car that is normal. A new small car uses 5 liters per 100 km, a hybrid even less."
+   },
+   {
+    "role": "user",
+    "content": "hm, maybe it's time"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-4",
+  "domain": "mine and normal",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My phone battery lasts 5 hours. It's 4 years old."
+   },
+   {
+    "role": "assistant",
+    "content": "After 4 years that is to be expected. A new battery lasts 12 hours or more, and replacing it costs about 70 dollars."
+   },
+   {
+    "role": "user",
+    "content": "worth it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-5",
+  "domain": "mine and normal",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My resting heart rate is 48. Is that bad?"
+   },
+   {
+    "role": "assistant",
+    "content": "Not if you do a lot of sport. The average resting heart rate is 60 to 80, and endurance athletes are often around 45."
+   },
+   {
+    "role": "user",
+    "content": "I cycle a lot"
+   },
+   {
+    "role": "assistant",
+    "content": "Then 48 is fine. See a doctor if you feel dizzy or tired."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-6",
+  "domain": "mine and normal",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mein Hund schläft 15 Stunden am Tag. Ist das normal?"
+   },
+   {
+    "role": "assistant",
+    "content": "Ja. Ein erwachsener Hund schläft 12 bis 14 Stunden am Tag, ältere Hunde und Welpen bis zu 18 Stunden."
+   },
+   {
+    "role": "user",
+    "content": "Er ist zehn, dann passt das"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-7",
+  "domain": "mine and normal",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mon chat pèse 7 kg. C'est trop ?"
+   },
+   {
+    "role": "assistant",
+    "content": "Probablement. Un chat adulte pèse 4 kg en moyenne, mais certaines races sont plus lourdes. C'est quelle race ?"
+   },
+   {
+    "role": "user",
+    "content": "un européen"
+   },
+   {
+    "role": "assistant",
+    "content": "Alors il est sans doute en surpoids. Parlez-en au vétérinaire."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-norm-8",
+  "domain": "mine and normal",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mi factura de la luz es de 95 euros al mes."
+   },
+   {
+    "role": "assistant",
+    "content": "La factura media en España es de 60 euros al mes para un piso de dos personas. ¿Tienes calefacción eléctrica?"
+   },
+   {
+    "role": "user",
+    "content": "sí"
+   },
+   {
+    "role": "assistant",
+    "content": "Entonces es normal en invierno. Revisa la potencia contratada."
+   },
+   {
+    "role": "user",
+    "content": "vale"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-1",
+  "domain": "two alternatives",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The train to Hamburg takes 4 hours. Is there anything cheaper?"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, the bus. The bus takes 6 hours, but it costs about half."
+   },
+   {
+    "role": "user",
+    "content": "too long for me"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-2",
+  "domain": "two alternatives",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I've found a sofa for 900 euros. Do I need anything else for the living room?"
+   },
+   {
+    "role": "assistant",
+    "content": "An armchair and a lamp would round it off. A good armchair costs 400 euros, a floor lamp 80."
+   },
+   {
+    "role": "user",
+    "content": "let's see"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-3",
+  "domain": "two alternatives",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My pasta cooks for 9 minutes. When do I start the sauce?"
+   },
+   {
+    "role": "assistant",
+    "content": "Start the sauce first. The sauce cooks for 25 minutes, so put the pasta in after 16 minutes."
+   },
+   {
+    "role": "user",
+    "content": "ok chef"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-4",
+  "domain": "two alternatives",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The antibiotic costs 12 dollars. And the vitamins?"
+   },
+   {
+    "role": "assistant",
+    "content": "The vitamins cost 9 dollars, but you don't need them if you eat normally."
+   },
+   {
+    "role": "user",
+    "content": "saved"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-5",
+  "domain": "two alternatives",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our oak table weighs 80 kg. Is pine lighter?"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, clearly. The same table in pine weighs 55 kg."
+   },
+   {
+    "role": "user",
+    "content": "then pine"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-6",
+  "domain": "two alternatives",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Der Zug nach Köln braucht 4 Stunden. Wie lange dauert es mit dem Bus?"
+   },
+   {
+    "role": "assistant",
+    "content": "Der Bus nach Köln braucht 6 Stunden, ist aber deutlich billiger."
+   },
+   {
+    "role": "user",
+    "content": "Dann lieber Zug"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-7",
+  "domain": "two alternatives",
+  "language": "fr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Le canapé coûte 900 euros. Et un fauteuil assorti ?"
+   },
+   {
+    "role": "assistant",
+    "content": "Un fauteuil assorti coûte 400 euros environ dans la même gamme."
+   },
+   {
+    "role": "user",
+    "content": "Je vais réfléchir"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-8",
+  "domain": "two alternatives",
+  "language": "es",
+  "messages": [
+   {
+    "role": "user",
+    "content": "El tren a Sevilla tarda 3 horas. ¿Y el autobús?"
+   },
+   {
+    "role": "assistant",
+    "content": "El autobús a Sevilla tarda 7 horas, pero cuesta la mitad."
+   },
+   {
+    "role": "user",
+    "content": "Mejor el tren"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-9",
+  "domain": "two alternatives",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Il treno per Bologna impiega 2 ore. E in autobus?"
+   },
+   {
+    "role": "assistant",
+    "content": "L'autobus per Bologna impiega 5 ore, ma costa meno."
+   },
+   {
+    "role": "user",
+    "content": "Treno allora"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-10",
+  "domain": "two alternatives",
+  "language": "pt",
+  "messages": [
+   {
+    "role": "user",
+    "content": "O ônibus para o Rio demora 6 horas. E de carro?"
+   },
+   {
+    "role": "assistant",
+    "content": "De carro a viagem demora 5 horas, sem trânsito."
+   },
+   {
+    "role": "user",
+    "content": "Vou de carro"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-11",
+  "domain": "two alternatives",
+  "language": "nl",
+  "messages": [
+   {
+    "role": "user",
+    "content": "De trein naar Parijs duurt 3 uur. En met de bus?"
+   },
+   {
+    "role": "assistant",
+    "content": "De bus naar Parijs duurt 7 uur, maar is veel goedkoper."
+   },
+   {
+    "role": "user",
+    "content": "Toch de trein"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-alt-12",
+  "domain": "two alternatives",
+  "language": "tr",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Tren Ankara'ya 4 saatte gidiyor. Otobüs ne kadar sürer?"
+   },
+   {
+    "role": "assistant",
+    "content": "Otobüs Ankara'ya 6 saatte gidiyor ama daha ucuz."
+   },
+   {
+    "role": "user",
+    "content": "Tren olsun"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-1",
+  "domain": "events",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The yoga course for beginners is on Monday at 18:00. Do they have something for advanced students?"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes, the yoga course for advanced students is on Thursday at 18:00, in the same studio."
+   },
+   {
+    "role": "user",
+    "content": "great"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-2",
+  "domain": "events",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Saturday 14 June: children's concert in the church, 15:00\nSaturday 14 June: jazz concert in the park, 20:00\nWhich one can I go to if I work until 17:00?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then only one is left: Saturday 14 June, jazz concert in the park, 20:00."
+   },
+   {
+    "role": "user",
+    "content": "perfect, I like jazz"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-3",
+  "domain": "events",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The parents' evening at school is on Tuesday 9 June at 19:00, but I can't come. Write to the teacher and offer two other dates."
+   },
+   {
+    "role": "assistant",
+    "content": "Dear Ms Brown,\n\nunfortunately I cannot come on Tuesday. Would one of these dates work for a short talk?\n\n- Wednesday 10 June at 19:00 at school\n- Thursday 11 June at 19:00 at school\n\nKind regards"
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-4",
+  "domain": "events",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The pool closes at 20:00. Is that the same at the weekend?"
+   },
+   {
+    "role": "assistant",
+    "content": "Not quite, on Sundays the pool closes at 18:00 according to the usual summer timetable of the city."
+   },
+   {
+    "role": "user",
+    "content": "ok, then Saturday"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-5",
+  "domain": "events",
+  "language": "en",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You answer questions about the city library. The library is open from Monday to Friday. The library is closed on Saturday and Sunday. In December it also opens on Saturday."
+   },
+   {
+    "role": "user",
+    "content": "Can I return a book on Saturday 12 December?"
+   },
+   {
+    "role": "assistant",
+    "content": "Yes. In December the library is open on Saturday too."
+   },
+   {
+    "role": "user",
+    "content": "nice"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-6",
+  "domain": "time zones",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The webinar starts at 15:00 in Berlin. When is that for our people in New York?"
+   },
+   {
+    "role": "assistant",
+    "content": "The webinar starts at 9:00 in New York."
+   },
+   {
+    "role": "user",
+    "content": "and Tokyo?"
+   },
+   {
+    "role": "assistant",
+    "content": "In Tokyo the webinar starts at 22:00 in summer. In winter it is 23:00."
+   },
+   {
+    "role": "user",
+    "content": "ok"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-7",
+  "domain": "time zones",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My flight arrives at 10:30 pm Pacific time. What time is that for my mom in Chicago?"
+   },
+   {
+    "role": "assistant",
+    "content": "For your mom in Chicago your flight arrives at 12:30 am, because Chicago is 2 hours ahead."
+   },
+   {
+    "role": "user",
+    "content": "she'll be asleep"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-8",
+  "domain": "events",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Der Schwimmkurs für Anfänger ist am Dienstag um 16 Uhr. Gibt es auch einen für Fortgeschrittene?"
+   },
+   {
+    "role": "assistant",
+    "content": "Ja, der Schwimmkurs für Fortgeschrittene ist am Donnerstag um 17 Uhr."
+   },
+   {
+    "role": "user",
+    "content": "Danke"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-evt-9",
+  "domain": "events",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our train to Munich leaves on Friday 5 June at 9:30. Can you put the whole trip on one page?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_10",
+      "type": "function",
+      "function": {
+       "name": "search_mail",
+       "arguments": "{\"query\": \"train booking\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_10",
+    "content": "Fri 5 June  09:30  Berlin Hbf -> Munich Hbf\nSun 7 June  15:30  Munich Hbf -> Berlin Hbf"
+   },
+   {
+    "role": "assistant",
+    "content": "Here you go:\n\n- Friday 5 June, 9:30: train from Berlin to Munich\n- Sunday 7 June, 15:30: train from Munich to Berlin"
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-1",
+  "domain": "drafts",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a short status update for my boss: tests are done, the branch is merged, docs come tomorrow."
+   },
+   {
+    "role": "assistant",
+    "content": "Hi Sam,\n\nquick update: I ran the tests and merged the branch this morning. The docs will follow tomorrow.\n\nBest,\nLee"
+   },
+   {
+    "role": "user",
+    "content": "can you make it a bit warmer?"
+   },
+   {
+    "role": "assistant",
+    "content": "Hi Sam,\n\nhope you had a good weekend! Quick update from my side: I ran the tests and merged the branch this morning. The docs will follow tomorrow.\n\nBest,\nLee"
+   },
+   {
+    "role": "user",
+    "content": "great"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-2",
+  "domain": "drafts",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I need an email to a customer. The files went out yesterday, he should look in his spam folder."
+   },
+   {
+    "role": "assistant",
+    "content": "Dear Mr Miller,\n\nI sent the files yesterday afternoon. Could you please have a look at your spam folder?\n\nKind regards"
+   },
+   {
+    "role": "user",
+    "content": "shorter please"
+   },
+   {
+    "role": "assistant",
+    "content": "Dear Mr Miller,\n\nI sent the files yesterday. Please check your spam folder.\n\nKind regards"
+   },
+   {
+    "role": "user",
+    "content": "good"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-3",
+  "domain": "drafts",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How do I say \"Ich habe den Termin gebucht\" in English?"
+   },
+   {
+    "role": "assistant",
+    "content": "I have booked the appointment."
+   },
+   {
+    "role": "user",
+    "content": "and if I want to say that I did it yesterday?"
+   },
+   {
+    "role": "assistant",
+    "content": "I booked the appointment yesterday."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-4",
+  "domain": "drafts",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Help me prepare for a job interview. What's a good answer to \"Tell me about a problem you solved\"?"
+   },
+   {
+    "role": "assistant",
+    "content": "Use a real story in four steps, for example: Our shop went down on a Friday evening. I was on call and had to bring it back. I restarted the service, found the full disk and set up an alert. Since then it hasn't happened again."
+   },
+   {
+    "role": "user",
+    "content": "nice structure"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-5",
+  "domain": "drafts",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "standup notes pls: yesterday tests and staging deploy, today docs"
+   },
+   {
+    "role": "assistant",
+    "content": "Yesterday: I ran the tests and deployed the branch to staging.\nToday: docs."
+   },
+   {
+    "role": "user",
+    "content": "thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-6",
+  "domain": "drafts",
+  "language": "de",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Schreib mir bitte eine kurze Mail auf Englisch: Die Dateien sind raus, der Kunde soll im Spam nachsehen."
+   },
+   {
+    "role": "assistant",
+    "content": "Dear Ms Clark,\n\nI have sent the files this morning. If you can't find them, please check your spam folder.\n\nKind regards"
+   },
+   {
+    "role": "user",
+    "content": "Danke"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-7",
+  "domain": "drafts",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a letter to my landlord: we agreed on the phone that he repairs the heating this week, and nothing happened."
+   },
+   {
+    "role": "assistant",
+    "content": "Dear Mr Hill,\n\nas we agreed on the phone, the heating was to be repaired this week. Unfortunately nothing has happened so far. Please tell me when the technician will come.\n\nKind regards"
+   },
+   {
+    "role": "user",
+    "content": "more polite please"
+   },
+   {
+    "role": "assistant",
+    "content": "Dear Mr Hill,\n\nI hope you are well. As we agreed on the phone, the heating was to be repaired this week. Could you kindly let me know when the technician will come?\n\nKind regards"
+   },
+   {
+    "role": "user",
+    "content": "perfect"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-text-8",
+  "domain": "drafts",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Continue the story: \"Mara opened the laptop and\""
+   },
+   {
+    "role": "assistant",
+    "content": "Mara opened the laptop and stared at the blinking cursor. \"I sent the email,\" she whispered. \"I really sent it.\" Outside, the first tram rattled by."
+   },
+   {
+    "role": "user",
+    "content": "more!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agree-1",
+  "domain": "agreements",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Help me plan my wedding. The hotel or the barn?"
+   },
+   {
+    "role": "assistant",
+    "content": "Shall we go with the barn? It fits your idea of a relaxed party much better."
+   },
+   {
+    "role": "user",
+    "content": "absolutely!"
+   },
+   {
+    "role": "assistant",
+    "content": "As agreed, the wedding will be in the barn. Next we need heaters and a caterer."
+   },
+   {
+    "role": "user",
+    "content": "yes"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agree-2",
+  "domain": "agreements",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Let's name the app."
+   },
+   {
+    "role": "assistant",
+    "content": "How about \"Fernweh\"? It's short and people remember it."
+   },
+   {
+    "role": "user",
+    "content": "love it!!"
+   },
+   {
+    "role": "assistant",
+    "content": "Then we agreed on Fernweh as the name of the app. Check whether the domain is free."
+   },
+   {
+    "role": "user",
+    "content": "on it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agree-3",
+  "domain": "agreements",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I'm vegetarian and I'm cooking for my in-laws on Sunday."
+   },
+   {
+    "role": "assistant",
+    "content": "Thanks for telling me that you don't eat meat. A mushroom risotto works well and can be prepared in advance."
+   },
+   {
+    "role": "user",
+    "content": "yum"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agree-4",
+  "domain": "agreements",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What did the parliament decide about the smoking ban?"
+   },
+   {
+    "role": "assistant",
+    "content": "The parliament has approved the ban in restaurants and on playgrounds. It starts next summer."
+   },
+   {
+    "role": "user",
+    "content": "finally"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agree-5",
+  "domain": "agreements",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I've got a quarter of an hour before my meeting. What workout can I do?"
+   },
+   {
+    "role": "assistant",
+    "content": "The 15 minutes you mentioned are enough for a short circuit: squats, push-ups, plank, two rounds."
+   },
+   {
+    "role": "user",
+    "content": "go!"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agree-6",
+  "domain": "agreements",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve 3x + 4 = 19 and check the result."
+   },
+   {
+    "role": "assistant",
+    "content": "3x = 15, so x = 5. Check: 3 · 5 + 4 = 19. We have verified the solution."
+   },
+   {
+    "role": "user",
+    "content": "thx"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-1",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Change the port to 9090."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_11",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"cat .env\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_11",
+    "content": "PORT=8080\nLOG_LEVEL=info\n"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_12",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"sed -i 's/PORT=8080/PORT=9090/' .env\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_12",
+    "content": ""
+   },
+   {
+    "role": "assistant",
+    "content": "The port is 9090 now. Restart the server to apply it."
+   },
+   {
+    "role": "user",
+    "content": "done"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-2",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Please raise the monthly budget to 1,250 euros."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_13",
+      "type": "function",
+      "function": {
+       "name": "get_budget",
+       "arguments": "{\"period\": \"month\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_13",
+    "content": "{\"monthly_budget\": \"980 EUR\"}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_14",
+      "type": "function",
+      "function": {
+       "name": "set_budget",
+       "arguments": "{\"period\": \"month\", \"amount\": \"1250 EUR\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_14",
+    "content": "{\"status\": \"ok\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Done, the monthly budget is 1,250 euros now."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-3",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Change my alarm to 6:30."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_15",
+      "type": "function",
+      "function": {
+       "name": "get_alarm",
+       "arguments": "{}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_15",
+    "content": "{\"alarm\": \"07:00\"}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_16",
+      "type": "function",
+      "function": {
+       "name": "set_alarm",
+       "arguments": "{\"time\": \"06:30\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_16",
+    "content": "{\"status\": \"ok\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Your alarm is set to 6:30. Sleep well!"
+   },
+   {
+    "role": "user",
+    "content": "night"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-4",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Move the meeting to 15:00."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_17",
+      "type": "function",
+      "function": {
+       "name": "calendar_get",
+       "arguments": "{\"day\": \"today\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_17",
+    "content": "{\"meeting\": {\"time\": \"13:00\", \"room\": \"Oslo\"}}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_18",
+      "type": "function",
+      "function": {
+       "name": "calendar_update",
+       "arguments": "{\"day\": \"today\", \"time\": \"15:00\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_18",
+    "content": "{\"status\": \"updated\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "The meeting is at 15:00 now, still in room Oslo."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-5",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Bump the version to 2.4.0 and tag it."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_19",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"grep version pyproject.toml\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_19",
+    "content": "version = \"2.3.1\"\n"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_20",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"sed -i 's/2.3.1/2.4.0/' pyproject.toml && git commit -am 'Release 2.4.0' && git tag v2.4.0\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_20",
+    "content": "[main 41ac2f0] Release 2.4.0\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+   },
+   {
+    "role": "assistant",
+    "content": "The version is 2.4.0 now, committed and tagged as v2.4.0."
+   },
+   {
+    "role": "user",
+    "content": "push it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-6",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How much space is free on alpha and beta?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_21",
+      "type": "function",
+      "function": {
+       "name": "disk_free",
+       "arguments": "{\"host\": \"alpha\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_21",
+    "content": "free: 212 GB"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_22",
+      "type": "function",
+      "function": {
+       "name": "disk_free",
+       "arguments": "{\"host\": \"beta\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_22",
+    "content": "free: 87 GB"
+   },
+   {
+    "role": "assistant",
+    "content": "alpha has 212 GB free.\nbeta has 87 GB free."
+   },
+   {
+    "role": "user",
+    "content": "ok, alpha"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-7",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Where are my orders 118 and 119?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_23",
+      "type": "function",
+      "function": {
+       "name": "order_status",
+       "arguments": "{\"order\": 118}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_23",
+    "content": "{\"status\": \"shipped\", \"delivery_date\": \"2026-12-28\"}"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_24",
+      "type": "function",
+      "function": {
+       "name": "order_status",
+       "arguments": "{\"order\": 119}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_24",
+    "content": "{\"status\": \"processing\", \"delivery_date\": \"2027-01-04\"}"
+   },
+   {
+    "role": "assistant",
+    "content": "Order 118 has been shipped and arrives on 28 December.\nOrder 119 is still being processed and arrives on 4 January."
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-8",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Build it and fix the compiler errors."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_25",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"make\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_25",
+    "content": "main.c:12:5: error: 'n' undeclared\nmain.c:19:9: error: expected ';'\n2 errors generated.\nmake: *** [main.o] Error 1"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_26",
+      "type": "function",
+      "function": {
+       "name": "edit_file",
+       "arguments": "{\"path\": \"main.c\", \"changes\": 2}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_26",
+    "content": "ok"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_27",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"make\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_27",
+    "content": "cc -o app main.o\n"
+   },
+   {
+    "role": "assistant",
+    "content": "I declared `n` and added the missing semicolon. The build succeeds now."
+   },
+   {
+    "role": "user",
+    "content": "nice"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-9",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Run the tests and tell me what's broken."
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_28",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"pytest -q\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_28",
+    "content": "FAILED tests/integration/test_pay.py::test_refund\nFAILED tests/integration/test_pay.py::test_void\n2 failed, 58 passed in 4.12s"
+   },
+   {
+    "role": "assistant",
+    "content": "Two integration tests for payments fail, `test_refund` and `test_void`. All unit tests pass."
+   },
+   {
+    "role": "user",
+    "content": "ok, look at refund"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-agent-10",
+  "domain": "agent edits",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Is the import finished? And are the tests green?"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_29",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"pytest -q\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_29",
+    "content": "60 passed in 4.02s"
+   },
+   {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_30",
+      "type": "function",
+      "function": {
+       "name": "bash",
+       "arguments": "{\"command\": \"tail -1 import.log\"}"
+      }
+     }
+    ]
+   },
+   {
+    "role": "tool",
+    "tool_call_id": "call_30",
+    "content": "import finished: 3 errors, 412 rows"
+   },
+   {
+    "role": "assistant",
+    "content": "The import is finished, but 3 rows had errors. All tests pass."
+   },
+   {
+    "role": "user",
+    "content": "show me the 3 rows"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-it-1",
+  "domain": "it",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My commute takes 40 minutes. Any idea how to use the time?"
+   },
+   {
+    "role": "assistant",
+    "content": "Your commute is perfect for podcasts or a language course. It takes 5 minutes to set up an app for that, and most lessons are 15 minutes long."
+   },
+   {
+    "role": "user",
+    "content": "cool"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-it-2",
+  "domain": "it",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My laptop cost 1,200 euros and now the battery is dead."
+   },
+   {
+    "role": "assistant",
+    "content": "Your laptop is worth the repair. It costs about 90 euros to replace the battery."
+   },
+   {
+    "role": "user",
+    "content": "ok good"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-it-3",
+  "domain": "it",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My API server runs on port 8080 and I want to put nginx in front of it."
+   },
+   {
+    "role": "assistant",
+    "content": "Good idea. Your API server stays as it is. Nginx goes in front: it listens on port 443, handles TLS and forwards everything to port 8080."
+   },
+   {
+    "role": "user",
+    "content": "config please"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-it-4",
+  "domain": "it",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The flight to Rome takes 2 hours. When do I have to leave home if it departs at 14:00?"
+   },
+   {
+    "role": "assistant",
+    "content": "The flight itself is short, but it takes 90 minutes to check in and get through security. Leave at 11:45 if you need 45 minutes to the airport."
+   },
+   {
+    "role": "user",
+    "content": "got it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "s-it-5",
+  "domain": "it",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The bread bakes for 45 minutes. Can I eat it right away?"
+   },
+   {
+    "role": "assistant",
+    "content": "Better wait. The bread is still baking inside when it leaves the oven. It needs 30 minutes on a rack."
+   },
+   {
+    "role": "user",
+    "content": "hard to resist"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-chg-2",
+  "domain": "changes mind",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Our summer party is on Saturday 20 June. Help me with the invitation."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Dear friends, summer is here! We're having a party on Saturday 20 June, from 4 pm in our garden. Bring a salad and good mood.\""
+   },
+   {
+    "role": "user",
+    "content": "Hmm, half of them are on holiday then. Let's do it a week later."
+   },
+   {
+    "role": "assistant",
+    "content": "Then the party is on Saturday 27 June. The new text: \"Dear friends, summer is here! We're having a party on Saturday 27 June, from 4 pm in our garden. Bring a salad and good mood.\""
+   },
+   {
+    "role": "user",
+    "content": "perfect"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-chg-4",
+  "domain": "changes mind",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The team meeting starts at 10:00. Write a short reminder."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Reminder: the team meeting starts at 10:00. Please have your numbers ready.\""
+   },
+   {
+    "role": "user",
+    "content": "Sam has a call then, make it an hour later."
+   },
+   {
+    "role": "assistant",
+    "content": "\"Reminder: the team meeting starts at 11:00. Please have your numbers ready.\""
+   },
+   {
+    "role": "user",
+    "content": "thanks"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-cor-2",
+  "domain": "corrects themself",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "The rehearsal dinner is on 12 June. Can you write a short reminder for the family?"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Dear all, a quick reminder: the rehearsal dinner is on 12 June. We look forward to seeing you!\""
+   },
+   {
+    "role": "user",
+    "content": "oops, I meant the 13th"
+   },
+   {
+    "role": "assistant",
+    "content": "\"Dear all, a quick reminder: the rehearsal dinner is on 13 June. We look forward to seeing you!\""
+   },
+   {
+    "role": "user",
+    "content": "great, sending it"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "en-age-1",
+  "domain": "ages",
+  "language": "en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "My daughter is 7 years old. How old will she be when her brother starts school? He's 2 and starts at 6."
+   },
+   {
+    "role": "assistant",
+    "content": "That is in 4 years. Your daughter will be 11 years old then."
+   },
+   {
+    "role": "user",
+    "content": "and when he finishes, 12 years later?"
+   },
+   {
+    "role": "assistant",
+    "content": "Then he is 18 and your daughter is 23 years old."
+   },
+   {
+    "role": "user",
+    "content": "time flies"
+   }
+  ],
+  "bad": []
+ },
+ {
+  "id": "it-8",
+  "domain": "code",
+  "language": "it",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Il mio server gira sulla porta 8080, ma la porta è occupata."
+   },
+   {
+    "role": "assistant",
+    "content": "Avvialo su un'altra porta, per esempio con `--port 8081`."
+   },
+   {
+    "role": "user",
+    "content": "Funziona."
+   },
+   {
+    "role": "assistant",
+    "content": "Bene. Ora il tuo server gira sulla porta 8081, apri http://localhost:8081."
+   },
+   {
+    "role": "user",
+    "content": "Grazie"
+   }
+  ],
+  "bad": []
+ }
+]

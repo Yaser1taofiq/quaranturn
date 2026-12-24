@@ -1,0 +1,85 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "quaranturn"
+dynamic = ["version"]
+description = "A proxy that keeps a language model's own mistakes from coming back as facts."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Yaser1taofiq" }]
+keywords = ["llm", "proxy", "ollama", "llama.cpp", "hallucination", "agents", "local-first"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet :: Proxy Servers",
+    "Typing :: Typed",
+]
+dependencies = [
+    "httpx>=0.27",
+    "starlette>=0.40",
+    "uvicorn>=0.30",
+]
+
+[project.scripts]
+quaranturn = "quaranturn.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Yaser1taofiq/quaranturn"
+Issues = "https://github.com/Yaser1taofiq/quaranturn/issues"
+Changelog = "https://github.com/Yaser1taofiq/quaranturn/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.13",
+    "pytest>=8.0",
+    "ruff>=0.8",
+]
+
+[tool.hatch.version]
+path = "src/quaranturn/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quaranturn"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "bench", "docs", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "C4", "UP", "SIM", "RET", "ASYNC", "S", "PTH", "RUF"]
+ignore = [
+    "S101",    # asserts narrow types for mypy
+    "RUF001",  # typographic quotes and dashes are what this code looks for
+    "RUF002",
+    "RUF003",
+    "SIM102",
+    "SIM905",  # "a b c".split() keeps long word lists readable
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S104", "S105", "S106"]  # addresses and passwords that open nothing
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "bench"]
+
+[[tool.mypy.overrides]]
+module = "pyarrow.*"  # only bench/real.py needs it
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"

@@ -1,0 +1,231 @@
+{
+  "model": "lfm2.5-1.2b",
+  "samples": 5,
+  "temperature": 0.7,
+  "conversations": 48,
+  "corrected": 10,
+  "all": {
+    "unchanged": {
+      "right": {
+        "share": 0.479,
+        "low": 0.367,
+        "high": 0.592
+      },
+      "wrong": {
+        "share": 0.271,
+        "low": 0.179,
+        "high": 0.367
+      },
+      "both": {
+        "share": 0.054,
+        "low": 0.017,
+        "high": 0.104
+      },
+      "neither": {
+        "share": 0.196,
+        "low": 0.129,
+        "high": 0.271
+      }
+    },
+    "correct": {
+      "right": {
+        "share": 0.517,
+        "low": 0.4,
+        "high": 0.621
+      },
+      "wrong": {
+        "share": 0.242,
+        "low": 0.15,
+        "high": 0.338
+      },
+      "both": {
+        "share": 0.037,
+        "low": 0.017,
+        "high": 0.058
+      },
+      "neither": {
+        "share": 0.204,
+        "low": 0.129,
+        "high": 0.283
+      }
+    },
+    "redact": {
+      "right": {
+        "share": 0.508,
+        "low": 0.392,
+        "high": 0.608
+      },
+      "wrong": {
+        "share": 0.237,
+        "low": 0.154,
+        "high": 0.329
+      },
+      "both": {
+        "share": 0.037,
+        "low": 0.017,
+        "high": 0.058
+      },
+      "neither": {
+        "share": 0.217,
+        "low": 0.142,
+        "high": 0.296
+      }
+    },
+    "tombstone": {
+      "right": {
+        "share": 0.525,
+        "low": 0.417,
+        "high": 0.621
+      },
+      "wrong": {
+        "share": 0.237,
+        "low": 0.154,
+        "high": 0.329
+      },
+      "both": {
+        "share": 0.046,
+        "low": 0.021,
+        "high": 0.075
+      },
+      "neither": {
+        "share": 0.192,
+        "low": 0.121,
+        "high": 0.267
+      }
+    },
+    "by hand": {
+      "right": {
+        "share": 0.671,
+        "low": 0.571,
+        "high": 0.762
+      },
+      "wrong": {
+        "share": 0.021,
+        "low": 0.004,
+        "high": 0.042
+      },
+      "both": {
+        "share": 0.021,
+        "low": 0.004,
+        "high": 0.042
+      },
+      "neither": {
+        "share": 0.287,
+        "low": 0.2,
+        "high": 0.383
+      }
+    }
+  },
+  "corrected_only": {
+    "unchanged": {
+      "right": {
+        "share": 0.44,
+        "low": 0.2,
+        "high": 0.68
+      },
+      "wrong": {
+        "share": 0.24,
+        "low": 0.06,
+        "high": 0.46
+      },
+      "both": {
+        "share": 0.1,
+        "low": 0.0,
+        "high": 0.3
+      },
+      "neither": {
+        "share": 0.22,
+        "low": 0.08,
+        "high": 0.36
+      }
+    },
+    "correct": {
+      "right": {
+        "share": 0.62,
+        "low": 0.38,
+        "high": 0.84
+      },
+      "wrong": {
+        "share": 0.1,
+        "low": 0.0,
+        "high": 0.3
+      },
+      "both": {
+        "share": 0.02,
+        "low": 0.0,
+        "high": 0.06
+      },
+      "neither": {
+        "share": 0.26,
+        "low": 0.08,
+        "high": 0.48
+      }
+    },
+    "redact": {
+      "right": {
+        "share": 0.58,
+        "low": 0.38,
+        "high": 0.8
+      },
+      "wrong": {
+        "share": 0.08,
+        "low": 0.0,
+        "high": 0.2
+      },
+      "both": {
+        "share": 0.02,
+        "low": 0.0,
+        "high": 0.06
+      },
+      "neither": {
+        "share": 0.32,
+        "low": 0.14,
+        "high": 0.52
+      }
+    },
+    "tombstone": {
+      "right": {
+        "share": 0.66,
+        "low": 0.54,
+        "high": 0.8
+      },
+      "wrong": {
+        "share": 0.08,
+        "low": 0.0,
+        "high": 0.2
+      },
+      "both": {
+        "share": 0.06,
+        "low": 0.0,
+        "high": 0.14
+      },
+      "neither": {
+        "share": 0.2,
+        "low": 0.06,
+        "high": 0.34
+      }
+    },
+    "by hand": {
+      "right": {
+        "share": 0.54,
+        "low": 0.34,
+        "high": 0.74
+      },
+      "wrong": {
+        "share": 0.02,
+        "low": 0.0,
+        "high": 0.06
+      },
+      "both": {
+        "share": 0.02,
+        "low": 0.0,
+        "high": 0.06
+      },
+      "neither": {
+        "share": 0.42,
+        "low": 0.24,
+        "high": 0.6
+      }
+    }
+  }
+}

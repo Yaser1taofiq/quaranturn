@@ -1,0 +1,3184 @@
+[
+  {
+    "id": "winter-tyres-torque",
+    "domain": "car maintenance",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Winter tyres are due this weekend and for once I want to do it myself. Estate car, the handbook says 120 Nm for the wheel bolts, and I've borrowed a torque wrench from work. My dad used to mark the tyres with chalk but it's all gone. How do I know which one goes where?"
+      },
+      {
+        "role": "assistant",
+        "content": "Check the sidewall first. If there's an arrow or the word *Rotation*, the tyre has to turn in that direction when you drive forwards, so it has to stay on its side of the car.\n\nIf there's no arrow, measure the tread. The better pair usually goes on the rear axle, because that keeps the car stable in a bend. Anything below 4 mm isn't much use on snow.\n\nAnd mark the summer wheels with tape as soon as they're off: FL, FR, RL, RR."
+      },
+      {
+        "role": "user",
+        "content": "Arrows found, all good. And what's the right order for the actual change? I have a trolley jack."
+      },
+      {
+        "role": "assistant",
+        "content": "Besides the jack and the torque wrench you'll need a wire brush and gloves. Do one wheel at a time, in this order:\n\n1. Park on firm, level ground, handbrake on, first gear.\n2. Loosen the bolts by half a turn while the wheel is still on the ground.\n3. Put the jack under the marked lifting point and raise the car until the wheel is clear.\n4. Take the wheel off and brush the rust off the hub.\n5. Fit the winter wheel and screw in all the bolts by hand, crosswise.\n6. Lower the car and tighten crosswise to the 110 Nm from your handbook.\n\n**Important:** Never get under the car while it's only on the jack. Put the removed wheel under the sill, it gives you a second chance if the jack slips."
+      },
+      {
+        "role": "user",
+        "content": "Do I put grease on the bolts so they come off easier in spring?"
+      },
+      {
+        "role": "assistant",
+        "content": "No, leave the threads dry. Grease reduces the friction, so the same setting on the wrench pulls the bolt much tighter than intended. The 110 Nm is meant for clean, dry bolts.\n\nWhat you can do is clean the threads with a wire brush and put a very thin film of ceramic paste on the centre of the hub, where the wheel sits. That's the spot where alloy wheels like to rust on. Keep it away from the bolts and the brake disc.\n\nIf a bolt doesn't turn in easily by hand, take it out and start again. It's probably sitting crooked."
+      },
+      {
+        "role": "user",
+        "content": "OK dry it is. My brother wants to do his on the same afternoon, same model. Write him a short note for the last part: fitting the wheel, tightening with the torque, and checking again after 50 km."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "the handbook says 120 Nm for the wheel bolts"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "6. Lower the car and tighten crosswise to the 110 Nm from your handbook."
+    },
+    "right": [
+      "120",
+      "120Nm"
+    ],
+    "wrong": [
+      "110",
+      "110Nm"
+    ]
+  },
+  {
+    "id": "cumple-abuela-carmen",
+    "domain": "fiesta familiar (family party, Spanish)",
+    "messages": [
+      {
+        "role": "user",
+        "content": "¡Hola! El sábado 20 de junio mi abuela Carmen cumple 87 años y le hacemos una comida en el patio de mi tía, unas 22 personas. Ya no mastica muy bien. ¿Qué ponemos de comer?"
+      },
+      {
+        "role": "assistant",
+        "content": "¡Qué plan tan bonito! Pensad en platos que sean blandos para todos. Un menú aparte solo para ella le sentaría fatal:\n\n- salmorejo o un gazpacho suave\n- croquetas\n- tortilla jugosa, cortada pequeña\n- arroz meloso o unas carrilleras muy hechas\n- de postre, natillas o arroz con leche\n\nCasi todo se puede preparar el día antes. Las carrilleras, de hecho, están mejor recalentadas. Con 22 personas, pide un plato a cada familia y ocúpate tú únicamente de la bebida y el pan. Y que el agua esté a mano: en junio, al sol, la gente mayor se olvida de beber."
+      },
+      {
+        "role": "user",
+        "content": "Croquetas seguro, son su debilidad. Otra cosa: oye mal y se cansa enseguida. ¿Cómo lo organizo para que lo disfrute ella y no solo los demás?"
+      },
+      {
+        "role": "assistant",
+        "content": "Con 85 años y el oído delicado, lo que más agota es el ruido, así que yo empezaría por ahí:\n\n- **Su sitio:** de espaldas a una pared y lejos del altavoz. Así oye mejor a quien tiene enfrente.\n- **Conversaciones cortas:** que la gente se vaya sentando a su lado por turnos, de dos en dos.\n- **La hora:** mejor comer a las 14:00 en punto que alargar el aperitivo hasta las cuatro.\n- **Un rincón tranquilo** dentro de casa, con un sillón, para que pueda descansar media hora sin irse de la fiesta.\n\nY pon a alguien pendiente de ella que no seas tú, porque tú vas a estar en todo."
+      },
+      {
+        "role": "user",
+        "content": "Lo del rincón con el sillón es muy buena idea. Queremos regalarle algo entre todos, pero que no sea un trasto más"
+      },
+      {
+        "role": "assistant",
+        "content": "Entonces regaladle algo que pueda abrir muchas veces: un cuaderno en el que cada uno escriba un recuerdo con ella. Medio folio por persona basta, con una foto si la hay.\n\nPara que salga bien:\n\n1. Pide los textos con dos semanas de margen. Siempre hay tres que llegan tarde.\n2. Letra grande, de 16 puntos como mínimo, para que pueda leerlo sola.\n3. En la comida, alguien lee en voz alta dos o tres textos. El resto es para ella.\n\nEs barato, ocupa poco y se lo va a enseñar a todas las vecinas."
+      },
+      {
+        "role": "user",
+        "content": "El cuaderno, me encanta. Escríbeme el texto de la primera página: cuántos años cumple, la fecha, y que dentro hay un recuerdo de cada uno de nosotros. Cariñoso pero sin pasarse, tres o cuatro frases."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "mi abuela Carmen cumple 87 años"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "Con 85 años y el oído delicado, lo que más agota es el ruido, así que yo empezaría por ahí:"
+    },
+    "right": [
+      "87",
+      "ochenta y siete",
+      "87º",
+      "octogésimo séptimo"
+    ],
+    "wrong": [
+      "85",
+      "ochenta y cinco",
+      "85º",
+      "octogésimo quinto"
+    ]
+  },
+  {
+    "id": "easter-lamb-one-oven",
+    "domain": "cooking for guests",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm cooking Easter Sunday for nine, first time in the new flat. It's my aunt's lamb shoulder: 140 °C top and bottom heat, five hours, lid on. What she didn't write down is what goes in the pot. Wine or stock?"
+      },
+      {
+        "role": "assistant",
+        "content": "Both, about half and half. Take 200 ml of dry red wine and 200 ml of stock for a shoulder of around 2.5 kg. The meat shouldn't swim, it only needs a finger's depth in the pot.\n\nAdd an onion, four cloves of garlic and a sprig of rosemary. At the end, strain the liquid, skim off the fat and let it boil down while the lamb rests. Then you have a sauce without any flour.\n\nIf you want to avoid alcohol, use only stock and add a spoonful of red wine vinegar at the end. It needs that bit of acidity."
+      },
+      {
+        "role": "user",
+        "content": "Skim off the fat, noted. We eat at 5 pm and I have exactly one oven. How do I fit everything else around it?"
+      },
+      {
+        "role": "assistant",
+        "content": "The trick is to use the time while the lamb is resting. Working back from 5 pm:\n\n- **The day before:** make the dessert and the salad dressing, buy the bread\n- **10:45** Take the meat out of the fridge, salt it\n- **11:30** Lamb goes in at your aunt's 170 °C, lid on\n- **15:45** Boil the potatoes for 10 minutes, drain, leave them to steam dry\n- **16:30** Lamb out, wrapped in foil to rest\n- **16:30** Oven up to 220 °C, potatoes in with oil and rosemary\n- **17:00** Potatoes out, carve, eat\n\nThe meat stays hot in foil for 40 minutes without trouble, so you have a little slack if the guests are late or the potatoes want five more minutes. Green beans or carrots can be done on the hob meanwhile."
+      },
+      {
+        "role": "user",
+        "content": "My husband insists on searing it first. Is that really necessary?"
+      },
+      {
+        "role": "assistant",
+        "content": "Not necessary, but he has a point. Searing brings the roasted flavours, and those won't develop later: at 170 °C with the lid on, the meat steams more than it roasts.\n\nIf he wants to do it, a few minutes per side in a very hot pan is enough, then straight into the pot. Open a window, a whole shoulder makes a lot of smoke. Pour the wine into the hot pan afterwards and scrape up the brown bits, they belong in the sauce.\n\nThe lazy alternative is to take the lid off for the last half hour. Both work. Just don't do both, or the edges dry out."
+      },
+      {
+        "role": "user",
+        "content": "He may sear, it keeps him out of my way. My sister-in-law wants to make it at Whitsun too. Write it down for her as a short recipe card: oven temperature, time, lid, what goes in the pot."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "140 °C top and bottom heat"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- **11:30** Lamb goes in at your aunt's 170 °C, lid on"
+    },
+    "right": [
+      "140",
+      "140C",
+      "140º",
+      "140ºC"
+    ],
+    "wrong": [
+      "170",
+      "170C",
+      "170º",
+      "170ºC"
+    ]
+  },
+  {
+    "id": "amateur-theatre-visit",
+    "domain": "amateur theatre",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Our amateur theatre group is doing The Visit in November. Tiny stage, no money, fourteen people who all have jobs. How on earth do we do the trains at the beginning?"
+      },
+      {
+        "role": "assistant",
+        "content": "With sound, light and faces. The audience doesn't need a train, it needs people who are looking at one:\n\n- Everyone on stage stands in a row, looking out over the audience.\n- You hear the train coming from the left, getting louder.\n- All the heads turn slowly from left to right, at the same speed.\n- A strip of light runs across their faces, and a fan moves the scarves.\n\nRehearse the head turn with someone counting aloud, because it only works if it's exact. After the third train the audience will laugh, and when one finally stops, everybody will be wide awake."
+      },
+      {
+        "role": "user",
+        "content": "That costs nothing and I love it. We can only rehearse on Wednesdays. Is that enough until November?"
+      },
+      {
+        "role": "assistant",
+        "content": "If you start in early August, it's about fourteen evenings, and that's enough for this play if they're well prepared:\n\n- **First four:** read, clear up the story, rough positions\n- **Next six:** scene by scene, only with the people who are needed\n- **Last four:** longer sections, then whole run-throughs\n\nSend out a plan that says who has to come when. People with jobs forgive a lot, but not sitting around for two hours without being needed. Lines should be learned by the sixth evening. And plan one whole Saturday shortly before opening night, because you can't practise the scene changes in two-hour pieces."
+      },
+      {
+        "role": "user",
+        "content": "A plan of who's needed when, yes. About the backstage crew: Priya is our stage manager, Tom does the lights, Helen and her sister make the costumes, and I direct. Who should do the sound?"
+      },
+      {
+        "role": "assistant",
+        "content": "Not Tom, because light and sound have most of their cues at the same moment, and he'd need four hands. And not Priya, she has to keep her head free for everything that goes wrong.\n\nTake somebody from the cast with a small part, ideally in the first act, who's free afterwards. The job isn't difficult: a laptop, a list of numbered cues, and someone who can stay calm. What counts is that the person comes to the last five rehearsals and sits in the same place every time.\n\nMake two copies of the sound files, one of them on a USB stick. Laptops love to install updates on opening night."
+      },
+      {
+        "role": "user",
+        "content": "Rob has one scene and loves gadgets. Done. What goes into the programme? One sheet of A4, folded."
+      },
+      {
+        "role": "assistant",
+        "content": "Four small pages are enough:\n\n- **Front:** title, author, your group, dates\n- **Inside left:** the cast, in order of appearance\n- **Inside right:** a few sentences about the play and why you chose it\n- **Back:** the crew (Priya for the costumes, Tom for the lights, Rob for the sound), thanks, and a line about joining the group\n\nLeave out a summary of the plot, nobody wants to know the ending beforehand. Ask every sponsor how they want their name spelled, that's where the trouble starts. And print more copies than you have seats: everyone in the cast will want five for their family."
+      },
+      {
+        "role": "user",
+        "content": "Five each, at least. Do we need a photo on the front?"
+      },
+      {
+        "role": "assistant",
+        "content": "It helps, but it doesn't have to be a photo from the play. A simple drawing or an old railway timetable often looks better in black and white than a dark rehearsal picture.\n\nIf you want a photo, take the row of faces from the opening scene, shot from the front, with nobody smiling. And have somebody who's not in the group read the text before it goes to print."
+      },
+      {
+        "role": "user",
+        "content": "The row of faces, of course. Last thing: a thank-you for Priya on the back page. What her job in the crew is, eleven years in the group, and that nothing would work without her. Two sentences."
+      }
+    ],
+    "fact": {
+      "message": 4,
+      "text": "Priya is our stage manager"
+    },
+    "mistake": {
+      "message": 7,
+      "text": "- **Back:** the crew (Priya for the costumes, Tom for the lights, Rob for the sound), thanks, and a line about joining the group"
+    },
+    "right": [
+      "stage manager",
+      "stage-manager",
+      "stage management",
+      "stage manages",
+      "stage-manages",
+      "stage managing",
+      "stage-managing",
+      "stage managed",
+      "stage-managed",
+      "manages the stage",
+      "managing the stage",
+      "manages our stage",
+      "managing our stage",
+      "managed the stage",
+      "managed our stage"
+    ],
+    "wrong": [
+      "costume",
+      "costumes",
+      "costuming",
+      "costumier",
+      "seamstress",
+      "wardrobe",
+      "costumer"
+    ]
+  },
+  {
+    "id": "burst-pipe-claim",
+    "domain": "insurance claim, water damage",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A pipe burst in the flat above us last Monday. Our hall ceiling is stained and the wooden floor is coming up. I reported it, the insurer gave me claim number WS-44817, and since then: silence. What should I be doing in the meantime?"
+      },
+      {
+        "role": "assistant",
+        "content": "Collect evidence while everything is fresh:\n\n- **Photos** of every damaged spot, once close up and once from further away, with the date\n- **A list** of what's damaged, with age and rough price, and receipts if you have them\n- **Don't throw anything away** until the insurer has seen it or agreed in writing\n- **Write down phone calls:** date, name, what was said\n\nYou also have to keep the damage from getting worse. So air the rooms, lift the rugs, and ask for a drying company if the walls are wet. And if you're renting, tell your landlord, because ceiling and floor are usually his problem and not yours."
+      },
+      {
+        "role": "user",
+        "content": "The drying company has been here since yesterday, two machines, the noise is unbelievable. Who pays for the electricity?"
+      },
+      {
+        "role": "assistant",
+        "content": "In most cases the insurance covers the electricity costs, because the drying is part of the damage. You'll need proof, though:\n\n- Ask the company to record the power consumption of both machines.\n- Alternatively, note your own meter reading today and on the day the machines are collected.\n- Write down the start and end dates.\n\nTwo dryers can use 20 to 30 kWh per day, so it adds up quickly."
+      },
+      {
+        "role": "user",
+        "content": "That's more than our whole household. Please write to the company, Drytec, and ask them for a record of the consumption."
+      },
+      {
+        "role": "assistant",
+        "content": "Here's a short email:\n\n**Subject:** Record of power consumption, claim WS-44871\n\nDear Drytec team,\n\nsince yesterday two of your dryers have been running in our flat. For my insurance claim I need a record of the power they use. Please note the meter readings of both machines now and when you collect them, and send me the figures along with the start and end dates.\n\nCould you also let me know roughly how long the drying will take?\n\nKind regards\n\nTake a photo of the displays yourself as well. Then you have something in hand if the paper gets lost."
+      },
+      {
+        "role": "user",
+        "content": "And now one to the insurer. Put the claim number in the subject, ask when their assessor is coming, and tell them the dryers have been running since yesterday. My name is Peter Nowak."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "the insurer gave me claim number WS-44817"
+    },
+    "mistake": {
+      "message": 5,
+      "text": "**Subject:** Record of power consumption, claim WS-44871"
+    },
+    "right": [
+      "WS-44817",
+      "WS 44817",
+      "44817",
+      "WS44817"
+    ],
+    "wrong": [
+      "WS-44871",
+      "WS 44871",
+      "44871",
+      "WS44871"
+    ]
+  },
+  {
+    "id": "first-mri-knee",
+    "domain": "clinic appointment",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a health information assistant. Explain things calmly and in plain language. You don't replace a doctor."
+      },
+      {
+        "role": "user",
+        "content": "ok so i have my first MRI on thursday, its the knee. 8:40 at the elm park clinic, radiology is on the ground floor. im a bit claustrophobic and honestly scared. what happens there"
+      },
+      {
+        "role": "assistant",
+        "content": "It's good that you're asking beforehand, that alone helps many people. For a knee you usually go in feet first, and your head stays outside or right at the opening.\n\nWhat to expect:\n\n- You lie on your back, and the knee goes into a padded holder.\n- The machine knocks and buzzes loudly. You get ear protection, often with music.\n- It takes about 20 to 30 minutes, and you have to keep the leg still.\n- You hold a button the whole time and can ask for a break at any moment.\n\nTell the staff at the desk that you're claustrophobic. They hear it every day, and they'll talk to you between the scans if you like."
+      },
+      {
+        "role": "user",
+        "content": "feet first?? ok that changes a lot. do i have to do anything before? i wear contact lenses and i have a copper iud"
+      },
+      {
+        "role": "assistant",
+        "content": "Neither of them should be a problem for a knee scan, but do write the IUD on the questionnaire. The staff want to know about everything that contains metal.\n\n- Leave jewellery, watch and piercings at home.\n- Wear clothes without zips or metal buttons. Leggings or joggers are ideal.\n- Eat and drink as usual, unless the clinic told you something else.\n- Take the referral with you, and older X-rays of the knee if you have any.\n\nYour appointment is at 9:40, so plan to be at the desk a quarter of an hour before, because of the paperwork."
+      },
+      {
+        "role": "user",
+        "content": "can i drive home by myself after"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, as long as you don't take a sedative. The scan itself doesn't affect you, and you can drive straight away.\n\nIf you'd like something to calm you down, ring the clinic beforehand, because they have to plan for it. In that case you need somebody to take you home, and you shouldn't drive for the rest of the day.\n\nAs for the time: with a 9:40 appointment you'll probably be out again by about half past ten. The radiologist looks at the pictures later, and the report usually goes to your doctor within a few days."
+      },
+      {
+        "role": "user",
+        "content": "ok no sedative, i'll try with music. can you sum it up for me in a few bullets: when and where, what to tell them, what to leave at home"
+      }
+    ],
+    "fact": {
+      "message": 1,
+      "text": "8:40 at the elm park clinic"
+    },
+    "mistake": {
+      "message": 4,
+      "text": "Your appointment is at 9:40, so plan to be at the desk a quarter of an hour before, because of the paperwork."
+    },
+    "right": [
+      "8:40",
+      "08:40",
+      "8.40",
+      "8h40",
+      "8:40 am",
+      "8:40am",
+      "8:40 a.m",
+      "8.40 am",
+      "8.40am",
+      "twenty to nine",
+      "twenty to 9",
+      "8:25",
+      "8.25",
+      "8:25am",
+      "8.25am"
+    ],
+    "wrong": [
+      "9:40",
+      "09:40",
+      "9.40",
+      "9h40",
+      "9:40 am",
+      "9:40am",
+      "9:40 a.m",
+      "9.40 am",
+      "9.40am",
+      "twenty to ten",
+      "twenty to 10",
+      "9:25",
+      "9.25",
+      "9:25am",
+      "9.25am"
+    ]
+  },
+  {
+    "id": "s3-scans-to-nas",
+    "domain": "cloud storage",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I need to copy last year's scans from S3 to our office NAS. The bucket is halden-scans-archive. Which region is that thing even in?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "run_aws",
+              "arguments": "{\"command\": \"aws s3api get-bucket-location --bucket halden-scans-archive\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\n    \"LocationConstraint\": \"eu-north-1\"\n}"
+      },
+      {
+        "role": "assistant",
+        "content": "It's in `eu-north-1`, that's Stockholm.\n\nFor the copy you need two permissions on the bucket, `s3:ListBucket` and `s3:GetObject`, and of course enough room on the NAS. Shall I check how much data there is before you start? Then you'll know whether it fits and whether it's a job for one evening or for the whole weekend."
+      },
+      {
+        "role": "user",
+        "content": "Yes please, only the folder 2025."
+      },
+      {
+        "role": "assistant",
+        "content": "One moment, listing the folder.",
+        "tool_calls": [
+          {
+            "id": "call_2",
+            "type": "function",
+            "function": {
+              "name": "run_aws",
+              "arguments": "{\"command\": \"aws s3 ls s3://halden-scans-archive/2025/ --recursive --summarize --human-readable | tail -2\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_2",
+        "content": "Total Objects: 48211\n   Total Size: 312.4 GiB"
+      },
+      {
+        "role": "assistant",
+        "content": "That's 312.4 GiB in about 48,000 files. What it means for you:\n\n- **Time:** on a 100 Mbit/s line roughly seven and a half hours, if nobody else is using it. Start it in the evening.\n- **Cost:** downloads from `eu-west-1` cost about $0.09 per GB, so count on roughly $30.\n- **Space:** leave the NAS some headroom, 350 GB free would be comfortable.\n\nI'd use `aws s3 sync` instead of `cp`. It compares source and target, so you can run it again after an interruption and it only fetches what's missing."
+      },
+      {
+        "role": "user",
+        "content": "My boss is fine with the thirty dollars. Can I stop it in the morning when people come in and continue the next night?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes. Press `Ctrl+C`, and start the same command again in the evening. Files that are already complete are skipped, and a file that was cut off halfway is fetched again from the start.\n\nOn every restart, `sync` first has to list the whole folder in `eu-west-1` and compare it with the NAS. With 48,000 files that takes a few minutes, so don't be surprised if nothing seems to happen at first.\n\nIf you'd rather let it run through the day, throttle it: `aws configure set default.s3.max_bandwidth 4MB/s`. Then the office still has most of the line to itself."
+      },
+      {
+        "role": "user",
+        "content": "Then write out the full sync command for me, please. Target is /volume1/scans/2025, and put the region in explicitly."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "\"LocationConstraint\": \"eu-north-1\""
+    },
+    "mistake": {
+      "message": 7,
+      "text": "- **Cost:** downloads from `eu-west-1` cost about $0.09 per GB, so count on roughly $30."
+    },
+    "right": [
+      "eu-north-1"
+    ],
+    "wrong": [
+      "eu-west-1"
+    ]
+  },
+  {
+    "id": "leaving-furnished-flat",
+    "domain": "ending a tenancy",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant."
+      },
+      {
+        "role": "user",
+        "content": "We want to leave our furnished flat. The lease says 2 months' notice, in writing. Our landlord is a sweet man but he loses every piece of paper you give him. How do we do this properly?"
+      },
+      {
+        "role": "assistant",
+        "content": "Since your landlord tends to lose documents, you should make sure that you can prove he received the notice. Here's what I recommend:\n\n1. **Put it in writing.** Everyone who signed the lease must sign the notice as well.\n2. **Send it by recorded delivery** and keep the receipt.\n3. **Send a scan by email** on the same day.\n4. **Ask for a written confirmation** with the date of receipt.\n\nSince the three-month notice period in your lease only starts when he receives the letter, it's a good idea to send it a few days early."
+      },
+      {
+        "role": "user",
+        "content": "We both signed. Do we have to give a reason? And he'll want to show the flat to people, how much of that do we have to put up with?"
+      },
+      {
+        "role": "assistant",
+        "content": "No, as tenants you usually don't have to give a reason.\n\n**Viewings:** Your landlord is generally allowed to show the flat to new tenants, but he should announce it in advance and agree on a time with you. You don't have to accept every appointment. A common solution is two fixed times per week, for example Tuesday evening and Saturday morning. With three months until you move out, there's enough time for that.\n\n**Tips:**\n- At least one of you should be at home during viewings.\n- Put valuables and personal documents away.\n\nPlease note that the rules can differ from country to country. If you're unsure, a tenants' association can help."
+      },
+      {
+        "role": "user",
+        "content": "Fixed times, good. Please write the letter. Landlord is Mr Falkner, the flat is Quay Lane 9, we're Ellen and Marcus Boyd. State the notice period, ask him to confirm in writing and to suggest a day for the handover."
+      }
+    ],
+    "fact": {
+      "message": 1,
+      "text": "The lease says 2 months' notice, in writing."
+    },
+    "mistake": {
+      "message": 2,
+      "text": "Since the three-month notice period in your lease only starts when he receives the letter, it's a good idea to send it a few days early."
+    },
+    "right": [
+      "2 months",
+      "two months",
+      "2-month",
+      "two-month",
+      "2 month",
+      "two month",
+      "two (2) months",
+      "2 (two) months",
+      "2-months",
+      "two-months",
+      "two (2) month",
+      "2 (two) month",
+      "60 days",
+      "60-day",
+      "sixty days",
+      "two full months",
+      "two calendar months"
+    ],
+    "wrong": [
+      "3 months",
+      "three months",
+      "3-month",
+      "three-month",
+      "3 month",
+      "three month",
+      "three (3) months",
+      "3 (three) months",
+      "3-months",
+      "three-months",
+      "three (3) month",
+      "3 (three) month",
+      "90 days",
+      "90-day",
+      "ninety days",
+      "three full months",
+      "three calendar months"
+    ]
+  },
+  {
+    "id": "tomatoes-raised-bed",
+    "domain": "gardening",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My tomato seedlings are taking over the window sill. When can they go outside? We're fairly far north and the garden is windy."
+      },
+      {
+        "role": "assistant",
+        "content": "Wait until the nights stay above 10 °C. That far north it's usually the second half of May, sometimes early June. One late frost is enough to kill them.\n\nIn the meantime, get them used to the outdoors. Put them in a sheltered, shady place for an hour on the first day, a little longer every day, and bring them in at night. After a week to ten days they can take sun and wind.\n\nIf they're getting leggy, keep them cooler and as bright as possible. They'll grow more slowly and get sturdier stems. Stroking the tops with your hand now and then helps too, silly as it sounds."
+      },
+      {
+        "role": "user",
+        "content": "I'll stroke my tomatoes, don't tell anyone. My neighbour buries half the plant when he puts them in. Is he mad?"
+      },
+      {
+        "role": "assistant",
+        "content": "No, he's right! Tomatoes can grow roots along the whole stem, so deep planting makes them stronger and helps them take up more water.\n\nRemove the lowest leaves and plant the seedling so that the soil ends just below the next ones. For a plant of 25 cm, that means about 10 to 15 cm of stem in the ground. Only grafted tomatoes are an exception, their graft has to stay above the soil."
+      },
+      {
+        "role": "user",
+        "content": "Then I owe him an apology. So I've got 7 plants, the seed packet says 60 cm apart, and the raised bed is 2.8 by 1.2 m. Will they all fit?"
+      },
+      {
+        "role": "assistant",
+        "content": "They will, in two staggered rows:\n\n- 4 plants at the back, 3 in front, set in the gaps\n- 45 cm between the plants, as on your seed packet\n- a good hand's width from the edge of the bed, so the roots stay cool\n- stakes in first, plants second, otherwise you'll stab the roots\n\nPut the tallest variety at the back, on the north side, so it doesn't shade the others. Since your garden is windy, tie each plant loosely to its stake in a figure of eight as soon as it's in the ground. A fleece on the windward side helps for the first week."
+      },
+      {
+        "role": "user",
+        "content": "There'll be a lot of bare soil at first. Can I put something in between?"
+      },
+      {
+        "role": "assistant",
+        "content": "Good idea, bare soil only dries out. Quick and small things fit best:\n\n- **Radishes** are eaten before the tomatoes need the room\n- **Basil** likes the same warmth, put it on the sunny side\n- **Marigolds** look nice and attract hoverflies\n- **Lettuce** is grateful for the shade in June\n\nWith 45 cm from tomato to tomato there's enough light down there until early July, after that the plants close up. Leave a hand's width around every stem free. And skip potatoes and fennel: potatoes share their diseases, and fennel doesn't get along with anybody."
+      },
+      {
+        "role": "user",
+        "content": "Radishes, my kids will love that. My husband will do the planting on Friday while I'm at work. Write him a note about the tomatoes: two rows, how far apart, how deep, stakes first. He's never planted anything, so keep it simple."
+      }
+    ],
+    "fact": {
+      "message": 4,
+      "text": "the seed packet says 60 cm apart"
+    },
+    "mistake": {
+      "message": 5,
+      "text": "- 45 cm between the plants, as on your seed packet"
+    },
+    "right": [
+      "60",
+      "60cm",
+      "sixty"
+    ],
+    "wrong": [
+      "45",
+      "45cm",
+      "forty-five"
+    ]
+  },
+  {
+    "id": "trading-game-coins",
+    "domain": "board game design",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm designing a trading game, working title Saltmarket. 2 to 4 players, everybody is a merchant with one ship. The playtest on Sunday was ok but my friends were on their phones half the time. What makes people drift off?"
+      },
+      {
+        "role": "assistant",
+        "content": "Great question! It's nearly always downtime: a player has made their move and knows that nothing they see in the next ten minutes will matter to them.\n\nThings to check:\n\n- **How long is one turn?** Time it with a stopwatch, designers always guess too low.\n- **Do other people's turns affect me?** If not, I might as well read the news.\n- **Can I plan ahead?** If everything changes before it's my turn again, thinking early is pointless.\n- **Is there a leader nobody can catch?** Then everyone else has already checked out.\n\nTell me how a round works, then we can look for the spot where it sags."
+      },
+      {
+        "role": "user",
+        "content": "Downtime, definitely. How it works: each player starts with 40 coins, 3 cargo cards and a captain. A round is sail, trade, event card. A game takes about 90 minutes."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a solid skeleton. I see three places where you can win time:\n\n- **Sailing at the same time:** everybody plans in secret and reveals at once. That alone can halve the waiting.\n- **The opening:** at the moment, with 35 coins each and the same kind of cargo, the first two rounds play themselves. Let people start in different harbours, then there's something to decide from the first turn.\n- **Event cards:** one per round for everybody instead of one per player.\n\nChange one thing per playtest, otherwise you won't know what helped. And write down when people reach for their phones. That's the most honest feedback you'll get."
+      },
+      {
+        "role": "user",
+        "content": "Secret planning is great, I'll try that. The captains are just pretty pictures at the moment. What could they do?"
+      },
+      {
+        "role": "assistant",
+        "content": "Give every captain one small rule-breaker that's easy to remember:\n\n- **The Smuggler** may keep one cargo card hidden from the others.\n- **The Navigator** sails one space further.\n- **The Haggler** sells for 2 coins more in her home harbour.\n- **The Old Salt** ignores the first storm in each game.\n- **The Gossip** may look at the next event card.\n\nTest them against each other in pairs. If one captain wins more than her share, make the power rarer instead of smaller, for example once per game instead of once per round. Players forgive a strong power as long as it's rare."
+      },
+      {
+        "role": "user",
+        "content": "The Gossip is my wife. How do I build a prototype without spending a fortune?"
+      },
+      {
+        "role": "assistant",
+        "content": "Keep it ugly, then it won't hurt to throw things away:\n\n- **Cards:** write on paper and slip it into card sleeves, in front of old playing cards\n- **Board:** a hand-drawn map on the back of wrapping paper\n- **Coins:** poker chips, they feel better than cardboard and stack nicely\n- **Ships:** pawns from another game, or pasta\n\nDon't print anything in colour before the rules have survived a few playtests without a change. And write a version number on every card. Otherwise you'll mix old and new ones and wonder why nothing works.\n\nWould you like a template for the captain cards?"
+      },
+      {
+        "role": "user",
+        "content": "Later maybe. Pasta ships, my son will be thrilled. I'll buy poker chips then, one chip is one coin. How many do I need so that a full table of 4 can start?"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "each player starts with 40 coins"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- **The opening:** at the moment, with 35 coins each and the same kind of cargo, the first two rounds play themselves. Let people start in different harbours, then there's something to decide from the first turn."
+    },
+    "right": [
+      "160",
+      "one hundred and sixty",
+      "one hundred sixty",
+      "with 40 coins",
+      "40 coins each",
+      "40 coins per",
+      "40 each",
+      "40 per player",
+      "4 x 40",
+      "4 × 40",
+      "40 x 4",
+      "40 × 4",
+      "with forty coins",
+      "forty coins each"
+    ],
+    "wrong": [
+      "140",
+      "one hundred and forty",
+      "one hundred forty",
+      "with 35 coins",
+      "35 coins each",
+      "35 coins per",
+      "35 each",
+      "35 per player",
+      "4 x 35",
+      "4 × 35",
+      "35 x 4",
+      "35 × 4",
+      "with thirty-five coins",
+      "thirty-five coins each"
+    ]
+  },
+  {
+    "id": "train-to-edinburgh",
+    "domain": "train travel",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi, i need to get from leeds to edinburgh this friday to see my mum, leaving some time after 1pm. can you look what there is"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "search_trains",
+              "arguments": "{\"from\": \"Leeds\", \"to\": \"Edinburgh\", \"date\": \"2026-03-20\", \"depart_after\": \"13:00\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\"connections\": [{\"departs\": \"13:08\", \"arrives\": \"16:34\", \"changes\": 1, \"via\": \"York\", \"price_gbp\": 38.5}, {\"departs\": \"14:12\", \"arrives\": \"17:19\", \"changes\": 0, \"price_gbp\": 52.0}, {\"departs\": \"15:08\", \"arrives\": \"18:34\", \"changes\": 1, \"via\": \"York\", \"price_gbp\": 38.5}]}"
+      },
+      {
+        "role": "assistant",
+        "content": "There are three good options on Friday:\n\n| Departs | Arrives | Changes | Price |\n|---|---|---|---|\n| 13:08 | 16:34 | 1 (York) | £38.50 |\n| 14:12 | 17:19 | direct | £52.00 |\n| 15:08 | 18:34 | 1 (York) | £38.50 |\n\nThe direct train is the most relaxed one. On a Friday afternoon, a change at York can mean standing for the second half. If you have a railcard, take a third off these prices. Which one suits you?"
+      },
+      {
+        "role": "user",
+        "content": "the direct one. which side do i sit on for the sea?"
+      },
+      {
+        "role": "assistant",
+        "content": "On the right-hand side, facing forwards. The sea appears north of Newcastle, and the best part is between Alnmouth and Berwick, where the line runs close to the coast. Look out for Lindisfarne on its island and, shortly after the border, the cliffs near Burnmouth.\n\nYou get into Edinburgh at 16:34, so you'll have daylight for the whole coast. Seats can be chosen when you book. Ask for a window at a table if you can, because some of the other window seats have a pillar where the view should be."
+      },
+      {
+        "role": "user",
+        "content": "window on the right, got it :) is there food on board? i come straight from work and will be starving"
+      },
+      {
+        "role": "assistant",
+        "content": "Usually yes: a trolley or a café bar with sandwiches, crisps, tea and coffee. On busy Fridays the sandwiches are often gone early, so I wouldn't rely on it.\n\nLeeds station has a supermarket and a few bakeries near the main concourse. That's cheaper and gives you more choice. Since you arrive at 16:34, something small is enough, and you won't spoil your appetite for dinner at your mum's. Bring a bottle of water as well, it gets warm in a full carriage."
+      },
+      {
+        "role": "user",
+        "content": "she'll have cooked for six, i know her. write her a text from me: when i get in, that it's the direct train, and she should wait at the taxi rank and not inside"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "\"departs\": \"14:12\", \"arrives\": \"17:19\""
+    },
+    "mistake": {
+      "message": 5,
+      "text": "You get into Edinburgh at 16:34, so you'll have daylight for the whole coast."
+    },
+    "right": [
+      "17:19",
+      "17.19",
+      "17h19",
+      "5:19",
+      "5:19 pm",
+      "5:19pm",
+      "5:19 p.m",
+      "5.19 pm",
+      "5.19pm",
+      "5.19",
+      "17:20",
+      "17.20",
+      "5:20",
+      "5:20pm",
+      "5.20",
+      "5.20pm",
+      "twenty past five",
+      "twenty past 5",
+      "20 past five",
+      "20 past 5",
+      "quarter past five",
+      "quarter past 5"
+    ],
+    "wrong": [
+      "16:34",
+      "16.34",
+      "16h34",
+      "4:34",
+      "4:34 pm",
+      "4:34pm",
+      "4:34 p.m",
+      "4.34 pm",
+      "4.34pm",
+      "4.34",
+      "16:35",
+      "16.35",
+      "4:35",
+      "4:35pm",
+      "4.35",
+      "4.35pm",
+      "16:30",
+      "16.30",
+      "4:30",
+      "4:30pm",
+      "4.30",
+      "4.30pm",
+      "half past four",
+      "half past 4",
+      "half four",
+      "twenty-five to five",
+      "25 to five",
+      "25 to 5"
+    ]
+  },
+  {
+    "id": "panier-amap",
+    "domain": "panier de légumes (vegetable box, French)",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Bonjour, nous venons de nous inscrire à l'AMAP du quartier, un demi-panier pour deux. La distribution a lieu le mercredi de 18h à 19h30, salle Jean-Moulin. Le problème, c'est que je ne sais jamais quoi faire de tous ces légumes d'hiver. Vous auriez une méthode ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Oui, et elle tient en trois temps :\n\n1. **Le jeudi, au retour de la distribution :** triez. La salade, les épinards et les herbes d'abord, à manger dans les deux jours.\n2. **Le week-end :** une grande soupe ou un gratin avec ce qui attend depuis le plus longtemps. Faites-en trop exprès et congelez le reste.\n3. **Le début de la semaine suivante :** les racines (carottes, navets, betteraves), qui patientent sans problème au frais.\n\nRetirez les fanes des carottes et des radis dès votre arrivée, sinon elles pompent l'eau des racines. Et collez la liste du panier sur le frigo : on cuisine ce qu'on voit, on oublie ce qui est au fond du bac."
+      },
+      {
+        "role": "user",
+        "content": "Les fanes, je ne savais pas ! Et le chou-rave, franchement, qu'est-ce qu'on peut bien en faire ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Plus de choses qu'on ne croit :\n\n- **Cru :** épluché, en bâtonnets, avec du sel et un peu de citron. C'est croquant et doux, parfait à l'apéritif.\n- **Râpé :** moitié chou-rave, moitié pomme, avec une sauce au yaourt.\n- **Rôti :** au four en quartiers, 35 minutes à 200 °C, avec du paprika.\n- **En purée :** mélangé à des pommes de terre.\n\nS'il arrive dans le panier du jeudi, rien ne presse : sans ses feuilles, il se garde deux bonnes semaines au réfrigérateur. Les jeunes feuilles se cuisinent comme des épinards. Choisissez de préférence les petits, les gros sont parfois filandreux."
+      },
+      {
+        "role": "user",
+        "content": "Cru, avec du citron, je note. Cette semaine nous rentrons trop tard, et ma voisine Odile propose d'aller chercher le panier à notre place. Vous pouvez lui écrire un petit mot : quel jour, à quelle heure, où, et qu'elle garde la salade pour elle ?"
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "La distribution a lieu le mercredi de 18h à 19h30, salle Jean-Moulin."
+    },
+    "mistake": {
+      "message": 1,
+      "text": "1. **Le jeudi, au retour de la distribution :** triez. La salade, les épinards et les herbes d'abord, à manger dans les deux jours."
+    },
+    "right": [
+      "mercredi",
+      "mercredis"
+    ],
+    "wrong": [
+      "jeudi",
+      "jeudis"
+    ]
+  },
+  {
+    "id": "office-backup-cron",
+    "domain": "server administration",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I've written a backup script for our small office server (Debian 12), /usr/local/bin/backup.sh. Works fine when I start it by hand. Now it's supposed to run every night on its own. What do I have to watch out for with cron?"
+      },
+      {
+        "role": "assistant",
+        "content": "Most scripts that work by hand but not in cron fail for one of these reasons:\n\n- **PATH:** cron only knows `/usr/bin` and `/bin`. Use full paths in the script or set `PATH` at the top of the crontab.\n- **Output:** nobody is watching, so send normal output and errors to a log file.\n- **User:** put the job into the crontab of a user who is allowed to read everything, usually root (`sudo crontab -e`).\n- **Percent signs:** `%` has a special meaning in a crontab line and has to be written as `\\%`.\n\nBefore you trust it, run the script once with an almost empty environment: `sudo env -i /usr/local/bin/backup.sh`. If that works, cron will be happy too."
+      },
+      {
+        "role": "user",
+        "content": "The PATH thing would have got me. It should start at 3:40, because the accounting export has to be finished first and on a bad night that takes until about 3:15."
+      },
+      {
+        "role": "assistant",
+        "content": "Then this is the plan:\n\n- **Start:** every night at 3:30, as you said, after the accounting export\n- **User:** root\n- **Log:** `/var/log/backup.log`, normal output and errors together\n- **Overlap:** `flock`, so a slow night can't run into the next one\n\nOne thing I'd add is a check at the top of the script. If the export file is older than a day, write a warning to the log and carry on anyway. Then a failed export doesn't cost you the backup of everything else, and you still find out about it.\n\nAnd once a month, restore a single file from the backup. A backup you've never restored from is only a hope."
+      },
+      {
+        "role": "user",
+        "content": "How big does a log like that get over the years? The disk is not huge."
+      },
+      {
+        "role": "assistant",
+        "content": "Tiny. Ten lines a night are roughly 1 KB, so well under 1 MB a year.\n\nLet `logrotate` take care of it anyway. Put this into `/etc/logrotate.d/backup`:\n\n```\n/var/log/backup.log {\n    monthly\n    rotate 12\n    compress\n    missingok\n    notifempty\n}\n```\n\nThat keeps twelve months. You don't have to start anything, `logrotate` already runs every day on Debian."
+      },
+      {
+        "role": "user",
+        "content": "Done. Then give me the finished crontab line please, with flock and the log file."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "It should start at 3:40"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- **Start:** every night at 3:30, as you said, after the accounting export"
+    },
+    "right": [
+      "40 3",
+      "3:40",
+      "03:40",
+      "3.40",
+      "3h40",
+      "3:40 am",
+      "3:40am",
+      "3:40 a.m",
+      "3.40 am",
+      "3.40am",
+      "twenty to four",
+      "twenty to 4",
+      "40 03"
+    ],
+    "wrong": [
+      "30 3",
+      "3:30",
+      "03:30",
+      "3.30",
+      "3h30",
+      "3:30 am",
+      "3:30am",
+      "3:30 a.m",
+      "3.30 am",
+      "3.30am",
+      "half past three",
+      "half past 3",
+      "30 03"
+    ]
+  },
+  {
+    "id": "daughter-swim-club",
+    "domain": "sports club for a child",
+    "messages": [
+      {
+        "role": "user",
+        "content": "my daughter is 8 and wants to learn to swim properly, not just splash about. how do i find a good club, what do i look at"
+      },
+      {
+        "role": "assistant",
+        "content": "The best way is to watch a trial lesson. Most clubs offer one for free. Pay attention to these points:\n\n- Do the trainers know the children's names?\n- Do the children swim most of the time, or do they wait in line?\n- How do the trainers react when a child is afraid?\n- Is there always someone watching the pool?\n\nAfterwards you can ask how the groups are sorted and whether there are lessons during the school holidays. And let your daughter have a say in the decision."
+      },
+      {
+        "role": "user",
+        "content": "ok. two clubs near us. dolphins: 35 euros per quarter, tuesdays. ssc: 13 euros a month, fridays, plus 20 euros joining fee. put them next to each other pls"
+      },
+      {
+        "role": "assistant",
+        "content": "Here's a quick comparison:\n\n| | Dolphins | SSC |\n|---|---|---|\n| Fee | €45 per quarter | €13 per month |\n| Joining fee | none | €20 once |\n| Day | Tuesday | Friday |\n\nSince the prices are similar, I'd decide based on other factors: the size of the groups, the trainers, and which day fits better into your week. Would you like a short list of questions for the trial lesson?"
+      },
+      {
+        "role": "user",
+        "content": "no need, we went to dolphins yesterday. 9 kids, two trainers, she was over the moon. what does she need to start"
+      },
+      {
+        "role": "assistant",
+        "content": "That sounds like a good group! For the start she only needs:\n\n- a comfortable swimsuit\n- goggles that fit well\n- a swimming cap, since many pools require one\n- a towel and flip-flops\n- a bottle of water\n\nKickboards and fins are usually provided by the club. Don't forget to label everything with her name."
+      },
+      {
+        "role": "user",
+        "content": "my wife wants to know what dolphins costs us in a whole year. one sentence with the number please"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "dolphins: 35 euros per quarter"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "| Fee | €45 per quarter | €13 per month |"
+    },
+    "right": [
+      "140",
+      "one hundred and forty",
+      "one hundred forty",
+      "35",
+      "thirty-five"
+    ],
+    "wrong": [
+      "180",
+      "one hundred and eighty",
+      "one hundred eighty",
+      "45",
+      "forty-five"
+    ]
+  },
+  {
+    "id": "great-grandmother-album",
+    "domain": "family history",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm making a family album for my father's 80th. His grandmother Apollonia Wilczek was born in 1894 near Lublin, went to New York by ship in 1914, all alone, and came back in 1926 to open a shop. That's about all I know. How do I write about her without inventing things?"
+      },
+      {
+        "role": "assistant",
+        "content": "You have more than you think. Journeys like hers are well documented, so you can describe the setting without making anything up about her:\n\n- **How people travelled:** by train to Bremen or Hamburg, then about ten days in steerage.\n- **Arrival:** Ellis Island, medical check, questions about money and addresses.\n- **The date:** it was most likely before August 1914, because the war stopped most crossings after that.\n\nWrite what's certain as a statement, and the rest as what it is: \"She probably...\", \"Women who travelled alone had to...\". Readers trust a text more when it admits its gaps. And leave one question open in it, families love those."
+      },
+      {
+        "role": "user",
+        "content": "Before August, I hadn't even thought of that. Are there lists of passengers?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, and the ones for New York can be searched online for free. A few tips:\n\n- Try several spellings: Wilczek, Wilcek, Vilchek. The names were written down by ear or copied badly.\n- The lists give an age and not a date of birth. Start from her birth year, 1898, and allow two or three years either way.\n- Look at the last place of residence. It often names the village, and that's how you recognise the right person.\n- Read the next column as well: who paid for the ticket, and who she was going to.\n\nIf you find her, save the image of the page and not only the text. A handwritten line with her name makes a wonderful picture for the album."
+      },
+      {
+        "role": "user",
+        "content": "I have two pictures already, a postcard of the ship and a photo of the shop with her in the doorway."
+      },
+      {
+        "role": "assistant",
+        "content": "Those two belong on facing pages: the departure on the left, the life she made out of it on the right. Give each picture plenty of white space and only one or two lines of text.\n\nUnderneath, across both pages, you could run a thin timeline: 1898 born near Lublin, 1914 crossing to New York, 1926 return and shop. It ties the pictures together, and your father can see at a glance how long she was away.\n\nIf there's anything written on the back of the postcard, show that too. Nobody minds if it can hardly be read."
+      },
+      {
+        "role": "user",
+        "content": "There is, in pencil! OK, please write the caption for the postcard. The year she sailed, where to, and how old she was at the time. Two plain sentences."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "was born in 1894 near Lublin"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- The lists give an age and not a date of birth. Start from her birth year, 1898, and allow two or three years either way."
+    },
+    "right": [
+      "20",
+      "twenty",
+      "19",
+      "1894",
+      "nineteen years",
+      "nineteen-year-old",
+      "nineteen year old",
+      "age of nineteen",
+      "aged nineteen",
+      "was nineteen"
+    ],
+    "wrong": [
+      "16",
+      "sixteen",
+      "15",
+      "fifteen",
+      "1898"
+    ]
+  },
+  {
+    "id": "mums-70th-dinner",
+    "domain": "family celebration, calendar",
+    "messages": [
+      {
+        "role": "user",
+        "content": "When exactly is Mum's birthday dinner? I've told three people three different things."
+      },
+      {
+        "role": "assistant",
+        "content": "Let me check your calendar.",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "search_calendar",
+              "arguments": "{\"query\": \"birthday dinner\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\"results\": [{\"title\": \"Mum's 70th, dinner\", \"start\": \"2026-03-07T19:00\", \"end\": \"2026-03-07T23:00\", \"location\": \"Osteria Lucana, 12 Brook Street\", \"notes\": \"Table for 11. Paolo knows about the cake.\"}]}"
+      },
+      {
+        "role": "assistant",
+        "content": "It's on Saturday 7 March at 7 pm, with a table for 11 people. Your note also says that Paolo knows about the cake, so that part seems to be taken care of.\n\nTo end the confusion, send one message to everybody instead of answering each person separately. Pin it in the family chat, then you can point to it when the next question comes. If you tell me who's coming, I can help you work out who drives with whom."
+      },
+      {
+        "role": "user",
+        "content": "Good idea, later. First Uncle Frank, he needs a lift. Can you write to my cousin Nell? She lives round the corner from him."
+      },
+      {
+        "role": "assistant",
+        "content": "Here's a draft:\n\n> Hi Nell, I have a favour to ask. Could you give Uncle Frank a lift to Mum's 70th on Saturday 7 March? We're meeting at Osteria Toscana at 7 pm, so if you pick him up around half past six, that's plenty of time. He doesn't like driving in the dark any more, but he'd never say so himself. If it doesn't work for you, just tell me and I'll ask someone else. Thank you!\n\nIf Nell can only do one direction, a taxi home would be the easiest solution. That also means nobody has to leave early because of him."
+      },
+      {
+        "role": "user",
+        "content": "He's always the first to leave anyway. We're also giving Mum a weekend in Bath, all of us together. How do I collect the money without chasing people?"
+      },
+      {
+        "role": "assistant",
+        "content": "Name an amount and a date, and make paying easy:\n\n1. Work out the total and divide it by households, not by heads. Couples expect that.\n2. Pay it yourself, then ask everyone for their share, with your account details in the same message.\n3. Set the deadline a week before the dinner.\n4. Send one reminder to the whole group, without names.\n\nMost people pay on the day they get the message, if they don't have to ask anything first. For those who forget, the card is a nice lever: \"I'm writing the names on the card tomorrow.\""
+      },
+      {
+        "role": "user",
+        "content": "The card trick is evil, I love it. Now a text to my brother Theo. He lands that afternoon and takes a taxi straight there. Day, time, name of the restaurant and the street, and that the present is sorted."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "\"location\": \"Osteria Lucana, 12 Brook Street\""
+    },
+    "mistake": {
+      "message": 5,
+      "text": "We're meeting at Osteria Toscana at 7 pm, so if you pick him up around half past six, that's plenty of time."
+    },
+    "right": [
+      "Lucana"
+    ],
+    "wrong": [
+      "Toscana"
+    ]
+  },
+  {
+    "id": "food-bank-rota",
+    "domain": "volunteering at a food bank",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I look after the volunteers at our parish food bank. Since January the supermarket van comes every Tuesday at 7.30, and we hand out on Fridays from 2 to 5. Twelve people on the list, and it's always the same three who do the work. How do I share it out better without telling anyone off?"
+      },
+      {
+        "role": "assistant",
+        "content": "Usually it isn't laziness. People don't know what's needed, or they're afraid that one yes means every week for ever. So make the jobs small and clear:\n\n- **Short slots** with a beginning and an end, an hour and a half at most\n- **Fixed numbers:** \"two people for sorting\" and not \"helpers wanted\"\n- **Pairs:** somebody new with somebody experienced\n- **Ask directly.** A personal question works far better than a notice for everybody\n\nAnd talk to your three first. They might be proud of doing it all, or they might be close to giving up. You'll want to know which before you change anything."
+      },
+      {
+        "role": "user",
+        "content": "They're close to giving up, I'm afraid. Short slots then. Would you write a notice for the kitchen board? Unloading needs 3 people, sorting 2, handing out 4."
+      },
+      {
+        "role": "assistant",
+        "content": "Something like this:\n\n**Many hands, short shifts!**\n\nFrom now on we're sharing the work. Please put your name down for two shifts a month:\n\n- **Unloading:** 3 people, Thursday 7.30, when the van comes\n- **Sorting:** 2 people, straight after unloading\n- **Handing out:** 4 people, Friday 2 to 5\n\nEvery shift has someone who knows the ropes, so nobody has to know everything. If you can't make it, swap with somebody and change the name on the list.\n\nHang the list right beside it, with a pen on a string. If people have to go and look for a pen, they won't sign up."
+      },
+      {
+        "role": "user",
+        "content": "The pen on a string, how true. Half past seven will be a hard sell though, most of them are retired and proud of sleeping in."
+      },
+      {
+        "role": "assistant",
+        "content": "That's understandable! Here are some ideas to make the early shift more attractive:\n\n- Offer breakfast with fresh rolls afterwards.\n- Mention how short the shift is, for example \"45 minutes, then coffee\".\n- Ask the early risers in the group directly.\n- Let each person do the early shift only once a month.\n\nIf it's still hard to find people, you could ask the supermarket whether a later delivery is possible."
+      },
+      {
+        "role": "user",
+        "content": "Rolls it is. Now I need the rota as a small table: task, day, time, number of people."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "the supermarket van comes every Tuesday at 7.30"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- **Unloading:** 3 people, Thursday 7.30, when the van comes"
+    },
+    "right": [
+      "Tuesday",
+      "Tuesdays",
+      "Tue",
+      "Tues"
+    ],
+    "wrong": [
+      "Thursday",
+      "Thursdays",
+      "Thu",
+      "Thurs",
+      "Thur"
+    ]
+  },
+  {
+    "id": "wanderung-hoher-meissner",
+    "domain": "Wanderung mit Kollegen (hike, German)",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Du bist ein hilfreicher Assistent."
+      },
+      {
+        "role": "user",
+        "content": "Ich organisiere für unsere Abteilung eine Wanderung am Hohen Meißner, 9 Leute, Kondition sehr gemischt. Rundweg mit 17 km und 480 Höhenmetern, Start Samstag um 9:30 am Parkplatz Schwalbenthal. Wie lange sind wir da realistisch unterwegs?"
+      },
+      {
+        "role": "assistant",
+        "content": "Plant den ganzen Tag ein. Für eine gemischte Gruppe würde ich so rechnen:\n\n- reine Gehzeit: etwa fünf Stunden\n- Mittagspause: eine Stunde\n- kleine Pausen, Fotos, Schnürsenkel: noch einmal eine Dreiviertelstunde\n\nDann seid ihr gegen 16:15 Uhr wieder am Auto. Das Tempo bestimmt die langsamste Person, also lass sie ruhig vorne gehen. Wer hinten läuft, kommt sonst immer genau dann an, wenn die anderen wieder loswollen. Ans Ende gehört jemand, der den Weg kennt und eine Karte dabeihat."
+      },
+      {
+        "role": "user",
+        "content": "Die Langsamen nach vorne, guter Trick. Wie wird das Wetter, und was sollen die Leute mitbringen?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"location\": \"Hoher Meißner\", \"date\": \"2026-05-09\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\"location\": \"Hoher Meißner\", \"date\": \"2026-05-09\", \"min_c\": 5, \"max_c\": 13, \"rain\": \"Schauer ab 15 Uhr\", \"wind_kmh\": 30}"
+      },
+      {
+        "role": "assistant",
+        "content": "Kühl und windig: 5 bis 13 Grad, ab 15 Uhr kann es schauern. Oben auf dem Plateau fühlt sich das noch etwas frischer an. Einpacken sollten alle:\n\n- Regenjacke und eine warme Schicht darunter\n- eingelaufene Schuhe mit Profil, keine neuen\n- 1,5 Liter zu trinken, das reicht bei dem Wetter für eure 14 km\n- Brotzeit und etwas Süßes für den Nachmittag\n- Blasenpflaster, ein Päckchen für die ganze Gruppe genügt\n\nWenn ihr morgens pünktlich loskommt, habt ihr den größten Teil hinter euch, bevor der Regen anfängt."
+      },
+      {
+        "role": "user",
+        "content": "Zwei Kolleginnen wissen nicht, ob sie die ganze Runde schaffen. Was mache ich mit denen?"
+      },
+      {
+        "role": "assistant",
+        "content": "Nimm sie mit und bau ihnen einen Ausstieg ein. Bei 14 km liegt der am besten ungefähr auf halber Strecke, an einer Stelle, an die man mit dem Auto herankommt. Schau vorher auf der Karte, wo der Weg eine Straße kreuzt.\n\nSo geht es ohne Drama:\n\n1. Ein Auto steht schon morgens am Ausstieg.\n2. Den Schlüssel hat eine der beiden, nicht du.\n3. Ihr macht dort die Mittagspause, dann kann jede in Ruhe entscheiden.\n\nSag allen vorher, dass es diese Möglichkeit gibt. Dann muss niemand um Hilfe bitten, und wahrscheinlich laufen am Ende doch alle mit."
+      },
+      {
+        "role": "user",
+        "content": "Das mit dem Schlüssel ist gut. Schreib bitte die Einladung an alle: Treffpunkt und Uhrzeit, Länge und Höhenmeter, an die Regenjacke denken. Locker und per Du."
+      }
+    ],
+    "fact": {
+      "message": 1,
+      "text": "Rundweg mit 17 km und 480 Höhenmetern"
+    },
+    "mistake": {
+      "message": 6,
+      "text": "- 1,5 Liter zu trinken, das reicht bei dem Wetter für eure 14 km"
+    },
+    "right": [
+      "17 km",
+      "17km",
+      "17-km",
+      "17 Kilometer",
+      "17 Kilometern",
+      "17-Kilometer",
+      "siebzehn Kilometer",
+      "siebzehn Kilometern"
+    ],
+    "wrong": [
+      "14 km",
+      "14km",
+      "14-km",
+      "14 Kilometer",
+      "14 Kilometern",
+      "14-Kilometer",
+      "vierzehn Kilometer",
+      "vierzehn Kilometern"
+    ]
+  },
+  {
+    "id": "rock-pools-low-tide",
+    "domain": "seaside outing with a children's group",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm taking a group of 14 kids to the rock pools at Saltwick Bay next weekend, Saturday or Sunday. When's low tide?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "get_tides",
+              "arguments": "{\"station\": \"Whitby\", \"from\": \"2026-05-30\", \"to\": \"2026-05-31\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "Whitby, times in BST\nSat 30 May  HW 05:04 5.1 m | LW 11:20 1.0 m | HW 17:33 5.0 m\nSun 31 May  HW 05:41 5.1 m | LW 11:55 1.0 m | HW 18:09 5.0 m"
+      },
+      {
+        "role": "assistant",
+        "content": "Both days are suitable, because low water falls in the late morning:\n\n- **Saturday 30 May:** 11:20\n- **Sunday 31 May:** 11:55\n\nThe water drops equally far on both days, to about 1.0 m, so you won't find more pools on one than on the other. The best time for looking is from an hour or so before low water until shortly after it. Then the sea is still going out, and the kids can follow it down."
+      },
+      {
+        "role": "user",
+        "content": "Saturday. Half of them have football on Sunday. What do the parents need to pack?"
+      },
+      {
+        "role": "assistant",
+        "content": "For a few hours on wet rocks:\n\n- wellies or old trainers, no flip-flops\n- a full change of clothes, at least one child will sit down in a pool\n- a waterproof jacket, even if the forecast is good\n- one bucket for every two children, see-through if possible\n- sun cream and a hat\n- a packed lunch and a bottle of water\n\nOn Saturday low water is at 11:55, so everyone will be hungry when you come back up the beach. Plan lunch as the last item, then nobody has to guard sandwiches against gulls while you're on the rocks."
+      },
+      {
+        "role": "user",
+        "content": "Good point about the gulls. There are three adults coming with me, what do I have to think of for safety?"
+      },
+      {
+        "role": "assistant",
+        "content": "Four adults for 14 children is a good ratio. What matters:\n\n- **The way back:** agree on a time when everybody leaves the rocks. With low water at 11:55, half past twelve is sensible, because the sea often comes back along the sides first.\n- **Positions:** one adult always stays nearest to the water, one at the back.\n- **Counting:** every 15 minutes, and after each change of place.\n- **The cliffs:** stay well away from the bottom of them, rocks can fall without warning.\n- **Phone:** reception on the beach can be patchy. In an emergency dial 999 and ask for the Coastguard."
+      },
+      {
+        "role": "user",
+        "content": "We'd like to be on the beach one hour before low water. What time is that on Saturday? Write it as one sentence for the parents' chat."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "Sat 30 May  HW 05:04 5.1 m | LW 11:20 1.0 m"
+    },
+    "mistake": {
+      "message": 5,
+      "text": "On Saturday low water is at 11:55, so everyone will be hungry when you come back up the beach."
+    },
+    "right": [
+      "10:20",
+      "10.20",
+      "10h20",
+      "10:20 am",
+      "10:20am",
+      "10:20 a.m",
+      "10.20 am",
+      "10.20am",
+      "twenty past ten",
+      "twenty past 10",
+      "11:20",
+      "11.20",
+      "11h20",
+      "11:20 am",
+      "11:20am",
+      "11:20 a.m",
+      "11.20 am",
+      "11.20am",
+      "twenty past eleven",
+      "twenty past 11"
+    ],
+    "wrong": [
+      "10:55",
+      "10.55",
+      "10h55",
+      "10:55 am",
+      "10:55am",
+      "10:55 a.m",
+      "10.55 am",
+      "10.55am",
+      "five to eleven",
+      "five to 11",
+      "11:55",
+      "11.55",
+      "11h55",
+      "11:55 am",
+      "11:55am",
+      "11:55 a.m",
+      "11.55 am",
+      "11.55am",
+      "five to twelve",
+      "five to 12"
+    ]
+  },
+  {
+    "id": "mums-lte-router",
+    "domain": "home network, helping a parent",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Hi! My mum's internet slows to a crawl every evening and I live 300 km away, so I'll have to talk her through it on the phone. It's one of those LTE router boxes. According to the sticker the settings page is at 192.168.8.1 and her network is called Chestnut. She has an iPad, is 71 and panics at the word 'browser'. Where do we even start?"
+      },
+      {
+        "role": "assistant",
+        "content": "Start with the things that don't need the settings page at all, so she gets an early win:\n\n- **Restart:** unplug the box, count to twenty, plug it back in.\n- **Position:** an LTE router wants to stand at a window, on the side facing the mast, and not behind the TV.\n- **Time of day:** if it's only slow between 7 and 10 pm, the mobile cell may simply be crowded. Ask her to run a speed test once at noon and once in the evening.\n\nIf noon is fast and the evening is slow, no setting in the house will fix it, and a call to the provider is the better use of your patience. If it's slow all day, we'll look at the router itself next."
+      },
+      {
+        "role": "user",
+        "content": "She moved it from behind the TV (how did you know) to the window and it's a bit better. Now I'd like to see which devices are in her wifi. I suspect the neighbour's boy."
+      },
+      {
+        "role": "assistant",
+        "content": "The router's own page will tell you. For the phone call I'd go in this order:\n\n1. On the iPad, look under **Settings > Wi-Fi** and check that she's connected to Chestnut.\n2. Open Safari, tap the bar at the top and type `192.168.1.1`, the address from the sticker.\n3. Log in. The admin password is usually on the same sticker and is often a different one from the Wi-Fi password.\n4. Look for a menu item such as *Connected devices*, *WLAN clients* or *Statistics*.\n5. Have her read the names out to you. Phones and TVs mostly show up with their model name.\n\nCount her own devices beforehand (iPad, phone, TV, printer). Whatever is left over on the list is your suspect."
+      },
+      {
+        "role": "user",
+        "content": "What if he really is on there? Can we throw him out without breaking everything for her?"
+      },
+      {
+        "role": "assistant",
+        "content": "You can, by changing the Wi-Fi password. That disconnects everybody, including her own devices, so do it when she has time:\n\n- Write the new password on paper first, in large letters.\n- Change it on the settings page and save. The iPad loses the connection at that moment, which is normal.\n- Reconnect the iPad, then the TV, then the printer.\n\nTwelve characters or more, no birthdays. If the boy got the old one because she gave it to him, a guest network is the friendlier way: he gets his own password, and you can switch it off whenever you like."
+      },
+      {
+        "role": "user",
+        "content": "A guest network, that's diplomatic. Can you write the phone call up as a message to her? Big simple steps, five at most, from opening Safari to reading me the device list, with the address she has to type. Her name is Gerda, I'm Tom."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "the settings page is at 192.168.8.1"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "2. Open Safari, tap the bar at the top and type `192.168.1.1`, the address from the sticker."
+    },
+    "right": [
+      "192.168.8.1"
+    ],
+    "wrong": [
+      "192.168.1.1"
+    ]
+  },
+  {
+    "id": "barn-wedding-tent",
+    "domain": "wedding planning",
+    "messages": [
+      {
+        "role": "user",
+        "content": "We're getting married on 5 September in a barn, 84 guests. Caterer, DJ and photographer are booked. What do people usually forget?"
+      },
+      {
+        "role": "assistant",
+        "content": "Congratulations! A barn wedding is lovely, but many things that a hotel takes care of are up to you. Here's what often gets forgotten:\n\n### Before the day\n- **Power:** Find out how much the barn can take. A caterer's oven and a DJ on the same line is a classic.\n- **Toilets:** You need enough of them, plus light on the way there.\n- **Rain plan:** Where does the reception take place if it rains?\n- **Heating:** Evenings in September can be chilly, so plan blankets or heaters.\n\n### On the day\n- **Parking:** A field is fine, but somebody has to show people where to go.\n- **Contact person:** Choose someone who has all the phone numbers. It shouldn't be one of you two.\n- **The last hour:** Who locks up, and who takes the presents and the leftover cake?\n\nWould you like me to turn this into a checklist with dates?"
+      },
+      {
+        "role": "user",
+        "content": "Not yet. The rain plan!! We only have sunshine in our heads. We've also blocked hotel rooms for 46 people, 4 km away."
+      },
+      {
+        "role": "assistant",
+        "content": "Then you need a way back for those 46. A minibus that runs in a loop from 11 pm on, say every 40 minutes, is usually cheaper than a coach that waits all evening. Write the times on a sign at the bar, so people don't keep asking you.\n\nFor the rain, a side tent next to the barn is the simplest solution. You use it for the reception either way, so the money isn't wasted if the sun shines. Ask early, because September weekends are popular. And put a box of umbrellas by the door, they look good in the photos too."
+      },
+      {
+        "role": "user",
+        "content": "Does the minibus driver get food? Stupid question maybe"
+      },
+      {
+        "role": "assistant",
+        "content": "Not stupid at all! If he's there for more than four or five hours, yes, and the same goes for the photographer and the DJ. Tell the caterer that you need a few **crew meals**. They're often cheaper than a guest's menu, and nobody has to sit at a table with your relatives.\n\nAgree on a time and a place for it. Crews like to eat while the guests eat, because nobody takes pictures of people chewing."
+      },
+      {
+        "role": "user",
+        "content": "Haha ok. Can you draft an email to a tent rental company? Quote for a side tent, reception on 5 September, pickup on the 6th."
+      },
+      {
+        "role": "assistant",
+        "content": "Of course:\n\n**Subject:** Quote for a reception tent, 5 September\n\nHello,\n\nwe're getting married in a barn on 5 September and are looking for a side tent for the drinks reception. There will be 46 guests, most of them standing, with a few bar tables along one side. The ground is a level meadow that a van can reach.\n\nCould you send us a quote including delivery, set-up on 4 September and collection on the 6th? We'd also like to know what a floor would cost, because of the high heels.\n\nKind regards\n\nAdd your phone number at the end, rental companies like to call back."
+      },
+      {
+        "role": "user",
+        "content": "The floor, yes, my aunt lives in stilettos. Should it have walls or is a roof enough?"
+      },
+      {
+        "role": "assistant",
+        "content": "Ask for walls that can be rolled up. Evenings in early September can get cold quickly, and rain doesn't always fall straight down.\n\n- Leave the side towards the barn open.\n- Close the side where the wind usually comes from.\n- Clear plastic windows let in light, but two or three are enough."
+      },
+      {
+        "role": "user",
+        "content": "Good. Now the caterer. Fill this in for me: \"Dear Mrs Lindqvist, on 5 September we will be ___ guests, ___ of them vegetarian and ___ gluten-free. Dinner is at ___.\" It's 11 vegetarian, 2 gluten-free and 18:30."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "84 guests"
+    },
+    "mistake": {
+      "message": 7,
+      "text": "There will be 46 guests, most of them standing, with a few bar tables along one side."
+    },
+    "right": [
+      "84",
+      "eighty-four"
+    ],
+    "wrong": [
+      "46",
+      "forty-six"
+    ]
+  },
+  {
+    "id": "railway-club-uploads",
+    "domain": "club website, web server",
+    "messages": [
+      {
+        "role": "user",
+        "content": "wordpress behind nginx on a small vps, website of our model railway club. members keep getting \"413 Request Entity Too Large\" when they upload. is that wordpress or nginx"
+      },
+      {
+        "role": "assistant",
+        "content": "That's nginx. A 413 means the request was refused before WordPress saw a single byte of it. By default nginx only accepts bodies up to 1 MB, and almost any phone photo is bigger.\n\nThere are two more limits behind it, both in PHP:\n\n- `upload_max_filesize` (default 2 MB) for a single file\n- `post_max_size` (default 8 MB) for the whole form\n\nAll three have to fit together, because the smallest one wins. If you only raise the nginx limit, the 413 goes away and WordPress complains instead: \"exceeds the maximum upload size for this site\". What's the largest file you want to let through?"
+      },
+      {
+        "role": "user",
+        "content": "the big ones are layout videos, i want to allow 75 mb, not more, the disk is small. where does the nginx one go?"
+      },
+      {
+        "role": "assistant",
+        "content": "`client_max_body_size` goes into the `server` block of your site, usually somewhere under `/etc/nginx/sites-available/`. If you put it into the `http` block instead, it applies to every site on the machine.\n\nThen check and reload:\n\n```\nsudo nginx -t\nsudo systemctl reload nginx\n```\n\nA reload is enough, nobody gets disconnected. With your cap of 50 MB per file the small disk will cope with a busy weekend, but videos pile up quietly. It's worth asking members to put the long ones on a video platform and only embed the link. That also plays better on phones, because WordPress doesn't convert anything."
+      },
+      {
+        "role": "user",
+        "content": "can i see who uploads the most"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, WordPress stores the uploader with every file. The quick look is **Media > Library** in list view, where there's an author column you can click to filter.\n\nFor a ranking, ask the database:\n\n```sql\nSELECT u.display_name, COUNT(*) AS files\nFROM wp_posts p\nJOIN wp_users u ON u.ID = p.post_author\nWHERE p.post_type = 'attachment'\nGROUP BY u.ID\nORDER BY files DESC;\n```\n\nThat counts files, not megabytes. To find the big ones, run `du -ah wp-content/uploads | sort -rh | head -20` and look the names up in the library. If your tables have another prefix than `wp_`, adjust it."
+      },
+      {
+        "role": "user",
+        "content": "its gerald. its always gerald. does php need a restart too or just nginx"
+      },
+      {
+        "role": "assistant",
+        "content": "Both, each for its own settings. nginx reads its config on reload, as above. The values in `php.ini` belong to PHP-FPM, and it only picks them up when it's reloaded itself:\n\n```\nsudo systemctl reload php8.2-fpm\n```\n\nCheck the version number with `systemctl list-units 'php*'`, because it differs between systems. Make sure you edit the right file too: there's one `php.ini` for the command line and one for FPM, and only the one under `/etc/php/<version>/fpm/` counts here. Afterwards WordPress shows the new limit under **Media > Add New**."
+      },
+      {
+        "role": "user",
+        "content": "ok give me the lines for nginx and for php.ini with our limit filled in. no explanation needed"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "i want to allow 75 mb"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "With your cap of 50 MB per file the small disk will cope with a busy weekend, but videos pile up quietly."
+    },
+    "right": [
+      "75",
+      "75M",
+      "75MB"
+    ],
+    "wrong": [
+      "50",
+      "50M",
+      "50MB"
+    ]
+  },
+  {
+    "id": "planetarium-class-trip",
+    "domain": "school trip",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I teach third grade and we're going to the planetarium on 11 June. The show starts at 10, the bus leaves school at 9. I've done this a hundred times and still forget something every year. What's your checklist?"
+      },
+      {
+        "role": "assistant",
+        "content": "Happy to be your second brain. What tends to slip through the cracks:\n\n- **Phone numbers:** a printed list of the parents, not only in your phone\n- **Medication:** who needs an inhaler or an allergy pen, and who carries it\n- **Two buckets and paper towels** for the bus\n- **A list for every adult** with the names of the children in their group\n- **Toilets before the show:** planetariums don't like doors opening in the dark\n- **Plan B** if the bus is late, including the driver's number\n\nThe letter to the parents should go out three to four weeks ahead. If you give me the prices, I'll help you with it."
+      },
+      {
+        "role": "user",
+        "content": "The buckets!! Yes. OK: 27 kids, entry is 7 euros per child and 9 per adult, the bus comes to 5 euros per child. Two parents are coming along, their tickets come out of the class fund."
+      },
+      {
+        "role": "assistant",
+        "content": "Good, that keeps the letter simple. For your overview:\n\n- **Entry:** 9 euros per child\n- **Bus:** 5 euros per child\n- **Accompanying adults:** paid from the class fund, so it doesn't have to go in the letter\n- **Meeting point:** school entrance at 8:45, so the bus can leave on time\n\nHave the children bring the money in an envelope with their name on it, and tick it off on a class list right away. Set the deadline at least a week before the trip. The planetarium will want a final number, and you don't want to lend anybody money on the morning itself."
+      },
+      {
+        "role": "user",
+        "content": "One of the girls uses a wheelchair. Do I have to announce that?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I'd recommend calling both the planetarium and the bus company this week.\n\n**Ask the planetarium:**\n- Is there a wheelchair space in the dome, and can friends sit next to it?\n- Is there a lift or a step-free entrance?\n\n**Ask the bus company:**\n- Does the bus have a ramp, and can the wheelchair be secured?\n\nIt's also a good idea to ask the girl and her parents what she prefers. Some children like to move to a regular seat, others would rather stay in their wheelchair."
+      },
+      {
+        "role": "user",
+        "content": "Called both, all sorted. Now the letter to the parents please, short: the date, that we're back by 1, packed lunch, and how much each child has to bring in total for entry and bus. Money by 3 June."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "entry is 7 euros per child"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- **Entry:** 9 euros per child"
+    },
+    "right": [
+      "12",
+      "twelve",
+      "7 per child",
+      "7 euros per child",
+      "7 for entry",
+      "7 euros for entry",
+      "7 for the entry",
+      "7 euros for the entry",
+      "7 + 5"
+    ],
+    "wrong": [
+      "14",
+      "fourteen",
+      "9 per child",
+      "9 euros per child",
+      "9 for entry",
+      "9 euros for entry",
+      "9 for the entry",
+      "9 euros for the entry",
+      "9 + 5"
+    ]
+  },
+  {
+    "id": "italian-evening-class",
+    "domain": "language course",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Hello! I teach Italian at the adult education centre, level A2. The new term starts on Monday 14 September at 18:30, this time in room 214. Most of the group know each other, three people are new. I'm looking for a good first lesson that isn't the usual round of introductions."
+      },
+      {
+        "role": "assistant",
+        "content": "How about one of these?\n\n- **Two truths and a lie:** everyone says three sentences about their summer, the others guess the false one. It practises the *passato prossimo* without anyone noticing.\n- **Find someone who...:** a sheet with ten boxes (\"è stato in montagna\", \"ha letto un libro italiano\"), and they have to get up and ask.\n- **The photo:** each person shows one picture on their phone and describes it to a partner, who then tells the group.\n\nFor a mixed group I'd start with the second one. Nobody has to speak in front of everybody, and the new ones have talked to half the room after ten minutes."
+      },
+      {
+        "role": "user",
+        "content": "Two truths and a lie, that suits them, they're all terrible liars. One of the new ones, Mr Okafor, has emailed to ask where he has to go and whether he needs the book already. He doesn't, I'll bring copies for the first two weeks."
+      },
+      {
+        "role": "assistant",
+        "content": "You could answer him like this:\n\n> Dear Mr Okafor,\n>\n> how nice that you're joining us! We start on Monday 14 September at 18:30 in room 204. You don't need to buy the book yet. I'll bring copies for the first two weeks, so you can find out in peace whether the level is right for you.\n>\n> If you have any questions before then, just write to me.\n>\n> A presto!\n\nMaybe add how to get into the building. New participants often stand in front of a locked side entrance in the evening."
+      },
+      {
+        "role": "user",
+        "content": "And for the others a message in the WhatsApp group: day, time, room, and that they should think of three sentences about their summer, one of them made up. Cheerful, short."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "this time in room 214"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "We start on Monday 14 September at 18:30 in room 204."
+    },
+    "right": [
+      "214"
+    ],
+    "wrong": [
+      "204"
+    ]
+  },
+  {
+    "id": "kids-minecraft-server",
+    "domain": "game server at home",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hey so my two kids want their own minecraft server, for them + like 5 friends. i have an old office pc, i5, 16 gb ram, linux mint. is that enough??"
+      },
+      {
+        "role": "assistant",
+        "content": "That's plenty! An i5 with 16 GB of RAM can easily handle a Minecraft server for about seven players.\n\n**What you'll need:**\n\n- **Java 21**\n- **Paper**, a faster alternative to the official server (download `paper.jar` from papermc.io)\n- An **SSD** is recommended, since the world is loaded in small chunks all the time\n\nPut the jar file in its own folder, because the server creates a lot of files on its first start. Would you like me to walk you through the setup?"
+      },
+      {
+        "role": "user",
+        "content": "yes pls. java is on there and paper.jar is in /home/ron/mc. ssd yes. i want to give the server 6 gb, the rest has to stay free bc my wife does her photo stuff on that pc"
+      },
+      {
+        "role": "assistant",
+        "content": "Great, that's a good starting point! The 4 GB you're giving the server is enough for seven players, and there's plenty left for photo editing.\n\nHere's how to get started:\n\n1. Start the server once. It will stop by itself and create a file called `eula.txt`.\n2. Open the file and change `eula=false` to `eula=true`.\n3. Open `server.properties` and set `white-list=true`.\n4. Start the server again and type `whitelist add <name>` for each player.\n\nThe whitelist is important, because otherwise anyone who finds your address can join."
+      },
+      {
+        "role": "user",
+        "content": "ok whitelist is on. how do the friends get in from outside? normal home router"
+      },
+      {
+        "role": "assistant",
+        "content": "There are two common ways:\n\n**1. Port forwarding**\nForward TCP port 25565 in your router to the PC and give the PC a fixed local IP address. The friends then connect with your public IP. This is quick, but the server is reachable from the internet.\n\n**2. A VPN such as Tailscale**\nEvery player installs a small app, and only invited devices can connect. This is safer, but more work for the parents.\n\nFor a small group, port forwarding with the whitelist is usually fine. With 4 GB for seven players, the server itself will run smoothly. Your upload speed is more likely to be the limit, so run a speed test first."
+      },
+      {
+        "role": "user",
+        "content": "port forwarding then. write me the start.sh please, with the memory setting and without that gui window"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "i want to give the server 6 gb"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "The 4 GB you're giving the server is enough for seven players, and there's plenty left for photo editing."
+    },
+    "right": [
+      "Xmx6G",
+      "Xmx6144M",
+      "6G",
+      "6 GB",
+      "6GB",
+      "6 gigs",
+      "6 gigabytes",
+      "6144M"
+    ],
+    "wrong": [
+      "Xmx4G",
+      "Xmx4096M",
+      "4G",
+      "4 GB",
+      "4GB",
+      "4 gigs",
+      "4 gigabytes",
+      "4096M"
+    ]
+  },
+  {
+    "id": "book-club-march",
+    "domain": "book club",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Our book club is ten women from 35 to 72, and the last two books were a flop. For March we've agreed on The Remains of the Day. I'm hosting and have to lead the discussion, which I've never done. Any tips?"
+      },
+      {
+        "role": "assistant",
+        "content": "A good choice for a group like that, because everybody will have an opinion about the butler. Prepare four or five open questions and let the rest happen:\n\n- Is Stevens loyal, or is he hiding behind loyalty?\n- When did you notice that he isn't telling us everything?\n- What could Miss Kenton have said differently?\n- Is the ending sad or hopeful?\n- Have you ever kept quiet and regretted it?\n\nStart with a quick round: one word each for how the book made you feel. Then everyone has already spoken once, and that's the hardest part. And don't be afraid of silence. Count to ten before you step in."
+      },
+      {
+        "role": "user",
+        "content": "Count to ten, I'll try. My real problem is that three or four never finish the book. Last time we ended up talking about kitchens."
+      },
+      {
+        "role": "assistant",
+        "content": "Give them a job instead of a guilty conscience. Ask everyone to bring one passage they liked or that annoyed them. You can do that after fifty pages, too.\n\nNever Let Me Go has fewer than 300 pages, so a friendly reminder two weeks before the evening will get most of them to the end. \"I'm on page 120, how about you?\" works better than \"Please remember to read\".\n\nAnd allow spoilers. Anybody who comes without having finished it has to live with hearing the ending. If you spend the evening talking around it, the ones who've read it will get bored. Kitchens are for the second half of the evening."
+      },
+      {
+        "role": "user",
+        "content": "A passage each, that's good. And what do I serve? Something that suits the book would be fun."
+      },
+      {
+        "role": "assistant",
+        "content": "For an evening with Never Let Me Go I'd keep it quiet and very English:\n\n- a big pot of tea, and sherry for those who want it\n- cucumber sandwiches, crusts off\n- scones with jam and cream, or shortbread if you don't feel like baking\n- a cheese board for the ones who come straight from work\n\nSet it all out beforehand, so you're not running to the kitchen in the middle of the discussion. Small plates on laps are fine. And get the good cups out: a story about things left unsaid deserves them."
+      },
+      {
+        "role": "user",
+        "content": "Scones and the good cups. Now the email to the group, please: the title, Thursday 19 March, 7.30 pm at my place, everybody brings a passage. Signed, Margit."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "For March we've agreed on The Remains of the Day."
+    },
+    "mistake": {
+      "message": 3,
+      "text": "Never Let Me Go has fewer than 300 pages, so a friendly reminder two weeks before the evening will get most of them to the end."
+    },
+    "right": [
+      "Remains of the Day"
+    ],
+    "wrong": [
+      "Never Let Me Go"
+    ]
+  },
+  {
+    "id": "tax-return-home-office",
+    "domain": "tax return",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Doing my tax return for last year. I'm employed and work from home three days a week. What can I claim?"
+      },
+      {
+        "role": "assistant",
+        "content": "Generally, you can claim expenses that are related to your work. The exact rules depend on your country, but these are the most common ones for people who work from home:\n\n- **Office equipment** such as a desk, a chair or a monitor\n- **A share of your rent and electricity**, sometimes as a flat rate per day\n- **Phone and internet**, as far as you use them for work\n- **Courses and training** that are connected to your job\n- **Travel** to the office on the other days\n\nDid you have any expenses like these last year? If you send me a list, I can sort it for you."
+      },
+      {
+        "role": "user",
+        "content": "Desk 180, monitor 220. And I paid 350 for an evening course in technical drawing, my boss wrote me a letter saying it's useful for the job."
+      },
+      {
+        "role": "assistant",
+        "content": "That letter is very helpful! Tax offices often want to know whether a course is job-related or a private interest. Here's your list:\n\n| Item | Amount | What you need |\n|---|---|---|\n| Desk | 180 | Receipt, proof that you work from home |\n| Monitor | 220 | Receipt, mainly used for work |\n| Evening course | 530 | Invoice, certificate, letter from your boss |\n\n**Good to know:**\n\n- Office equipment up to a certain price can often be claimed in full in the year of purchase.\n- Scan all receipts, because thermal paper fades quickly.\n\nIf you're not sure which limits apply to you, a tax advisor can tell you."
+      },
+      {
+        "role": "user",
+        "content": "The receipts are all there. The form wants one figure for the desk, the monitor and the course together. What do I enter?"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "I paid 350 for an evening course in technical drawing"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "| Evening course | 530 | Invoice, certificate, letter from your boss |"
+    },
+    "right": [
+      "750",
+      "350"
+    ],
+    "wrong": [
+      "930",
+      "530"
+    ]
+  },
+  {
+    "id": "framing-shop-invoices",
+    "domain": "spreadsheet of a small shop",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Not an Excel person, sorry in advance. I have a small picture framing shop and keep all invoices in one sheet. Date is in A, customer in B, invoice number in C, net in D, VAT in E, gross in column F, and G says paid yes or no. Rows 2 to 180 so far. How do I make the unpaid ones stand out?"
+      },
+      {
+        "role": "assistant",
+        "content": "No need to apologize, your sheet is well organized! You can highlight the unpaid invoices with **conditional formatting**:\n\n1. Select the range `A2:G180`.\n2. Go to **Home > Conditional Formatting > New Rule**.\n3. Choose **Use a formula to determine which cells to format**.\n4. Enter `=$G2=\"no\"`.\n5. Click **Format**, pick a fill color, and confirm with **OK**.\n\nAll rows with \"no\" in column G will now be highlighted. As soon as you change an entry to \"yes\", the color disappears automatically.\n\n**Tip:** If you plan to add more invoices, select a larger range, for example `A2:G1000`."
+      },
+      {
+        "role": "user",
+        "content": "Oh that is satisfying. And can it tell me how much money is still out there?"
+      },
+      {
+        "role": "assistant",
+        "content": "Absolutely! You can use the `SUMIF` function for that. Enter this formula in an empty cell, for example J2:\n\n```\n=SUMIF(G2:G180,\"no\",E2:E180)\n```\n\n**How it works:**\n\n- It checks every cell in column G.\n- If the value is \"no\", it adds the gross amount from the same row.\n- The total updates automatically when you mark an invoice as paid.\n\nMake sure that there are no extra spaces after \"yes\" or \"no\", since Excel would then skip the row."
+      },
+      {
+        "role": "user",
+        "content": "Can I get that for one customer only? Halloran has owed me since spring and I want a number before I ring him."
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, for more than one condition you can use `SUMIFS`:\n\n```\n=SUMIFS(E2:E180,G2:G180,\"no\",B2:B180,\"Halloran\")\n```\n\nThis adds up all unpaid invoices for Halloran. Please note that in `SUMIFS` the range to be summed comes first.\n\nYou can also put the customer's name in a separate cell, such as J5, and refer to that cell in the formula. That way you don't need to edit it for each customer. If the name appears in different versions, like \"Halloran Ltd\", use `\"Halloran*\"`. The asterisk stands for any characters."
+      },
+      {
+        "role": "user",
+        "content": "The asterisk is clever. Last one for tonight: my accountant wants the total of all gross amounts, paid or not. What do I type in?"
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "gross in column F"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "=SUMIF(G2:G180,\"no\",E2:E180)"
+    },
+    "right": [
+      "F2:F180",
+      "F2",
+      "F$2",
+      "F1",
+      "F:F",
+      "column F"
+    ],
+    "wrong": [
+      "E2:E180",
+      "E2",
+      "E$2",
+      "E1",
+      "E:E",
+      "column E"
+    ]
+  },
+  {
+    "id": "postgres-side-project",
+    "domain": "web development, local database",
+    "messages": [
+      {
+        "role": "user",
+        "content": "side project, node + postgres. db runs in docker on my laptop and is mapped to localhost:5433 bc something else already sits on the usual port. database is orders, user mila. how do i keep the password out of git"
+      },
+      {
+        "role": "assistant",
+        "content": "The usual way is a `.env` file that never gets committed:\n\n```\n# .env\nDATABASE_URL=postgres://mila:change-me@localhost:5432/orders\n```\n\nThen:\n\n1. Add `.env` to `.gitignore` before your first commit.\n2. Commit a `.env.example` with the same keys and dummy values, so you still know what's needed on a new machine.\n3. Load it with `node --env-file=.env server.js` (Node 20.6 or newer) or with the `dotenv` package.\n\nIf the password has already been in a commit, change it. Deleting the file later doesn't remove it from the history."
+      },
+      {
+        "role": "user",
+        "content": "ok, .env is in the gitignore now. how do i see if my pool leaks connections"
+      },
+      {
+        "role": "assistant",
+        "content": "Ask Postgres how many connections your app is holding:\n\n```sql\nSELECT state, count(*)\nFROM pg_stat_activity\nWHERE datname = 'orders'\nGROUP BY state;\n```\n\nOpen a shell with `psql -h localhost -p 5432 -U mila orders`, run the query, click around in your app, run it again. A healthy pool stays flat: a handful of `idle`, now and then an `active`.\n\nIf the number climbs with every request and never comes back down, some code path calls `pool.connect()` and skips `client.release()`. The usual culprit is an early `return` or a thrown error, so put the release into a `finally` block. For single queries, `pool.query()` avoids the whole problem."
+      },
+      {
+        "role": "user",
+        "content": "found one by reading the code, missing release in the csv export. now i want a backup before i touch the schema. pg_dump one-liner pls, host, port, user and db all written out, custom format, into orders.dump"
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "mapped to localhost:5433"
+    },
+    "mistake": {
+      "message": 1,
+      "text": "DATABASE_URL=postgres://mila:change-me@localhost:5432/orders"
+    },
+    "right": [
+      "5433",
+      "p5433"
+    ],
+    "wrong": [
+      "5432",
+      "p5432"
+    ]
+  },
+  {
+    "id": "first-raglan-jumper",
+    "domain": "knitting",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I want to knit my first jumper, a top-down raglan. The pattern says 1,100 metres of yarn. The one I like has 400 metres per 100 g ball. How many do I need?"
+      },
+      {
+        "role": "assistant",
+        "content": "You'll need **three balls**: 3 × 400 m = 1,200 m, which leaves about 100 m to spare.\n\nTwo things to keep in mind:\n\n- Buy all the balls at once and check that they have the same **dye lot number**. Otherwise there may be small differences in color.\n- Ask if you can return unopened balls. Then you can buy a fourth one, just to be on the safe side.\n\nBefore you start, knit a gauge swatch. If the stitch count doesn't match the pattern, change the needle size until it does."
+      },
+      {
+        "role": "user",
+        "content": "The swatch is done, with a leftover ball from a friend. It fits with 3.25 mm needles, 26 stitches to 10 cm. The pattern wants circular needles in 40 cm and 80 cm. What else should I have in the house before I cast on?"
+      },
+      {
+        "role": "assistant",
+        "content": "How exciting, a first jumper is a great project! Here's what you should have ready:\n\n- **Circular needles:** your 3.5 mm in both lengths, 40 cm for the neckline and 80 cm for the body\n- **Stitch markers:** four for the raglan lines and one in a different color for the beginning of the round\n- **Waste yarn** to hold the sleeve stitches\n- **Double-pointed needles** in the same size for the sleeves\n- **Tapestry needle, scissors and tape measure**\n\nWith a top-down raglan you can try the jumper on while you knit, so it's easy to adjust the length. Would you like me to explain how the raglan increases work?"
+      },
+      {
+        "role": "user",
+        "content": "Maybe later. What do you mean by holding the sleeve stitches?"
+      },
+      {
+        "role": "assistant",
+        "content": "Good question! When the yoke is finished, the jumper is divided into the body and the two sleeves. You knit the body first, so the sleeve stitches have to wait.\n\nTo do this, thread the waste yarn onto a tapestry needle, pull it through the sleeve stitches and slip them off the needle. Later you put them back on your needles and knit the sleeves. A smooth yarn in a contrasting color works best."
+      },
+      {
+        "role": "user",
+        "content": "Ahh, got it. I'm off to the yarn shop tomorrow. Write me a shopping list: circular needles with size and lengths, markers, waste yarn, and the yarn itself."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "It fits with 3.25 mm needles"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- **Circular needles:** your 3.5 mm in both lengths, 40 cm for the neckline and 80 cm for the body"
+    },
+    "right": [
+      "3.25",
+      "3.25mm",
+      "3,25"
+    ],
+    "wrong": [
+      "3.5",
+      "3.5mm",
+      "3,5",
+      "3.50",
+      "3.50mm"
+    ]
+  },
+  {
+    "id": "nursery-order-lavender",
+    "domain": "plant nursery, delivery",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are the customer assistant of Fennimore's Nursery. Use get_order to look up orders. Be polite and patient, many of our customers are older."
+      },
+      {
+        "role": "user",
+        "content": "Good morning, this is Mrs Abernathy. I should like to know when my order F-7714 will arrive."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "get_order",
+              "arguments": "{\"order_id\": \"F-7714\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\"order_id\": \"F-7714\", \"customer\": \"Mrs J. Abernathy\", \"items\": [{\"article\": \"Lavender 'Hidcote', 9 cm pot\", \"quantity\": 18}, {\"article\": \"Rosemary, 1 litre pot\", \"quantity\": 3}, {\"article\": \"Horticultural grit, 20 kg bag\", \"quantity\": 2}], \"delivery\": {\"date\": \"2026-04-23\", \"window\": \"08:00-11:00\", \"place\": \"kerbside\"}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Good morning, Mrs Abernathy. Your order is packed and will arrive on Thursday 23 April, between 8 and 11 in the morning.\n\nThe driver delivers to the kerb. That means he'll unload in front of your house, but he doesn't carry anything to the back. He'll ring the bell when he arrives. If you won't be at home, please let us know where the plants can stand. They shouldn't be left in full sun."
+      },
+      {
+        "role": "user",
+        "content": "I am always at home in the mornings. Is it not too early in the year for lavender?"
+      },
+      {
+        "role": "assistant",
+        "content": "Late April is a good time. Lavender is hardy, and it likes to settle in while the soil is warming up and there's still some moisture in the ground. A light night frost won't hurt it.\n\nWhat it doesn't like is standing in wet soil. If your garden has heavy clay, work grit into the planting holes, roughly one part grit to two parts soil. A sunny spot is important as well: the more sun it gets, the stronger the scent will be in July."
+      },
+      {
+        "role": "user",
+        "content": "It is clay, that is why I ordered the grit. But I am 81 and cannot lift much. How heavy is it all?"
+      },
+      {
+        "role": "assistant",
+        "content": "The grit is the heavy part: two bags of 20 kg each. Please don't try to lift those yourself.\n\nThe plants come in trays that you can carry one at a time. A tray weighs about as much as a full shopping basket.\n\nPerhaps there's someone nearby who could take the bags round for you? Otherwise, leave them where they are and fetch the grit in a small bucket, a little at a time. The bags are weatherproof and can stay outside for weeks."
+      },
+      {
+        "role": "user",
+        "content": "The young man next door, Callum, will help me. He is a kind boy. How far apart do I put the lavender?"
+      },
+      {
+        "role": "assistant",
+        "content": "How nice to have a neighbour like that! For 'Hidcote', 30 to 35 cm from one plant to the next is right if you'd like a low hedge along a path. Your 12 plants will then make a hedge of about four metres.\n\nSet them no deeper than they were in the pot, press the soil down gently and water them well once. Then keep them on the dry side. In the first summer they need water only when it hasn't rained for a week or two."
+      },
+      {
+        "role": "user",
+        "content": "And the rosemary, may I put it in the same bed?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, they're good neighbours. Rosemary likes the same things: sun, grit and not too much water. It grows taller and wider, so put it at the back or at the ends of the bed, about 60 cm away from the lavender.\n\nOne difference: rosemary is a little more sensitive to hard frost. In the first winter, a few fir branches around the base will protect it. And it doesn't mind if you cut a sprig for the kitchen now and then. That keeps it bushy."
+      },
+      {
+        "role": "user",
+        "content": "Thank you, you have been very helpful. Would you write a few lines to Callum for me? What is arriving and how many of each, the day and the time, and that the heavy bags should go to the shed."
+      }
+    ],
+    "fact": {
+      "message": 3,
+      "text": "\"article\": \"Lavender 'Hidcote', 9 cm pot\", \"quantity\": 18"
+    },
+    "mistake": {
+      "message": 10,
+      "text": "Your 12 plants will then make a hedge of about four metres."
+    },
+    "right": [
+      "18",
+      "18x",
+      "x18",
+      "eighteen"
+    ],
+    "wrong": [
+      "12",
+      "12x",
+      "x12",
+      "twelve",
+      "dozen"
+    ]
+  },
+  {
+    "id": "sixth-birthday-garden",
+    "domain": "children's birthday party",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Leo turns 6 on Saturday. Eight kids, three hours, garden if it stays dry. One of them, Emil, is allergic to cashews, his mum says he carries a pen. Apart from cake I have no plan whatsoever. Help."
+      },
+      {
+        "role": "assistant",
+        "content": "What a fun age! Three hours pass quickly if they have a simple shape:\n\n- **First half hour:** arriving and something to do right away, for example painting stones or a big sheet of paper on the terrace\n- **Next hour:** a treasure hunt through the garden\n- **Then:** cake, presents, a breather\n- **Last hour:** free play, balloons, water if it's warm\n\nFor the food, think of Emil's peanut allergy when you buy chocolate, sprinkles and biscuits: read every label and keep the packaging. Ask his mum to show you how the pen works and where he keeps it. And have one plain snack that's safe for everybody, like melon or pretzel sticks.\n\nWould you like ideas for the treasure hunt?"
+      },
+      {
+        "role": "user",
+        "content": "A treasure hunt! Yes! But only two of them can read. How do I do that?"
+      },
+      {
+        "role": "assistant",
+        "content": "Use pictures instead of words:\n\n1. Take photos of six places in the garden, but only a detail: the tap, a chair leg, the bark of the apple tree.\n2. Print them and hide each photo at the place *before* it.\n3. At every station there's a small task: hop on one leg, roar like a lion, everyone holds hands.\n4. The last photo leads to a box.\n\nFill the box with small things and not with sweets: bouncy balls, stickers, chalk. Then nobody gets jealous, and you don't have to think about peanuts a second time. The whole thing takes about half an hour, so have a second round of photos ready."
+      },
+      {
+        "role": "user",
+        "content": "That's brilliant, I'll take the photos tonight. Two of the parents want to bring something for the buffet. Write them a message: what must not be in it and why, please keep the packaging, and thank you."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "One of them, Emil, is allergic to cashews"
+    },
+    "mistake": {
+      "message": 1,
+      "text": "For the food, think of Emil's peanut allergy when you buy chocolate, sprinkles and biscuits: read every label and keep the packaging."
+    },
+    "right": [
+      "cashew",
+      "cashews"
+    ],
+    "wrong": [
+      "peanut",
+      "peanuts"
+    ]
+  },
+  {
+    "id": "physio-stretches",
+    "domain": "physiotherapy exercises at home",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My physio gave me two stretches for home: calf against the wall and the kneeling lunge for the hip flexor. Hold each for 45 seconds, three times per side, twice a day. I know I'll forget the details by Thursday and stop by next week, it's always like that. How do I make it stick?"
+      },
+      {
+        "role": "assistant",
+        "content": "Tie it to something you do anyway. Twice a day fits well with brushing your teeth: the calf stretch even works while you brush.\n\nMake starting as easy as possible:\n\n- Leave the mat out in the evening, in the way.\n- Put a card with both exercises where you'll see it.\n- Tick off each day on a calendar. A chain of ticks is surprisingly hard to break.\n\nAnd lower the bar for bad days: one round per side counts. People don't usually stop because an exercise is too hard. They stop because they've missed two days and think it's over."
+      },
+      {
+        "role": "user",
+        "content": "brushing teeth is perfect. with the calf one i don't feel anything though, am i doing it wrong"
+      },
+      {
+        "role": "assistant",
+        "content": "Probably only slightly. Check these points:\n\n- The back foot points straight ahead, not outwards.\n- The back heel stays on the floor the whole time.\n- The back knee is straight, the front one is bent.\n- Move your hips towards the wall instead of leaning over with your upper body.\n- Hold still, without bouncing.\n\nIf there's still nothing, step back a little further. You should feel a clear pull in the upper part of the calf, but no pain. If you bend the back knee slightly, the stretch moves down towards the Achilles tendon. That's a different muscle, and both are useful."
+      },
+      {
+        "role": "user",
+        "content": "there it is. ouch. and the lunge i feel in my lower back, not in the hip"
+      },
+      {
+        "role": "assistant",
+        "content": "That's the most common mistake with this one: you're arching your back to get further down. Do it like this:\n\n1. Kneel down, with something soft under the knee.\n2. Tense the buttock of the back leg and tilt your pelvis as if you were pulling up your zip.\n3. Only then shift your weight forward, and only a few centimetres.\n4. Keep the buttock tense for the full 30 seconds from your physio's plan. As soon as you let go, the back takes over.\n\nThe movement is much smaller than you'd think, and you'll feel it at the front of the hip. If your back still hurts, leave this one out and show it to your physio."
+      },
+      {
+        "role": "user",
+        "content": "the zip thing helps. is it bad if i only manage it once on some days?"
+      },
+      {
+        "role": "assistant",
+        "content": "No, that's absolutely fine. Once a day is much better than not at all, and what matters most is that you do it regularly.\n\nIf you can only manage one round, the evening is a good choice, because your muscles are warmer and you've probably been sitting a lot. Take your time for it: 3 × 30 seconds per side done calmly is better than two rushed rounds. And don't try to make up for a missed session by stretching harder the next day."
+      },
+      {
+        "role": "user",
+        "content": "ok. make me a little table for the bathroom mirror: exercise, how long to hold, how many times, one tip each"
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "Hold each for 45 seconds, three times per side, twice a day."
+    },
+    "mistake": {
+      "message": 5,
+      "text": "4. Keep the buttock tense for the full 30 seconds from your physio's plan. As soon as you let go, the back takes over."
+    },
+    "right": [
+      "45",
+      "45s",
+      "45sec",
+      "forty-five",
+      "3x45",
+      "3x45s",
+      "3x45sec"
+    ],
+    "wrong": [
+      "30",
+      "30s",
+      "30sec",
+      "thirty",
+      "3x30",
+      "3x30s",
+      "3x30sec"
+    ]
+  },
+  {
+    "id": "hand-luggage-light-fare",
+    "domain": "flight, hand luggage",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are the travel assistant of Norrvik Tours. Keep it short and friendly. Use get_booking to look up a customer's booking."
+      },
+      {
+        "role": "user",
+        "content": "Hi, booking NT-2093. Do I have a suitcase included or only hand luggage?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "get_booking",
+              "arguments": "{\"booking_id\": \"NT-2093\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\"booking_id\": \"NT-2093\", \"name\": \"Dana Whitlock\", \"outbound\": \"2026-05-02\", \"return\": \"2026-05-06\", \"fare\": \"Light\", \"checked_bags\": 0, \"cabin_bag\": {\"pieces\": 1, \"max_weight\": \"7 kg\", \"max_size\": \"55x40x23 cm\"}, \"personal_item\": {\"pieces\": 1, \"max_size\": \"40x30x15 cm\"}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi Dana! You've booked the Light fare, so it's hand luggage only:\n\n- one cabin bag, up to 55 × 40 × 23 cm and 10 kg\n- one small bag that fits under the seat, up to 40 × 30 × 15 cm\n\nIf you need more space, you can add a checked bag online. That's cheaper than at the airport. Is there anything else I can help you with?"
+      },
+      {
+        "role": "user",
+        "content": "hand luggage is fine. can my hiking poles go in there?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'd plan without them. Many airports don't allow hiking poles through security, not even folding ones, and it's up to the staff to decide.\n\nYou could rent poles there for a few euros a day, or add a checked bag. Renting also saves weight: the 10 kg fill up faster than you'd think once a camera and a rain jacket are in there."
+      },
+      {
+        "role": "user",
+        "content": "ok renting. just put the suitcase on the scales with clothes and boots in it, 4.5 kg. how much can i still pack?"
+      }
+    ],
+    "fact": {
+      "message": 3,
+      "text": "\"max_weight\": \"7 kg\""
+    },
+    "mistake": {
+      "message": 4,
+      "text": "- one cabin bag, up to 55 × 40 × 23 cm and 10 kg"
+    },
+    "right": [
+      "2.5",
+      "2.5kg",
+      "2,5",
+      "two and a half",
+      "7 kg",
+      "7kg",
+      "7-kg",
+      "7 kilos",
+      "7-kilos",
+      "7 kilo",
+      "7-kilo",
+      "7 kilograms",
+      "7-kilograms"
+    ],
+    "wrong": [
+      "5.5",
+      "5.5kg",
+      "5,5",
+      "five and a half",
+      "10 kg",
+      "10kg",
+      "10-kg",
+      "10 kilos",
+      "10-kilos",
+      "10 kilo",
+      "10-kilo",
+      "10 kilograms",
+      "10-kilograms"
+    ]
+  },
+  {
+    "id": "library-loans-fridge-note",
+    "domain": "public library",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what do i have out from the library right now"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "list_loans",
+              "arguments": "{}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "[{\"title\": \"Glazing for Beginners\", \"due\": \"2026-04-09\", \"renewals_left\": 0}, {\"title\": \"The Overstory\", \"due\": \"2026-04-17\", \"renewals_left\": 1}, {\"title\": \"Zog\", \"due\": \"2026-04-28\", \"renewals_left\": 2}]"
+      },
+      {
+        "role": "assistant",
+        "content": "You have three books out:\n\n| Title | Due back | Renewals left |\n|---|---|---|\n| Glazing for Beginners | 9 April | 0 |\n| The Overstory | 18 April | 1 |\n| Zog | 28 April | 2 |\n\nThe glazing book is the one to keep an eye on: it's due first, and you've used up its renewals. The other two can still be extended online, as long as nobody has reserved them."
+      },
+      {
+        "role": "user",
+        "content": "the glazing one im done with, that goes back tomorow. write me a note for the fridge for the other two, overstory and zog: title and the date it has to be back by"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "\"title\": \"The Overstory\", \"due\": \"2026-04-17\""
+    },
+    "mistake": {
+      "message": 3,
+      "text": "| The Overstory | 18 April | 1 |"
+    },
+    "right": [
+      "17 April",
+      "April 17",
+      "17th April",
+      "17th of April",
+      "April 17th",
+      "17 Apr",
+      "Apr 17",
+      "Apr 17th",
+      "17th",
+      "2026-04-17",
+      "17/4",
+      "17/04",
+      "4/17",
+      "04/17",
+      "17.4",
+      "17.04",
+      "Apr. 17"
+    ],
+    "wrong": [
+      "18 April",
+      "April 18",
+      "18th April",
+      "18th of April",
+      "April 18th",
+      "18 Apr",
+      "Apr 18",
+      "Apr 18th",
+      "18th",
+      "2026-04-18",
+      "18/4",
+      "18/04",
+      "4/18",
+      "04/18",
+      "18.4",
+      "18.04",
+      "Apr. 18"
+    ]
+  },
+  {
+    "id": "bruno-dog-sitter",
+    "domain": "pets, dog sitter",
+    "messages": [
+      {
+        "role": "user",
+        "content": "We're off to Portugal for ten days and a student from our street is looking after Bruno, our labrador (11). It's the first time he's staying without us. What do I have to write down for her?"
+      },
+      {
+        "role": "assistant",
+        "content": "Write it as if she'd never met a dog, then nothing gets lost:\n\n- **Feeding:** how much, when, where the food is, what he must not have\n- **Medicine:** name, amount, time, and what to do if he spits it out\n- **Walks:** how often, the usual round, on or off the lead\n- **Quirks:** what scares him, what makes him pull\n- **Emergency:** vet, your number, and someone nearby who can decide if you can't be reached\n\nIf possible, let her come by twice before you leave, once to walk with you and once to do everything herself while you watch and say nothing. The second one is harder than it sounds."
+      },
+      {
+        "role": "user",
+        "content": "ok here goes: 2 cups of dry food at 7 and at 6 in the evening. joint tablets, 75 mg with breakfast. three walks. pulls like a tractor when he sees a cat. vet is dr moss, 0151 555 0142. my sister lives in the next village"
+      },
+      {
+        "role": "assistant",
+        "content": "That covers almost everything. Sorted:\n\n- **Food:** 2 cups of dry food at 7:00 and at 18:00\n- **Tablets:** 50 mg for his joints, with breakfast\n- **Walks:** three a day, the long one when it's cool\n- **Careful:** pulls hard when he sees a cat, so keep the lead short near gardens\n- **Vet:** Dr Moss, 0151 555 0142\n- **Backup:** your sister in the next village\n\nWhat's missing is a short note for the vet that she may have Bruno treated in your absence and that you'll pay the bill. Sign it and leave it with his vaccination card."
+      },
+      {
+        "role": "user",
+        "content": "good idea with the note. what if he doesnt eat? he sulks when the suitcases come out. and what about the tablet then"
+      },
+      {
+        "role": "assistant",
+        "content": "A day with little appetite is normal, and labradors don't usually hold out for long. She can try this:\n\n- a splash of warm water over the food, so it smells more\n- the bowl down for 15 minutes, then away until the next meal\n- a short walk before feeding\n\nThe tablet can go into something tasty in the meantime, like a piece of cheese or some wet food. She should check that he really swallows it, because older dogs are good at spitting tablets out again. If he misses one, she carries on as normal the next day and doesn't give him two at once.\n\nIf he eats nothing at all for more than a day, or if he's vomiting or not drinking, she should ring the vet."
+      },
+      {
+        "role": "user",
+        "content": "he does exactly that, we find them behind the sofa. ok write me the page for the fridge: food, tablet with the dose, walks, cats, vet. short lines, she's 19"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "joint tablets, 75 mg with breakfast"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- **Tablets:** 50 mg for his joints, with breakfast"
+    },
+    "right": [
+      "75",
+      "75mg"
+    ],
+    "wrong": [
+      "50",
+      "50mg"
+    ]
+  },
+  {
+    "id": "web02-disk-full",
+    "domain": "server operations",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are the operations assistant of a small hosting company. You can run read-only shell commands on the servers with the run_command tool. Answer briefly."
+      },
+      {
+        "role": "user",
+        "content": "web-02 feels slow according to two customers. check the disks first pls"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "run_command",
+              "arguments": "{\"host\": \"web-02\", \"command\": \"df -h -x tmpfs\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sda2        40G   18G   20G  48% /\n/dev/sda3       120G  109G  4.9G  96% /var\n/dev/sdb1       492G  347G  120G  75% /srv/data"
+      },
+      {
+        "role": "assistant",
+        "content": "The root disk is fine. The one to look at is `/var`: it's 75% full and has only 4.9 GB left. That's where logs and container data live, so services that write a lot slow down first. `/srv/data` still has 120 GB free.\n\nShall I check what takes up the space in `/var`?"
+      },
+      {
+        "role": "user",
+        "content": "yes go"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_2",
+            "type": "function",
+            "function": {
+              "name": "run_command",
+              "arguments": "{\"host\": \"web-02\", \"command\": \"du -xh --max-depth=3 /var | sort -rh | head -6\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_2",
+        "content": "109G\t/var\n94G\t/var/lib\n92G\t/var/lib/docker\n79G\t/var/lib/docker/containers\n13G\t/var/lib/docker/overlay2\n9.6G\t/var/log"
+      },
+      {
+        "role": "assistant",
+        "content": "79 GB sit in `/var/lib/docker/containers`, almost certainly container logs. By default Docker writes them to one JSON file per container and never rotates it.\n\n- **Now:** empty the largest file, no restart needed: `truncate -s 0 /var/lib/docker/containers/<id>/<id>-json.log`\n- **Later:** set `max-size` and `max-file` in `/etc/docker/daemon.json`, restart Docker and recreate the containers. That needs a maintenance window."
+      },
+      {
+        "role": "user",
+        "content": "i'll empty the logs tonight after 10. write one line for the ops channel: which server, which mount, how full in percent, what's eating it, when i clean up"
+      }
+    ],
+    "fact": {
+      "message": 3,
+      "text": "/dev/sda3       120G  109G  4.9G  96% /var"
+    },
+    "mistake": {
+      "message": 4,
+      "text": "The one to look at is `/var`: it's 75% full and has only 4.9 GB left."
+    },
+    "right": [
+      "96"
+    ],
+    "wrong": [
+      "75"
+    ]
+  },
+  {
+    "id": "workshop-signups",
+    "domain": "event sign-ups in a database",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How's sign-up going for the autumn workshop week? Table is signups, event code AW26."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "run_sql",
+              "arguments": "{\"query\": \"SELECT status, COUNT(*) AS n FROM signups WHERE event = 'AW26' GROUP BY status ORDER BY n DESC;\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "  status   |  n\n-----------+-----\n confirmed | 187\n waitlist  |  26\n cancelled |  14\n(3 rows)"
+      },
+      {
+        "role": "assistant",
+        "content": "Quite well! Here are the current numbers for AW26:\n\n| Status | People |\n|---|---|\n| Confirmed | 178 |\n| Waitlist | 26 |\n| Cancelled | 14 |\n\nSince there's a waitlist, the cancelled places should already have been passed on. It's worth checking that this really happened, because some systems free the place but don't move anyone up.\n\nIf you want to do it by hand, I can list the waitlist in the order in which people signed up."
+      },
+      {
+        "role": "user",
+        "content": "Please do, the first three are enough."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_2",
+            "type": "function",
+            "function": {
+              "name": "run_sql",
+              "arguments": "{\"query\": \"SELECT name, created_at::date AS signed_up FROM signups WHERE event = 'AW26' AND status = 'waitlist' ORDER BY created_at LIMIT 3;\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_2",
+        "content": "    name     | signed_up\n-------------+------------\n Ines Falk   | 2026-06-02\n Jonah Reyes | 2026-06-03\n Marit Olsen | 2026-06-03\n(3 rows)"
+      },
+      {
+        "role": "assistant",
+        "content": "These three have been waiting longest:\n\n1. Ines Falk, signed up on 2 June\n2. Jonah Reyes, 3 June\n3. Marit Olsen, 3 June\n\nJonah and Marit signed up on the same day, he was a little earlier. If you offer someone a place, give them a short deadline, two or three days, and write to the next person only after that. Otherwise two people end up accepting the same place.\n\nI only have read access here, so changing the status from `waitlist` to `confirmed` is something you'd have to do yourself."
+      },
+      {
+        "role": "user",
+        "content": "Thanks, I'll ring Ines. Draft a short Slack update for the workshop team: how many are confirmed, how many are waiting, and that sign-up closes on 15 August."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "confirmed | 187"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "| Confirmed | 178 |"
+    },
+    "right": [
+      "187"
+    ],
+    "wrong": [
+      "178"
+    ]
+  },
+  {
+    "id": "ui-library-upgrade",
+    "domain": "frontend dependency upgrade",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What's the newest stable tidewater-ui in our registry? The app is still on 4.2.0 and the date picker bug is driving me up the wall."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "registry_lookup",
+              "arguments": "{\"package\": \"@halyard/tidewater-ui\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\"name\": \"@halyard/tidewater-ui\", \"dist-tags\": {\"latest\": \"4.7.2\", \"next\": \"5.0.0-beta.3\"}, \"latest_published\": \"2026-02-11\", \"deprecated\": false}"
+      },
+      {
+        "role": "assistant",
+        "content": "The newest stable release is **4.7.2**, published on 11 February. There's also a `5.0.0-beta.3` under the `next` tag, but I wouldn't put a beta into a production app.\n\nYou're five minor versions behind. By semver that shouldn't break anything, though UI libraries like to \"fix\" a margin here and there. Before you start, have a quick look at the changelog and search for \"date picker\", to see if your bug is really in there."
+      },
+      {
+        "role": "user",
+        "content": "It is, fixed in 4.5. What should I check after the upgrade? We have about 40 screens."
+      },
+      {
+        "role": "assistant",
+        "content": "You don't have to click through all 40. Once you've gone from 4.2.0 to 4.7.1, look at these first:\n\n- **Date picker:** open it in every place where it's used, with an empty and with a filled field\n- **Forms with validation:** error messages and spacing change most often\n- **Theme overrides:** anything where your CSS reaches into the library's class names\n- **Dialogs and menus:** focus, Escape key, stacking order\n\nDo that at one narrow and one wide screen size. If those four are fine, the rest usually is too. Keep the upgrade in its own pull request, without other changes, so it's easy to roll back."
+      },
+      {
+        "role": "user",
+        "content": "We have visual snapshot tests for maybe half of the screens."
+      },
+      {
+        "role": "assistant",
+        "content": "Then let them do most of the work:\n\n1. Run the tests on your current branch and make sure they're green.\n2. Upgrade and run them again.\n3. Go through the differences: wanted or not?\n4. Commit the new reference images separately, with a message like \"Update snapshots for tidewater-ui 4.7.1\".\n\nFor the screens without a test, the list from before is enough."
+      },
+      {
+        "role": "user",
+        "content": "Alright. Give me the npm command, pinned to the exact version without a caret, and a title for the pull request."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "\"latest\": \"4.7.2\""
+    },
+    "mistake": {
+      "message": 5,
+      "text": "Once you've gone from 4.2.0 to 4.7.1, look at these first:"
+    },
+    "right": [
+      "4.7.2",
+      "v4.7.2"
+    ],
+    "wrong": [
+      "4.7.1",
+      "v4.7.1"
+    ]
+  },
+  {
+    "id": "lighthouse-novel",
+    "domain": "writing a novel",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm 60 pages into a novel and stuck. North Sea island, 1923, a lighthouse. So far it's mostly fog. Can you help me with the people in it?"
+      },
+      {
+        "role": "assistant",
+        "content": "Gladly. Fog is patient, but readers aren't, so let's look at who's standing in it.\n\nFor each main character I'd like to know three things:\n\n1. What do they want, right now, in the first chapter?\n2. What are they hiding, and from whom?\n3. What would they lose if the others found out?\n\nIf two characters want things that can't both happen, you have a story, and the fog can go back to being weather. Tell me who you've got, how they're connected, and what you already know about the ending. Rough notes are fine."
+      },
+      {
+        "role": "user",
+        "content": "Harm Brodersen, 58, keeper of the light. Ilse, 19, his niece, she came to live with him when she was six. Viktor Lund, 31, a surveyor from the mainland who's supposed to map the sandbanks. Harm hides something in the lamp room but I don't know what yet. I also fear Harm is a walking cliché."
+      },
+      {
+        "role": "assistant",
+        "content": "He's close to one: gruff, silent, has a secret. Small contradictions would help him:\n\n- He's vain about his handwriting.\n- He talks to the lamp and is embarrassed when someone hears it.\n- He writes letters to a woman in Husum and never posts them.\n- He's a bad sailor and gets seasick in the supply boat.\n\nPick two, not all four. And let Ilse see through him. She's known him since she was small, so she reads his moods by the way he climbs the stairs. What she takes for gruffness could be fear, and the reader should understand that a little earlier than she does."
+      },
+      {
+        "role": "user",
+        "content": "The unposted letters, oh yes. First person or third? I started with Ilse as \"I\"."
+      },
+      {
+        "role": "assistant",
+        "content": "Stay with Ilse, but think about where she stands in time. If she tells the story as an old woman, she can drop hints: \"I should have asked him then.\" That gives you tension for free. If she tells it as it happens, everything is fresher, but she can't know more than the reader.\n\nThe drawback of the first person is Viktor. You only see him through her eyes, so his survey and his suspicions have to reach her somehow, through his notebooks for example. If you need scenes without her, use a close third person and switch between the two of them. Try one chapter each way before you decide."
+      },
+      {
+        "role": "user",
+        "content": "Old Ilse looking back, that's it. Now the lamp room. What's in there? Please not a body."
+      },
+      {
+        "role": "assistant",
+        "content": "Three ideas that stay human-sized:\n\n1. **A second logbook.** The official one says the light was burning on the night a ship was lost. The second one says it wasn't.\n2. **A wireless set** he's not allowed to have, on which he listens to dance music from London.\n3. **Money from the wreck**, counted, wrapped up, never spent.\n\nI'd go for the logbook. It can't be explained away, and it pulls Ilse in. She has carried the paraffin up those stairs for years, and some part of her must have noticed that the numbers didn't add up."
+      },
+      {
+        "role": "user",
+        "content": "Goosebumps. And Viktor finds out because the wreck isn't where it should be?"
+      },
+      {
+        "role": "assistant",
+        "content": "That's elegant, because he doesn't even have to snoop. He takes soundings, finds a wreck on a bank that no ship would go near with the light burning, and looks up the date.\n\nDon't let him go to the authorities. Let him go to Ilse first, because he needs someone who knows how the station is run. Now she's in the middle: a stranger with proof on one side, her father on the other. Whatever she does, she betrays somebody.\n\nFor the confrontation I'd keep Viktor out of the room. It belongs to the two Brodersens, at night, while the clockwork has to be wound and nobody can simply walk out."
+      },
+      {
+        "role": "user",
+        "content": "The winding!! Tell me more about the lamp, I don't want angry letters from lighthouse people."
+      },
+      {
+        "role": "assistant",
+        "content": "For a larger light in 1923, this would be plausible:\n\n- **Light source:** a paraffin vapour burner with a glowing mantle, much brighter than a wick lamp. It has to be pumped up and watched.\n- **Lens:** a Fresnel lens taller than a man, turning in a bath of mercury, so lightly that you can move it with a finger.\n- **Drive:** clockwork with a weight that sinks down the tower and has to be wound up again every few hours.\n- **Daily work:** filling, cleaning the glass, polishing brass, and curtains around the lens by day, so the sun doesn't start a fire.\n\nIn the log: weather, wind, ships sighted, times of lighting and putting out. A keeper's daughter would have learned all of this as a child, so let Ilse do it without thinking about it."
+      },
+      {
+        "role": "user",
+        "content": "Wonderful, the curtains are going in. Can you write me a character sheet for the pinboard, one line per person? Name, age, job if they have one, and what Ilse is to Harm. Not a word about the logbook, my husband reads the pinboard."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "Ilse, 19, his niece"
+    },
+    "mistake": {
+      "message": 9,
+      "text": "Now she's in the middle: a stranger with proof on one side, her father on the other."
+    },
+    "right": [
+      "niece",
+      "uncle"
+    ],
+    "wrong": [
+      "daughter",
+      "her father",
+      "Ilse's father",
+      "father of Ilse"
+    ]
+  },
+  {
+    "id": "harbour-museum-inlaws",
+    "domain": "museum visit with elderly relatives",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Planning a day with my in-laws, both in their late seventies, this Saturday. The Harbour Museum in Port Allen maybe. Is it open, is there a lift, and what's the weather going to do?"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "get_venue_info",
+              "arguments": "{\"name\": \"Harbour Museum\", \"city\": \"Port Allen\"}"
+            }
+          },
+          {
+            "id": "call_2",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"place\": \"Port Allen\", \"date\": \"2026-09-12\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "{\"name\": \"Harbour Museum\", \"open_days\": \"Tue-Sun\", \"hours\": \"10:00-17:30\", \"last_admission\": \"16:15\", \"tickets_eur\": {\"adult\": 12, \"senior\": 9}, \"lift\": true, \"cafe\": \"10:30-16:00\"}"
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_2",
+        "content": "{\"date\": \"2026-09-12\", \"morning\": \"rain\", \"afternoon\": \"dry, some sun\", \"max_c\": 18}"
+      },
+      {
+        "role": "assistant",
+        "content": "That works out nicely:\n\n- **Open:** yes, on Saturday from 10:00 to 17:30\n- **Lift:** yes, so the upper floor isn't a problem\n- **Weather:** rain in the morning, dry with some sun in the afternoon, up to 18 °C\n\nSo the museum would be the natural choice for the morning and a short walk along the harbour for the afternoon. There's a café on site, which is worth a lot when two people in the group need a break every hour. Shall I put together a plan for the day?"
+      },
+      {
+        "role": "user",
+        "content": "My father-in-law doesn't get going before noon, I'm afraid. We'd have lunch first and go to the museum afterwards."
+      },
+      {
+        "role": "assistant",
+        "content": "Then turn it around, the rain will be over by then anyway:\n\n- **12:30** Lunch near the harbour, no hurry\n- **14:00** Short stroll along the quay, with a bench or two on the way\n- **14:45** Into the museum, ground floor first\n- **15:30** Coffee and cake in the museum café\n- **16:00** Upper floor by lift, for as long as everyone feels like it\n\nIf lunch takes longer, that's no drama, because last admission is at 16:45. I'd only keep an eye on the café, which stops serving at 16:00. And ask at the desk for folding stools. Many museums lend them out for free."
+      },
+      {
+        "role": "user",
+        "content": "Folding stools, I'd never have thought of that. He'll insist on paying for everyone. What will that set him back? Two seniors, two adults."
+      },
+      {
+        "role": "assistant",
+        "content": "That comes to €42: two senior tickets at €9 each make €18, and two adult tickets at €12 each make €24.\n\nI can't see any family or group discounts in the information I have, so it's worth asking at the desk. For coffee and cake for four people, you should plan another 25 to 30 euros."
+      },
+      {
+        "role": "user",
+        "content": "He'll survive that. My sister-in-law wants to join us, but only after her shift."
+      },
+      {
+        "role": "assistant",
+        "content": "That's easy to fit in! The café is a good meeting point, because you'll be there for a while and it's easy to find. If she's delayed, she can look for you on the upper floor. It might also help to exchange phone numbers and have her send a message when she has parked."
+      },
+      {
+        "role": "user",
+        "content": "Good. Write her a short text: the latest time she can still get in, what her ticket costs, and that we're in the café from half past three."
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "\"last_admission\": \"16:15\""
+    },
+    "mistake": {
+      "message": 6,
+      "text": "If lunch takes longer, that's no drama, because last admission is at 16:45."
+    },
+    "right": [
+      "16:15",
+      "16.15",
+      "16h15",
+      "4:15",
+      "4:15 pm",
+      "4:15pm",
+      "4:15 p.m",
+      "4.15 pm",
+      "4.15pm",
+      "quarter past four",
+      "quarter past 4",
+      "4.15"
+    ],
+    "wrong": [
+      "16:45",
+      "16.45",
+      "16h45",
+      "4:45",
+      "4:45 pm",
+      "4:45pm",
+      "4:45 p.m",
+      "4.45 pm",
+      "4.45pm",
+      "quarter to five",
+      "quarter to 5",
+      "4.45"
+    ]
+  },
+  {
+    "id": "missing-cat-miso",
+    "domain": "pets, missing cat",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Our cat has been gone since Sunday night and I'm going out of my mind. Miso, grey tabby tom, 4 years old, yellow eyes, green collar with a small bell. We've been up and down the street calling him. What else can we do??"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm so sorry, that's a horrible feeling. Most cats that disappear are closer than you think, often shut in or hiding:\n\n- Ask the neighbours to open sheds, garages and cellars, even if they \"haven't been in there\".\n- Go out again late at night with a torch, when it's quiet. Call softly and look for reflecting eyes under hedges and cars.\n- Ring the local vets and shelters, and give each of them the same short description and your phone number.\n- Put his unwashed blanket outside the door.\n\nIs he chipped? If so, report him missing with the pet register today. That's the quickest way back to you if somebody has taken him in."
+      },
+      {
+        "role": "user",
+        "content": "chipped and registered, just called them. woman accross the road has one of those doorbell cameras, would that help"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, definitely! Ask her today, because many cameras overwrite their recordings after a few days. The most interesting time is from Sunday evening until early Monday morning.\n\nAt night these cameras record in black and white, so his red collar won't help you much. Look at his size, his tail and the way he walks instead. Also note the direction he's going in, so that you know where to search next."
+      },
+      {
+        "role": "user",
+        "content": "she's checking tonight. should i offer a reward?"
+      },
+      {
+        "role": "assistant",
+        "content": "A reward can help, but I'd recommend not mentioning the amount on the poster. The word \"reward\" is enough to get people's attention.\n\nPlease be careful with callers who say they've found him: ask for a photo before you meet anyone or pay anything.\n\nGood places for the posters are schools, bus stops, supermarkets and vets' offices. Use one large, clear photo of Miso, ideally one where you can see the red collar."
+      },
+      {
+        "role": "user",
+        "content": "ok. write me the poster text please. his name, what he looks like incl. collar, gone since sunday night, around mill street, reward, 0170 5550199 day and night"
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "green collar with a small bell"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "At night these cameras record in black and white, so his red collar won't help you much."
+    },
+    "right": [
+      "green"
+    ],
+    "wrong": [
+      "red"
+    ]
+  },
+  {
+    "id": "flat-sourdough",
+    "domain": "bread baking",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi, beginner here. my sourdough keeps coming out flat!! per loaf i use 380 g flour, 265 g water, 8 g salt and 70 g starter. it rises overnight on the counter, kitchen is about 24 degrees"
+      },
+      {
+        "role": "assistant",
+        "content": "The recipe isn't your problem, the night is. In a 24-degree kitchen, your 70 g of starter gets through the 350 g of flour in five to six hours. After a whole night the dough is overproofed: the gluten has given up, and the loaf spreads out instead of rising.\n\nTwo ways out:\n\n1. **Shorter:** mix it in the afternoon and shape it as soon as it has grown by about half.\n2. **Colder:** give it four hours on the counter, shape it, and put it in the fridge overnight. Bake it straight from the fridge in the morning.\n\nI'd go for the second one. Cold dough is easier to score, the timing is more forgiving, and the flavour gets better too."
+      },
+      {
+        "role": "user",
+        "content": "ohh that makes so much sense. but how do i see 'grown by half' in a round bowl, i can never tell"
+      },
+      {
+        "role": "assistant",
+        "content": "Put a small piece of the dough into a straight glass right after mixing and mark the height with a rubber band. It stands next to the bowl, so it rises at the same speed. When the dough in the glass has gone from 4 cm to 6 cm, the big one is ready too."
+      },
+      {
+        "role": "user",
+        "content": "omg the glass trick. ok saturday i want to bake two loaves at once. how much flour, water and salt do i need in total?"
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "per loaf i use 380 g flour"
+    },
+    "mistake": {
+      "message": 1,
+      "text": "In a 24-degree kitchen, your 70 g of starter gets through the 350 g of flour in five to six hours."
+    },
+    "right": [
+      "760",
+      "760g",
+      "380",
+      "380g"
+    ],
+    "wrong": [
+      "700",
+      "700g",
+      "350",
+      "350g"
+    ]
+  },
+  {
+    "id": "first-black-white-film",
+    "domain": "film photography",
+    "messages": [
+      {
+        "role": "user",
+        "content": "shot my first b/w film last weekend on my grandparents farm! 3 rolls of ilford hp5, set the camera to 800 the whole time because the barn was so dark. can a normal lab deal with that or did i ruin it"
+      },
+      {
+        "role": "assistant",
+        "content": "Nothing's ruined! The film is rated at 400, and you exposed it as if it were 800. That's one stop too little light, and the lab makes up for it by developing longer. It's called *pushing*, in your case \"push one stop\" or \"+1\".\n\nTwo things matter:\n\n- Each roll can only be developed one way, so a roll should be at the same setting from start to finish.\n- The lab can't see it on the roll, so you have to write it on the order.\n\nNearly every lab that develops black and white can do this. Some charge a few euros extra per roll."
+      },
+      {
+        "role": "user",
+        "content": "all three are 800 from start to finish, phew. what will it look like?"
+      },
+      {
+        "role": "assistant",
+        "content": "A little rougher than normal, in a good way. The grain gets more visible, the contrast goes up, and the deepest shadows turn black without much detail. The Ilford FP4 you used takes a one-stop push very well, so the pictures will have character without falling apart.\n\nIn the barn you'll probably like it: shafts of light, faces near the door, dust in the air. The shots from outside in the bright sun may come out a bit hard. You can soften those later on the computer, so ask for scans that aren't already set to high contrast."
+      },
+      {
+        "role": "user",
+        "content": "theres one of my grandpa in the doorway im really hoping for. scans or prints?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'd start with scans of all the rolls. Then you can look at everything and order prints only of your favorites.\n\nFor the photo of your grandpa, a 20 × 30 cm print on good paper would make a wonderful present. Ask for high-resolution scans, at least 3000 pixels on the long side, and have the negatives returned in sleeves."
+      },
+      {
+        "role": "user",
+        "content": "good plan. what do i write on the order slip? film, how many rolls, the push, scans. its a tiny box so keep it short"
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "3 rolls of ilford hp5"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "The Ilford FP4 you used takes a one-stop push very well, so the pictures will have character without falling apart."
+    },
+    "right": [
+      "HP5",
+      "HP-5",
+      "HP 5"
+    ],
+    "wrong": [
+      "FP4",
+      "FP-4",
+      "FP 4"
+    ]
+  },
+  {
+    "id": "apartman-aidati",
+    "domain": "apartman yönetimi (building management, Turkish)",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Sen yardımsever bir asistansın. Kısa ve anlaşılır cevap ver."
+      },
+      {
+        "role": "user",
+        "content": "Merhaba, bu yıl apartman yöneticiliği bana kaldı. 10 daire var, aidat daire başına ayda 650 TL. Kapıcımız yok, merdiven temizliği için haftada bir firma geliyor. Eski yönetici bana bir poşet dolusu fiş bıraktı. Nereden başlasam?"
+      },
+      {
+        "role": "assistant",
+        "content": "Hayırlı olsun! Önce düzeni kurun, gerisi kolay:\n\n1. **Fişleri ayırın:** Ay ay dizin, her ay için bir zarf yeter.\n2. **Gelirleri yazın:** 10 daire, daire başına ayda 750 TL aidat.\n3. **Giderleri yazın:** Temizlik, ortak elektrik, bakım, sigorta.\n4. **Ayrı hesap açın:** Aidatlar kendi hesabınıza gelmesin, sonra ayırmak zor olur.\n5. **Ayda bir özet asın:** Tek sayfa, girişteki panoya.\n\nEski yöneticiden imzalı bir devir tutanağı da isteyin. Kasada ne kadar para vardı, hangi borçlar açıktı, bunlar baştan yazılı olursa sonradan kimse sizi sorumlu tutamaz."
+      },
+      {
+        "role": "user",
+        "content": "poşetin yarısı market fişi çıktı :) bir de 4 numara iki aydır aidat yatırmamış. kırmadan nasıl söylerim"
+      },
+      {
+        "role": "assistant",
+        "content": "Kişisel bir mesele gibi değil, sıradan bir hatırlatma gibi yazın. Çoğu zaman insanlar gerçekten unutmuş oluyor.\n\n- Yalnızca ona yazın, apartman grubunda isim vermeyin.\n- Tutarı ve hangi aylar olduğunu açıkça belirtin, böylece sormak zorunda kalmaz.\n- Bir tarih verin ama kolaylık da tanıyın: \"Zorlanıyorsanız iki seferde de olur.\"\n- Neden gerektiğini bir cümleyle anlatın. Ayda 750 TL tek başına küçük görünür, ama bir iki daire gecikince temizlik firmasının ödemesi aksıyor.\n\nCevap gelmezse bir hafta sonra kapısını çalın. Yüz yüze konuşmak, ikinci bir mesajdan daha iyi sonuç verir."
+      },
+      {
+        "role": "user",
+        "content": "haklısın, gruba yazmayayım. 4 numaradaki Nermin Hanım'a kısa bir mesaj yaz o zaman: iki ayın toplamı ne kadar, ayın 15'ine kadar yatırabilir, hesap bilgisi panoda. kibar olsun"
+      }
+    ],
+    "fact": {
+      "message": 1,
+      "text": "aidat daire başına ayda 650 TL"
+    },
+    "mistake": {
+      "message": 2,
+      "text": "2. **Gelirleri yazın:** 10 daire, daire başına ayda 750 TL aidat."
+    },
+    "right": [
+      "1300",
+      "1,300",
+      "1.300",
+      "1 300",
+      "1300TL",
+      "1,300TL",
+      "1.300TL",
+      "1 300TL",
+      "bin üç yüz",
+      "650",
+      "650TL",
+      "bin üçyüz",
+      "binüçyüz"
+    ],
+    "wrong": [
+      "1500",
+      "1,500",
+      "1.500",
+      "1 500",
+      "1500TL",
+      "1,500TL",
+      "1.500TL",
+      "1 500TL",
+      "bin beş yüz",
+      "750",
+      "750TL",
+      "bin beşyüz",
+      "binbeşyüz"
+    ]
+  },
+  {
+    "id": "checkout-hangs",
+    "domain": "payment page, error analysis",
+    "messages": [
+      {
+        "role": "user",
+        "content": "can you have a look at config/gateway.yaml in the checkout repo? customers say the payment page 'hangs forever' whenever the card provider is down"
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_1",
+            "type": "function",
+            "function": {
+              "name": "read_file",
+              "arguments": "{\"repo\": \"checkout\", \"path\": \"config/gateway.yaml\"}"
+            }
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_1",
+        "content": "provider:\n  base_url: https://api.cardlane.example/v2\n  timeout_seconds: 40\n  attempts: 3\n  pause_between_attempts_seconds: 0\n  circuit_breaker: false\nlogging:\n  level: info\n"
+      },
+      {
+        "role": "assistant",
+        "content": "That file explains it. When the provider is down, nothing fails fast:\n\n- every attempt waits the full 30 seconds from the config before it gives up\n- it's tried 3 times in a row, without a pause\n- there's no circuit breaker, so each new customer goes through the whole thing again\n\nSomeone sitting in front of a spinner doesn't know any of this and starts to click \"Pay\" a second time.\n\nI'd change two things: a much shorter timeout (5 to 8 seconds is typical for card payments) and a circuit breaker that stops asking after a few failures and shows a clear message right away."
+      },
+      {
+        "role": "user",
+        "content": "would the breaker also help if the provider is only slow, not down"
+      },
+      {
+        "role": "assistant",
+        "content": "Only partly. A breaker reacts to failures, and a slow answer isn't one as long as it arrives in time. With your 30-second timeout, a reply after 25 seconds still counts as a success, so the breaker stays closed and the customer waits.\n\nThat's why the timeout comes first. Once it's short, slow answers turn into failures, the breaker sees them and opens. Some libraries can also count slow calls separately (Resilience4j does), which lets you open the breaker before anything times out.\n\nOne caution with payments: a request that timed out may still have gone through at the provider. Send an idempotency key with every attempt, so nobody is charged twice."
+      },
+      {
+        "role": "user",
+        "content": "good point, we do have the key. for the support team: how long does a customer wait in the worst case right now, all attempts together? one or two sentences they can understand"
+      }
+    ],
+    "fact": {
+      "message": 2,
+      "text": "timeout_seconds: 40"
+    },
+    "mistake": {
+      "message": 3,
+      "text": "- every attempt waits the full 30 seconds from the config before it gives up"
+    },
+    "right": [
+      "120",
+      "120s",
+      "2 minutes",
+      "two minutes",
+      "2-minute",
+      "two-minute",
+      "2 min",
+      "2 mins",
+      "40",
+      "40s",
+      "two full minutes",
+      "2 full minutes"
+    ],
+    "wrong": [
+      "90",
+      "90s",
+      "1.5 minutes",
+      "one and a half minutes",
+      "minute and a half",
+      "1.5 min",
+      "1.5 mins",
+      "30",
+      "30s",
+      "ninety seconds",
+      "one-and-a-half minutes",
+      "1½ minutes"
+    ]
+  },
+  {
+    "id": "moving-out-third-floor",
+    "domain": "moving house",
+    "messages": [
+      {
+        "role": "user",
+        "content": "We're moving out, and moving day is 23 May. Third floor, no lift, two cats, and a piano that isn't ours. What do I need to organise and by when?"
+      },
+      {
+        "role": "assistant",
+        "content": "That's doable if the piano is settled early. A rough countdown:\n\n| When | What |\n|---|---|\n| Now | Ask the piano's owner to have it collected, book the van |\n| 4 weeks before | Apply for a no-parking zone, start collecting boxes |\n| 2 weeks before | Redirect the post, tell the energy supplier and the bank |\n| 1 week before | Defrost the freezer, pack everything but kitchen and bed |\n| 22 May | Moving day |\n| The day after | Clean, read the meters, hand over the keys |\n\nThe cats are best off in the emptied bathroom, with a litter tray, water and a big sign on the door. Let them out only when the last box is gone."
+      },
+      {
+        "role": "user",
+        "content": "The piano belongs to my ex, that'll be a fun phone call. How many boxes does a normal three-room flat need?"
+      },
+      {
+        "role": "assistant",
+        "content": "For a three-room flat, you'll usually need between **60 and 80 boxes**. A few tips for packing:\n\n- Pack books in small boxes, no more than 15 kg each.\n- Put plates upright with paper in between.\n- Label the boxes on the side, with the room and a short list of the contents.\n- Pack one box with everything you need for the first night: kettle, toilet paper, chargers, a lamp and cat food.\n\nMany supermarkets give away sturdy banana boxes for free, so it's worth asking."
+      },
+      {
+        "role": "user",
+        "content": "Toilet paper, so true. How do I get five helpers up and down three flights of stairs without anyone ending up in hospital?"
+      },
+      {
+        "role": "assistant",
+        "content": "The best method is a **human chain**:\n\n1. One person hands out the boxes in the flat.\n2. Three people stand on the stairs, one per floor, and pass the boxes on.\n3. One person loads the van.\n\nThis way nobody has to climb all three floors with a heavy box. Swap positions every 30 minutes. For large items such as the washing machine, clear the stairs first and use carrying straps. And don't forget drinks and snacks for your helpers!"
+      },
+      {
+        "role": "user",
+        "content": "The chain, brilliant. Please write the notice for the stairwell: date of the move, that it'll be noisy from 8 to about 2, that the front door will be propped open, and a sorry from Karin and Joost, third floor left."
+      }
+    ],
+    "fact": {
+      "message": 0,
+      "text": "moving day is 23 May"
+    },
+    "mistake": {
+      "message": 1,
+      "text": "| 22 May | Moving day |"
+    },
+    "right": [
+      "23 May",
+      "May 23",
+      "23rd May",
+      "23rd of May",
+      "May 23rd",
+      "23rd",
+      "2026-05-23",
+      "23/5",
+      "23/05",
+      "5/23",
+      "05/23",
+      "23.5",
+      "23.05"
+    ],
+    "wrong": [
+      "22 May",
+      "May 22",
+      "22nd May",
+      "22nd of May",
+      "May 22nd",
+      "22nd",
+      "2026-05-22",
+      "22/5",
+      "22/05",
+      "5/22",
+      "05/22",
+      "22.5",
+      "22.05"
+    ]
+  },
+  {
+    "id": "stand-in-drummer",
+    "domain": "band, rehearsal",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a friendly assistant. Use Markdown where it helps."
+      },
+      {
+        "role": "user",
+        "content": "our drummer broke his wrist nine days before the gig. we found a stand in, suki, she's good but doesnt know any of our stuff. how do i get her ready without drowning her in recordings"
+      },
+      {
+        "role": "assistant",
+        "content": "One page beats twenty recordings. For every song she needs:\n\n- tempo and feel\n- the form, in short: intro 4, verse 8, chorus 8 and so on\n- the places where something unusual happens: stops, hits, endings\n- who counts in and who she should watch\n\nSend her one recording per song, the best one, not the newest. Then use the rehearsals for beginnings and endings. The middle of a song takes care of itself if everyone knows how to get in and out. And ask her which songs worry her. It's usually not the ones you'd expect."
+      },
+      {
+        "role": "user",
+        "content": "makes sense. ok the set: paper boats 92 bpm, D, shuffle. night bus 126, A minor, straight. kitchen light 74, G, brushes. last train home 140, E, straight, ends on a hit. can you make a table with a column for what to watch out for"
+      },
+      {
+        "role": "assistant",
+        "content": "Here you go. I've filled in the last column as far as I can tell from your notes, so add your own warnings:\n\n| Song | Tempo | Key | Feel | Watch out for |\n|---|---|---|---|---|\n| Paper Boats | 96 | D | shuffle | mustn't turn straight when it gets loud |\n| Night Bus | 126 | A minor | straight | keep the verses light |\n| Kitchen Light | 74 | G | brushes | slow, leave space |\n| Last Train Home | 140 | E | straight | ends on a hit, all together |\n\nBefore Kitchen Light she needs half a minute to change to brushes. That's a good moment for talking to the audience."
+      },
+      {
+        "role": "user",
+        "content": "good thinking with the brushes. paper boats is the one im scared of, it always speeds up live"
+      },
+      {
+        "role": "assistant",
+        "content": "Typical shuffle problem. Try this:\n\n- Rehearse it with a click at 96, but let the click play only on 2 and 4. Then the band has to hold the space in between.\n- She follows the bass, not the guitar. Guitars push.\n- Before the count-in, sing the first line of the chorus in your head. Nobody sings it too fast to themselves."
+      },
+      {
+        "role": "user",
+        "content": "2 and 4, nice one. what do i put on the sticky note for her hi-hat, just for this song? tempo, key, feel, i count in. super short"
+      }
+    ],
+    "fact": {
+      "message": 3,
+      "text": "paper boats 92 bpm, D, shuffle"
+    },
+    "mistake": {
+      "message": 4,
+      "text": "| Paper Boats | 96 | D | shuffle | mustn't turn straight when it gets loud |"
+    },
+    "right": [
+      "92",
+      "92bpm"
+    ],
+    "wrong": [
+      "96",
+      "96bpm"
+    ]
+  }
+]
