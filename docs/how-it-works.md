@@ -13,16 +13,18 @@ The rules for sentences only know English. Numbers get a second look, which does
 **Compare.** `analysis.py` goes through the model's statements in order and looks for something about the same subject with a value that excludes the model's. These rules decide who is right:
 
 - Your newest statement replaces your older ones. The same goes for tool results.
-- Once you have mentioned another value, the model may use it, however short you were: "sorry, 8123" or "isn't it 8123?" is enough. "Not 8123" is not.
+- Once you have mentioned another value, the model may use it, however briefly you put it: "sorry, 9090" or "isn't it 9090?" is enough. "Not 9090" is not.
+- A short answer with a number in words, such as "make it half past eight", is not understood. What the model makes of it is left alone.
 - A fact you pin replaces what you said about it before, also for the replies that are already there. What you say afterwards replaces the pinned fact.
 - The model is only contradicted if nothing current supports it. When you and a tool disagree with each other, it may side with either.
-- What the model says is never evidence, no matter how often it repeats it.
+- What the model says is never evidence, no matter how often it repeats it. Only a change that it suggests can count.
 - When the model openly disagrees ("Actually, …", "that is not right"), it is left alone. An argument is not a slip.
-- If you say yes to a suggestion ("Shall we raise it to 700 euros?"), the suggested value counts.
-- Suggestions, questions, conditions, examples, quotes and history ("it used to be …") are not statements about the present.
+- If the model wants to change a value ("I'd raise the budget to 700 euros", "run it on port 9090 instead"), the new one counts from there on, unless you turn it down or only ask about it. What is not recognised as a no counts as a yes, also silence. `proposals.py` has to tell that from a mistake in an offer to do something else: in "I can write the config for your API server on port 9090", nobody wants to change the port.
+- A suggestion can also come in words that the rules do not know, such as "Port 9090 is free." So a value that the model has brought up counts, too, once you report that something was done ("Done, what's next?") or the model itself speaks of a change ("It runs on port 9090 now"). This does not apply if you have turned it down, if that mention was itself found wrong, or if the value only stood in an address. For names, such as those of products, "done" is not enough.
+- Suggestions, advice, questions, conditions, examples, quotes and history ("it used to be …") are not statements about the present.
 - A value the assistant has set itself, with a tool call that went through, is true from then on.
 
-A statement that was found wrong is followed through the rest of the conversation: later sentences that still use its value are found too, until you or a tool use that value yourself.
+A statement that was found wrong is followed through the rest of the conversation: later sentences that still use its value are found too, until you or a tool use that value yourself, or you go along with it as a suggestion.
 
 `confirmations.py` looks for sentences that refer to an agreement or a check, by you or by somebody else ("as we agreed", "the clinic already confirmed"), and searches the conversation for anything that could be meant. `work.py` does the same for reports of work ("I ran the tests").
 
@@ -32,9 +34,11 @@ A statement that was found wrong is followed through the rest of the conversatio
 
 ## Why the analysis keeps no state
 
-Clients do not know that the history was corrected. They send their own, uncorrected version with every request, so every request needs the same corrections again. That is why the analysis is a plain function of the messages: no clock, no database, no memory of the last call. The same history always gives the same result. It also means that the beginning of the prompt stays the same from request to request, and the model server can keep using its prompt cache.
+Clients do not know that the history was corrected. They send their own, uncorrected version with every request, so every request needs the same corrections again. That is why the analysis is a plain function of the messages: no clock, no database, no memory of the last call. The same history always gives the same result. It also means that the beginning of the prompt stays the same from request to request, unless you bring up a value that was corrected further up, and the model server can keep using its prompt cache.
 
-Reading everything again costs little, because `cache.py` remembers what was found in the last 6 million characters. That takes about 150 MB of memory for the sessions of a coding agent, and up to 400 MB if everything is log files. A chat takes about 30 ms. An agent session with 600 messages and 1.9 MB of tool output took 6 seconds the first time and about one second after that.
+After a correction the server has to read the prompt again from that sentence on. I took 3,532 real conversations, changed a number in one of the replies, and replayed them request by request. In 595 of 17,945 requests a part of the history was different from what the server had already read. That part was always in the last reply. Its median length was 915 characters in chats and 1,518 in the sessions of a coding agent. Pinning a fact changes the system prompt, so after that the server reads everything again once.
+
+Quaranturn itself goes through the whole history for every request. That costs little, because `cache.py` remembers what was found in the last 6 million characters. That takes about 150 MB of memory for the sessions of a coding agent, and up to 400 MB if everything is log files. A chat takes about 30 ms. An agent session with 717 messages and 2 MB, put together from real ones, took 2.3 seconds the first time and 0.3 seconds after that. Chats full of suggestions and repeated mistakes take longer: 750,000 characters with 9,000 suggestions took 10 seconds, and 3 after that.
 
 The database only holds what cannot be worked out again:
 
@@ -53,6 +57,9 @@ A wrong correction does more harm than a mistake that is missed, so a rule has t
 - The model speaks of a second thing in nearly the same words, and nothing in the sentence says so.
 - Something was moved or raised, and nobody has said what the new value is.
 - The model reminds you of an agreement in other words than the ones you used.
+- The sentence belongs to a story, a draft or a translation that you have asked for: "We all agreed to help."
+
+The [benchmark page](../bench/README.md#real-conversations) counts them.
 
 `quaranturn release` puts such a sentence back for the rest of the session.
 
@@ -80,6 +87,7 @@ The model finds more. But it is wrong more than two times out of three, and ever
 | `wording.py` | the same words around another number, in every language with spaces between words |
 | `structured.py` | statements in JSON, logs, config files and tables |
 | `events.py` | the same event at another time, the same quote from another person |
+| `proposals.py` | what the model wants to change, and whether you go along with it |
 | `confirmations.py`, `work.py` | confirmations nobody gave, work nobody did |
 | `analysis.py` | puts it all together and decides |
 | `rewrite.py` | what the model gets to read instead |

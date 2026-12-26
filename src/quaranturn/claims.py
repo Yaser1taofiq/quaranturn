@@ -31,6 +31,7 @@ from quaranturn.lexicon import (
     NAME_NOUNS,
     NEGATIONS,
     NEUTRAL,
+    OTHERS,
     PARTICIPLES,
     PAST,
     PREPOSITIONS,
@@ -402,7 +403,7 @@ def _clause_claims(
     low = f" {' '.join(t.low for t in tokens)} "
     request = _request_verb(tokens, low)
     if request is None or not user:
-        if any(p in low for p in HYPOTHETICAL):
+        if any(p in low for p in HYPOTHETICAL) or (not user and any(p in low for p in OTHERS)):
             return
         first = tokens[0].low
         if question and (first in QUESTION_WORDS or tags[0] == "c"):

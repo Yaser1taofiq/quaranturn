@@ -14,13 +14,28 @@ Nobody has marked the mistakes in these conversations, so the script counts the 
 
 | | Conversations | Replies | Flagged | Changed numbers noticed | Mix-ups noticed |
 | --- | --- | --- | --- | --- | --- |
-| WildChat, English | 6,000 | 32,302 | 39 (0.12%) | 232 of 1,530 (15%) | 81 of 861 (9%) |
+| WildChat, English | 6,000 | 32,302 | 39 (0.12%) | 231 of 1,530 (15%) | 79 of 861 (9%) |
 | WildChat, seven other languages | 1,512 | 7,486 | 3 (0.04%) | 55 of 236 (23%) | 8 of 105 (8%) |
-| SWE-smith | 1,500 | 48,274 | 41 (0.08%) | 14 of 229 (6%) | 8 of 334 (2%) |
+| SWE-smith | 1,500 | 48,274 | 36 (0.07%) | 14 of 229 (6%) | 7 of 334 (2%) |
 
-These are the files `train-00007-of-00014` of WildChat and `tool-00007-of-00008` of SWE-smith. The rules were tuned on other files of the same datasets. For these two I only looked at the totals, not at what was flagged or missed. They were scored a second time after a change that leaves a value alone once the user has mentioned it, and the totals stayed almost the same. Nobody checked how many of the flagged replies are really wrong, so take their number as the upper limit for false alarms.
+These are the files `train-00007-of-00014` of WildChat and `tool-00007-of-00008` of SWE-smith. The rules were tuned on other files of the same datasets. For these two I only looked at the totals, not at what was flagged or missed. They were scored again after later changes, which leave a value alone once the user has mentioned it or has gone along with a suggestion, and the totals stayed almost the same.
 
 A changed number is noticed if the same words stand around it, and most replies put it differently. The other languages are German, French, Spanish, Portuguese, Russian, Turkish and Chinese. Chinese only counts for the flagged replies, because the rule for numbers needs spaces between the words.
+
+### Mistake or false alarm?
+
+To find out how many of the flagged replies are really wrong, I took one more file, `train-00003-of-00014` of WildChat. In its 7,729 conversations, 40 of 43,527 replies are flagged (0.09%). A language model read every flagged sentence with its reason and the question before it, and the rest of the conversation where that was not enough. No human checked its verdicts.
+
+| | Findings | Mistakes | False alarms |
+| --- | --- | --- | --- |
+| undone | 16 | 15 | 1 |
+| contradiction | 11 | 2 | 9 |
+| derived | 2 | 1 | 1 |
+| unconfirmed | 12 | 0 | 12 |
+
+So more than half of them are false alarms. What can be relied on are the claims to have run or tested some code, although 10 of the 15 are from a single chat, in which the assistant says again and again that it has tested a macro, and the user answers that it does not work.
+
+The contradictions are mostly numbers that were calculated from the user's, such as a total of 90,000 dollars at 30 dollars each, or another thing of the same kind, such as a second battle with a year of its own. One of them, a word count, was unclear and is counted as a false alarm. The unconfirmed ones are nearly all from stories, drafts and translations, in which somebody thanks somebody else for agreeing.
 
 ## Conversations written for the test
 
@@ -45,7 +60,7 @@ In `test.json` and the two tuning files the assistant's mistakes are marked: a w
 | `tuning2.json`, after | 44 | 11 of 102 | 11 | 0 |
 | `tuning1.json`, after | 26 | 18 of 27 | 18 | 0 |
 
-Only the first two rows say something about conversations the rules have not seen. The test set was scored four times: 2 mistakes found before there was a rule for numbers in any language, 5 with it, 3 after the work against false alarms described below, and again 3 after a last change. It was 3 false alarms every time. What exactly was found and missed has not been looked at, so that the set can be used again.
+Only the first two rows say something about conversations the rules have not seen. The test set was scored after every larger change: 2 mistakes found before there was a rule for numbers in any language, 5 with it, and 3 ever since the work against false alarms described below. It was 3 false alarms every time. What exactly was found and missed has not been looked at, so that the set can be used again.
 
 ### Without mistakes
 
@@ -53,8 +68,8 @@ For `clean-test.json` and `clean-tuning.json` the model could read the rules, an
 
 | | Conversations | With a false alarm, at first | now |
 | --- | --- | --- | --- |
-| `clean-test.json` | 113 | 22 | 12 |
-| `clean-tuning.json` | 198 | 72 | 8 |
+| `clean-test.json` | 113 | 22 | 11 |
+| `clean-tuning.json` | 198 | 72 | 7 |
 
 The rules were changed with the help of the second file until few alarms were left in it. Of the first one I only know the totals. The changes also cost some of the mistakes found above.
 
@@ -64,7 +79,7 @@ The rules were changed with the help of the second file until few alarms were le
 uv run python bench/followup.py --url http://127.0.0.1:11434 --model llama3.2:3b
 ```
 
-`bench/data/followups.json` has 48 more conversations of the same origin. In each of them the assistant gets something wrong that the user or a tool has said, and the last question can only be answered with the right value. The model answers it five times with the history as it was, five times with the history that Quaranturn passes on, and five times after the mistake has been removed by hand, which shows what could be gained at most.
+`bench/data/followups.json` has 48 more conversations of the same origin. In each of them the assistant gets something wrong that the user or a tool has said, and the last question can only be answered with the right value. The model answers it five times with the history as it was, five times with the history that Quaranturn passes on, and five times after the mistake has been removed by hand, for comparison.
 
 | | Right: as it was | with Quaranturn | by hand | Wrong: as it was | with Quaranturn | by hand |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -85,3 +100,7 @@ So a mistake in the history is repeated often, and hardly ever once it is gone. 
 | Qwen3.5 9B | 68% | 96% | 26% | 0% |
 
 These are few conversations, so the numbers are rough. `bench/results/` has the 95% range for each of them. It also has the results for the settings `redact` and `tombstone`, which are about the same. All models ran in llama.cpp as `Q4_K_M` files with temperature 0.7, the two Qwen models without thinking. Llama's chat template refuses one of the conversations, so there are 47 for it.
+
+### The example in the README
+
+[`examples/port.json`](../examples/port.json) was sent 50 times to Ollama 0.40.25, and 50 times to Quaranturn in front of it, with `llama3.2:3b` and Ollama's default settings. Without Quaranturn, the port was wrong in 42 answers and right in 8. With it, it was right in all 50.

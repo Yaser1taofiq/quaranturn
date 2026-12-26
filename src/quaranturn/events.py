@@ -87,6 +87,7 @@ class Mismatch:
     """What the user or a tool has instead."""
 
     source: Origin
+    message: int
     line: str
     wrong: Value | None = None
     right: Value | None = None
@@ -107,7 +108,7 @@ def at_another_time(r: Record, earlier: Sequence[Message]) -> Mismatch | None:
     if len(r.dates) != 1 or not r.anchors:
         return None
     found: list[tuple[int, Mismatch]] = []
-    for message in reversed(earlier):
+    for i, message in reversed([*enumerate(earlier)]):
         if message.origin in (Origin.MODEL, Origin.OUTSIDE):
             continue
         for text in message.texts:
@@ -122,7 +123,7 @@ def at_another_time(r: Record, earlier: Sequence[Message]) -> Mismatch | None:
                 if any(same_value(a, b) for a in r.anchors for b in known.anchors):
                     if same_day is not False:
                         return None
-                    found.append((shared, Mismatch(message.origin, known.text, wrong, right)))
+                    found.append((shared, Mismatch(message.origin, i, known.text, wrong, right)))
                 elif (
                     same_day
                     and len(r.times) == len(known.times) == 1
@@ -130,7 +131,7 @@ def at_another_time(r: Record, earlier: Sequence[Message]) -> Mismatch | None:
                     and not OTHER_MOMENT.search(known.text)
                 ):
                     times = r.times[0], known.times[0]
-                    found.append((shared, Mismatch(message.origin, known.text, *times)))
+                    found.append((shared, Mismatch(message.origin, i, known.text, *times)))
     return max(found, key=lambda f: f[0])[1] if found else None
 
 
@@ -162,13 +163,13 @@ def by_another_speaker(r: Record, earlier: Sequence[Message]) -> Mismatch | None
     speakers: set[str] = set()
     found: Mismatch | None = None
     said_by = ""
-    for message in earlier:
+    for i, message in enumerate(earlier):
         if message.origin in (Origin.MODEL, Origin.OUTSIDE):
             continue
         for name, line in _spoken_lines(message):
             speakers.add(name)
             if wanted in _letters(line):
-                said_by, found = name, Mismatch(message.origin, line)
+                said_by, found = name, Mismatch(message.origin, i, line)
     named = {name for name in speakers if _credits(r.text, name, quotes[0])}
     return found if named and said_by and said_by not in named else None
 

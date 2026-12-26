@@ -30,8 +30,10 @@ from quaranturn.lexicon import (
     MONTHS,
     PREPOSITIONS,
     PRONOUNS,
+    STATES,
     WEEKDAYS,
 )
+from quaranturn.proposals import ADDRESS, goes_along, picks, proposals, reports_change
 from quaranturn.structured import read_data, strip_log_prefix, table_row
 from quaranturn.text import MAX_TEXT, lower, pieces, segments, sentences
 from quaranturn.types import SAID, Finding, Gone, Message, Origin, Review, Statement, Verdict
@@ -51,6 +53,7 @@ from quaranturn.wording import (
 )
 
 MAX_TYPED = 1500  # a longer user message is probably a pasted document
+MAX_ANSWER = 60  # "make it half past eight", while a longer message has numbers in it anyway
 MAX_CONFLICTS = 2  # more in one reply means that it was asked to rework the whole list
 
 # "kubectl get deploy -n staging": the output is about staging, even if it doesn't say so.
@@ -357,6 +360,7 @@ def review(
                 later.add(s)
 
     findings: list[Finding] = []
+    slips: set[tuple[int, int, int]] = set()  # message, part and start of the sentence
     mistakes: dict[object, Finding] = {}  # contradicted statements nobody has taken up since
     announced: list[Statement] = []
     spoken = [
@@ -384,7 +388,9 @@ def review(
             for key in [k for k, f in mistakes.items() if _brings_up(message, f.wrong)]:
                 del mistakes[key]
             continue
-        conflicts = [f for s in located[i] if (f := _judge(s, earlier, later, announced, messages))]
+        conflicts = [
+            f for s in located[i] if (f := _judge(s, earlier, later, announced, messages, slips))
+        ]
         conflicts = [
             f for f in conflicts if _is_slip(f, conflicts) and not _came_up(f, gone, pinned)
         ]
@@ -400,7 +406,7 @@ def review(
         if gone:  # it may have been confirmed or done there
             unseen = [f for f in unseen if f.verdict is Verdict.CONTRADICTION or f.id in gone.found]
         conflicts += unseen
-        conflicts += _mismatched(i, message, messages[:i])
+        conflicts += _mismatched(i, message, messages)
         flagged = {(f.part, f.start) for f in conflicts}
         reworded = _reworded(i, message, numbers_given, messages, flagged, used)
         conflicts += [f for f in reworded if not _came_up(f, gone, pinned)]
@@ -412,10 +418,11 @@ def review(
                 if key not in mistakes and not any(_brings_up(m, f.wrong) for m in between):
                     mistakes[key] = f
         flagged = {(f.part, f.start) for f in conflicts}
-        repeated = _repeated(i, message, list(mistakes.values()), flagged)
+        repeated = _repeated(i, message, list(mistakes.values()), flagged, messages)
         findings += conflicts + [f for f in repeated if f.id not in ignore]
         announced += [s for s in located[i] if s.claim.mood is Mood.CHANGE]
         flagged |= {(f.part, f.start) for f in repeated}
+        slips |= {(i, part, start) for part, start in flagged}
         for part, text in enumerate(message.texts):
             used |= {n.digits: i for n in numbers(text) if (part, n.start) not in flagged}
         for text in message.texts:
@@ -516,11 +523,13 @@ def _locate(index: int, message: Message) -> list[Statement]:
 
 def _judge(
     s: Statement, earlier: _Authority, later: _Authority, announced: list[Statement],
-    messages: Sequence[Message],
+    messages: Sequence[Message], slips: Container[tuple[int, int, int]],
 ) -> Finding | None:  # fmt: skip
     claim = s.claim
     if claim.mood in (Mood.PAST, Mood.REQUEST) or s.code:
         return None
+    if claim.negated and _CANNOT.search(s.text):
+        return None  # "you can't use records in Java 11" does not deny that they have Java 11
     known = [
         (k, a) for k, a in earlier.about(claim) if a.claim.mood not in (Mood.PAST, Mood.TENTATIVE)
     ]
@@ -533,20 +542,30 @@ def _judge(
         return None
     if _is_another_case(s.text, against.text, claim.value):
         return None
+    if _is_advice(s.text[: _place(0, s.text, claim.value)], against.text):
+        return None
     if any(agrees(a.claim, claim) for _, a in later.about(claim) if a.message > s.message):
         return None
     if any(relation(a.claim, claim) and agrees(a.claim, claim) and a.message > against.message
            for a in announced):  # fmt: skip
         return None
-    if _states(against.text, claim.value):
+    if _states(_NOT_THIS.sub("", against.text), claim.value):
         return None  # "the area is 0.74% (the total area is 100%)" has both
+    others = [m.value for m in find_values(s.text) if m.value.kind == claim.value.kind]
+    if any(
+        _uses(m, other)
+        for other in others
+        if not same_value(other, claim.value)
+        for m in messages[against.message + 1 : s.message]
+    ):
+        return None  # "it weighs 5.2 kg now, and the limit is 10 kg"
     rate, other = _rate(s.text, claim.value), _rate(against.text, against.claim.value)
     if rate and rate != other:
         return None  # 900 euros a month, 10,800 euros a year
     if _disputes(messages[s.message].texts[s.part], s.text, against.claim.value):
         return None
     done = _enacted(claim.value, messages, against.message, s.message)
-    if done or (done is None and _is_explained(s, against, messages)):
+    if done or (done is None and _is_explained(s, against, messages, slips)):
         return None
     return Finding(
         Verdict.CONTRADICTION, s.message, s.part, s.start, s.end, s.text,
@@ -555,6 +574,31 @@ def _judge(
     )  # fmt: skip
 
 
+_ADVISES = re.compile(  # right in front of the value, but not "this should run on Python 2.7"
+    r"\b(?:(?:should|ought to|(?:better|best|easier|easiest) to) (?:be|have|keep|take|use|get)\b"
+    r"|(?:(?:i|you|we)['’]d|would) \w+|most \w+s\b|usually\b)(?: \S+){0,4}\s*$"
+    r"|\b(?:needs?|requires?)(?: (?:to (?:be|have)|about|around|at least|an?))*\s*$"
+    r"|\b(?:an?|ones?|another|other)(?: \w+){0,2} (?:that|which)(?:['’]s| is| are| has| have)"
+    r"(?: \w+){0,2}\s*$",
+    re.IGNORECASE,
+)
+
+
+_NEEDS = re.compile(r"\b(?:should|ought to|needs?|requires?|must|ha(?:ve|s) to)\b", re.IGNORECASE)
+
+
+def _is_advice(before: str, known: str) -> bool:
+    """ "You should keep the logs for" 30 days: that is no mistake about the 7 days of now."""
+    return bool(_ADVISES.search(before)) and not _NEEDS.search(known)
+
+
+_CANNOT = re.compile(
+    r"\b(?:can(?:['’]t|not| not)|doesn['’]t support|does not support)\b", re.IGNORECASE
+)
+_NOT_THIS = re.compile(  # "it's 8123, not 8080", but "it doesn't open until 10:00" gives the 10:00
+    r"(?<!why )\b(?:not|no longer|nicht|pas|não|non|не)\s+[$€£₺]?\d[\d.,:]*|\d[\d.,:]*\s+değil\b",
+    re.IGNORECASE,
+)
 _PLACE = re.compile(r"\b(?:in|at|from|near) ((?-i:[A-Z][\w'-]+)(?: (?-i:[A-Z][\w'-]+))*)", re.I)
 
 
@@ -578,52 +622,196 @@ _FRONTED = re.compile(
 )  # fmt: skip
 
 
-def _is_explained(s: Statement, against: Statement, messages: Sequence[Message]) -> bool:
+def _is_explained(
+    s: Statement, against: Statement, messages: Sequence[Message],
+    slips: Container[tuple[int, int, int]],
+) -> bool:  # fmt: skip
     """Did somebody change the value since, or does it follow from other numbers?"""
-    since = messages[against.message + 1 : s.message]
-    value = s.claim.value
-    if _changed_since(value, since) or _agreed_to(value, since):
+    value, place = s.claim.value, (s.part, _place(s.start, s.text, s.claim.value))
+    if _is_new(value, s.claim.about, messages, against.message, s.message, place):
+        return True
+    if _taken_up(value, s.text, messages, against.message, s.message, slips):
         return True
     given = [m for m in messages[max(against.message, 0) : s.message] if m.origin in _ASKED]
     return _is_calculated(s.text, value, against.claim.value, given)
 
 
+_AMOUNT = re.compile(
+    r"\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|dozen|(?:thir|four|fif|six"
+    r"|seven|eigh|nine)teen|(?:twen|thir|for|fif|six|seven|eigh|nine)ty|hundred|thousand|half"
+    r"|quarter|noon|midnight|doubled?|twice|longer|shorter|earlier|later|plus|minus|extend\w*"
+    r"|(?:next|another|following|previous|one more|an?) (?:minute|hour|\w*day|week|month|year)"
+    r"|(?:minute|hour|day|week|month|year)s? (?:after|before|more|less)|\d+ (?:more|less))\b"
+    r"|(?<!\S)[+-]\d",
+    re.IGNORECASE,
+)
+
+
+def _in_words(value: Value, text: str) -> bool:
+    """ "At nine", "a hundred more", "the day after": it may be this value, so it counts."""
+    if value.kind in ("name", "flag", "version", *_FREE, "path"):
+        return False
+    return len(text) <= MAX_ANSWER and bool(_AMOUNT.search(text))
+
+
+_IT = re.compile(r"\b(?:it|this|that)\b", re.IGNORECASE)
 _MOVED = re.compile(
     r"\b(?:later|earlier|postpon\w*|delay\w*|push\w*|mov(?:e|ed|ing)|resched\w*|shift\w*)\b", re.I
 )
 
 
-def _agreed_to(value: Value, messages: Sequence[Message]) -> bool:
-    """ "Shall we raise it to 700 euros?" - "ok" """
-    for offer, answer in itertools.pairwise(messages):
-        if offer.origin is not Origin.MODEL or answer.origin is not Origin.USER:
-            continue
-        if assents("\n".join(answer.texts)):
-            asked = [s.text for t in offer.texts for s in sentences(t) if s.text.endswith("?")]
+def _is_new(
+    value: Value, about: Iterable[str], messages: Sequence[Message],
+    after: int, index: int, place: tuple[int, int],
+) -> bool:  # fmt: skip
+    """Did the user change it to this since, or go along with a change?"""
+    return _changed_since(value, messages[after + 1 : index]) or _agreed_to(
+        value, about, messages, after, index, place
+    )
+
+
+def _agreed_to(
+    value: Value, about: Iterable[str], messages: Sequence[Message],
+    after: int, index: int, place: tuple[int, int],
+) -> bool:  # fmt: skip
+    """Has the assistant proposed this since, and the user has not turned it down?
+
+    What follows from a proposal in the same reply does not have to wait for an answer.
+    """
+    for i, answer in _not_refused(messages, after, index + 1):
+        texts = messages[i].texts
+        for part, text in enumerate(texts):
+            if any(
+                p.gives(value) and p.concerns(about) and (i < index or (part, p.start) <= place)
+                for p in proposals(text)
+            ):
+                return True
+        if assents(answer):  # "Shall we raise it to 700 euros?" - "ok"
+            asked = [s.text for text in texts for s in sentences(text) if s.text.endswith("?")]
             if any(_mentions(question, value) for question in asked):
                 return True
+        if picks(answer) and any(_mentions(text, value) for text in texts):
+            return True
     return False
 
 
-def _changed_since(value: Value, messages: Sequence[Message]) -> bool:
+_BY_NOW = re.compile(
+    r"\b(?:now|then|new|instead|from now on|jetzt|nun|dann|neue[nrs]?|maintenant|désormais|alors"
+    r"|nouve\w+|ahora|entonces|nuev[oa]s?|agora|então|nov[oa]s?|теперь|тогда|нов\w+|artık|şimdi"
+    r"|o zaman|yeni)\b",
+    re.IGNORECASE,
+)
+
+
+def _taken_up(
+    value: Value, sentence: str, messages: Sequence[Message], after: int, index: int,
+    slips: Container[tuple[int, int, int]],
+) -> bool:  # fmt: skip
+    """Has the assistant brought it up in any way since, and the user has not turned it down?
+
+    That is enough for "the timeout is 60 seconds now", and after "done" for any other sentence.
+    """
+    by_now = bool(_BY_NOW.search(sentence))
+    return any(
+        _names(s.text, value) and (i, part, s.start) not in slips
+        for i, answer in _not_refused(messages, after, index)
+        if answer and (by_now or (value.kind != "name" and reports_change(answer)))
+        for part, text in enumerate(messages[i].texts)
+        for s in sentences(text)
+    )
+
+
+_FORMER = re.compile(  # "I've changed it from 8080 to 8123"
+    r"\b(?:from|instead of|not|no longer|old|previous(?:ly)?|formerly|was|were)\s(?:\S+\s){0,2}$",
+    re.IGNORECASE,
+)
+
+
+def _names(sentence: str, value: Value) -> bool:
+    """Does the assistant bring up the value here, and not as the one that was replaced?"""
+    sentence = ADDRESS.sub("", sentence)
+    if value.kind == "flag" or not (_mentions(sentence, value) or is_named(value.text, sentence)):
+        return False
+    return not _FORMER.search(sentence[: _place(0, sentence, value)])
+
+
+def _place(start: int, sentence: str, value: Value) -> int:
+    return start + max(lower(sentence).find(lower(value.text)), 0)
+
+
+def _not_refused(messages: Sequence[Message], after: int, before: int) -> Iterator[tuple[int, str]]:
+    """The replies of the assistant that the user has not objected to, each with the answer."""
+    answer, agrees, open_ = "", True, True  # silence counts as a yes
+    for i in range(before - 1, max(after, -1), -1):
+        message = messages[i]
+        if message.origin is Origin.USER:
+            answer = "\n".join(message.texts)
+            said = goes_along(answer)
+            if said is not None:
+                agrees, open_ = said, False
+            elif open_:
+                agrees = False  # "are you sure?" was the last thing they said
+        elif message.origin is Origin.MODEL and agrees:
+            yield i, answer
+
+
+def _changed_since(
+    value: Value, messages: Sequence[Message], event: frozenset[str] = frozenset()
+) -> bool:
     """ "Oops, I meant the 13th", "wow, 80 ms", "make it an hour later" """
+    moves = value.kind in ("date", "time")
     for m in messages:
-        if _brings_up(m, value):
+        if _uses(m, value):
             return True
         if m.origin is Origin.USER:
-            if any(_is_given(value, text) for text in m.texts):
+            if moves and any(_moves(text, event) for text in m.texts):
                 return True
-            if value.kind in ("date", "time") and any(_MOVED.search(text) for text in m.texts):
+            if not event and any(_in_words(value, text) for text in m.texts):
                 return True
     return False
+
+
+def _uses(message: Message, value: Value) -> bool:
+    """Has the user or a tool given this value?"""
+    if message.origin is Origin.USER and any(_is_given(value, text) for text in message.texts):
+        return True
+    return _brings_up(message, value)
+
+
+def _moves(text: str, event: frozenset[str]) -> bool:
+    """ "I moved to Berlin last year" has nothing to do with the `event`."""
+    return any(
+        _MOVED.search(s.text) and (not event or _IT.search(s.text) or bool(event & keys(s.text)))
+        for s in sentences(text)
+    )
 
 
 def _is_given(value: Value, text: str) -> bool:
     """Has the user typed the value? "It's 8123, not 8080" gives one of the two."""
+    if value.kind == "flag":
+        return value.key in _states_in(text)
     digits = {n.digits for n in numbers(value.text)}
     if not digits:
-        return value.kind != "flag" and is_named(value.text, text)
+        return is_named(value.text, text)
     return digits <= mentioned(without_denied(text))
+
+
+_STATE = re.compile(  # "on", "up", "open" and "free" say nothing on their own
+    r"(?P<no>\b(?:not|no longer|never)\s|n['’]t\s)?"
+    r"\b(?:(?:turn|switch)\w*\s(?:\S+\s){0,3}?(?P<on>on)"
+    rf"|(?P<state>{'|'.join(sorted(STATES.keys() - {'on', 'up', 'open', 'free'}))}))\b(?!-)",
+    re.IGNORECASE,
+)
+
+
+@remember
+def _states_in(text: str) -> frozenset[tuple[str, bool]]:
+    """ "Sorry, it's private", "I turned it off" """
+    found = set()
+    for m in _STATE.finditer(text):
+        group, truth = STATES[(m["on"] or m["state"]).lower()]
+        found.add((group, truth is not bool(m["no"])))
+    return frozenset(found)
 
 
 _TIMES = {"doubl": 2.0, "twice": 2.0, "half": 0.5, "halv": 0.5, "tripl": 3.0}
@@ -798,6 +986,9 @@ def _outdated(
                     continue
                 if _enacted(old.claim.value, messages, new.message, index):
                     continue
+                place = (part, _place(s.start, s.text, old.claim.value))
+                if _is_new(old.claim.value, new.claim.about, messages, new.message, index, place):
+                    continue
                 reason = f"replaced by a newer statement, {SAID[new.origin]}: {new.text}"
                 yield Finding(
                     Verdict.CONTRADICTION, index, part, s.start, s.end, s.text, reason, None, new,
@@ -806,8 +997,9 @@ def _outdated(
                 break
 
 
-def _mismatched(index: int, message: Message, earlier: Sequence[Message]) -> Iterable[Finding]:
+def _mismatched(index: int, message: Message, messages: Sequence[Message]) -> Iterable[Finding]:
     """The same event at another time, the same quote from another person, and the like."""
+    earlier = messages[:index]
     for part, text in enumerate(message.texts):
         records = events.records(text, Origin.MODEL)
         for r in records:
@@ -816,6 +1008,13 @@ def _mismatched(index: int, message: Message, earlier: Sequence[Message]) -> Ite
             if events.is_one_of_several(r, records):
                 continue
             other = events.at_another_time(r, earlier) or events.by_another_speaker(r, earlier)
+            if other and other.wrong:
+                place = (part, _place(r.start, r.text, other.wrong))
+                since = messages[other.message + 1 : index]
+                if _changed_since(other.wrong, since, r.words):
+                    continue
+                if _agreed_to(other.wrong, r.words, messages, other.message, index, place):
+                    continue
             if other:
                 yield Finding(
                     Verdict.CONTRADICTION, index, part, r.start, r.end, r.text,
@@ -841,6 +1040,8 @@ def _reworded(
                 continue
             if _is_another_case(n.sentence, said.sentence, wrong):
                 continue
+            if _is_advice(n.sentence[: n.at], said.sentence):
+                continue
             if wrong.kind == "time" and events.OTHER_MOMENT.search(n.sentence):
                 continue  # "the choir arrives at 4 pm" for a concert at 5
             if any(_brings_up(m, wrong) or _repeats(m, n) for m in messages[given.message + 1 :]):
@@ -851,6 +1052,8 @@ def _reworded(
                 continue  # "6,000 steps next week, 7,000 the week after"
             since = [m for m in messages[max(given.message, 0) : index] if m.origin in _ASKED]
             if _is_calculated(n.sentence, wrong, right, since):
+                continue
+            if _is_new(wrong, n.near, messages, given.message, index, (part, n.start + n.at)):
                 continue
             about = n.near & said.words
             yield Finding(
@@ -880,13 +1083,15 @@ def _bare(n: Number) -> Value:
 
 
 def _repeated(
-    index: int, message: Message, mistakes: Sequence[Finding], flagged: set[tuple[int, int]]
-) -> list[Finding]:
+    index: int, message: Message, mistakes: Sequence[Finding], flagged: set[tuple[int, int]],
+    messages: Sequence[Message],
+) -> list[Finding]:  # fmt: skip
     """Sentences that carry a value on after it turned out to be wrong."""
     found: list[Finding] = []
     for f in mistakes:
         assert f.statement and f.against and f.wrong and f.right
-        about = keys(" ".join(f.statement.claim.about))
+        thing, since = f.statement.claim.about, f.against.message
+        about = keys(" ".join(thing))
         for part, text in enumerate(message.texts):
             if not _mentions(text, f.wrong):
                 continue
@@ -898,6 +1103,9 @@ def _repeated(
                 named = f.wrong.kind == "name" or bool(about & keys(s.text))
                 known = _distinctive(f.wrong)
                 if not (named and known if f.statement.claim.bare else named or known):
+                    continue
+                place = (part, _place(s.start, s.text, f.wrong))
+                if _agreed_to(f.wrong, thing, messages, since, index, place):
                     continue
                 flagged.add((part, s.start))
                 found.append(Finding(

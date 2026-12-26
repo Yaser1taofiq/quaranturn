@@ -447,6 +447,7 @@ HYPOTHETICAL = (
     "if the", "if it", "unless", "once you", "once the", "would", "should you", "alternatively",
     "try ",
 )  # fmt: skip
+OTHERS = ("many people", "most people", "some people", "other people")
 # The speaker takes an earlier statement back.
 RETRACTIONS = (
     "i was wrong", "was incorrect", "was wrong", "is incorrect", "is wrong", "were wrong",

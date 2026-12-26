@@ -60,7 +60,9 @@ _CONCLUDES = re.compile(
     r"|\b(?:approximately equal|calculated|we (?:get|have|find|obtain)|predicted|estimated)\b",
     re.IGNORECASE,
 )
-_IMPERSONAL = re.compile(r"\W*it\b[^\d]*\d\S*(?:\s\w+)?\sto\s\w", re.IGNORECASE)  # "it costs 90 to"
+_IMPERSONAL = re.compile(  # "it costs 90 to", "many people run theirs on port 9090"
+    r"\W*(?:it\b[^\d]*\d\S*(?:\s\w+)?\sto\s\w|(?:many|most|some|other) people\b)", re.IGNORECASE
+)
 _THAN = re.compile(  # "5 meters more than", "3 years ago", "250 euros per person"
     r"\s?-?[^\W\d]*\s+(more|less|fewer|greater|longer|shorter|higher|lower|older|younger|later"
     r"|earlier|before|after|ago|per|pro|par)\b",
@@ -104,6 +106,19 @@ _SUGGESTS = re.compile(
     r"\b(?:would|could|might|maybe|perhaps|suggest\w*|recommend\w*|let's|würde\w*|könnte\w*"
     r"|vielleicht|empfehl\w*|pourrai\w*|peut-être|recommand\w*|podría\w*|quizás?|recom\w*"
     r"|poderia\w*|talvez|мог\w*|может|рекоменд\w*|belki|öner\w*)\b",
+    re.IGNORECASE,
+)
+# "Ändern Sie den Port auf 9090", "Portu 9090 yapın". For English see `proposals`.
+_CHANGES = re.compile(
+    r"\b(?:(?:ver)?änder[ens]\w*|umstellen|(?:setzen|stellen|lassen) sie|verschieb\w*|senken"
+    r"|starten sie|chang(?:ez|er|erais)|pass(?:e|ez|er) l[ea] \w+ (?:à|en|sur)"
+    r"|(?<!vous )mett(?:ez|re)|déplacez|réduisez|lancez|lancer|faites tourner"
+    r"|cambi(?:[ae]|ar|aría|amos)|mueva|mover (?:el|la|su|tu)|ponga|poner|reduzca|reducir|ejecute"
+    r"|inici(?:e|ar)"
+    r"|mud(?:e|ar|aria)|alter(?:e|ar|aria)|coloque|colocar|reduz(?:a|ir)|execute seu"
+    r"|измени(?:те|ть)|поменя(?:йте|ть|л|ем)|перенес(?:ите|ти)|поставь?(?:те|ить)|запусти(?:те|ть)"
+    r"|(?:değiştir|çevir|çalıştır|taşı|düşür)(?:[iıuü]n(?:[iıuü]z)?|y[ıi]n(?:[ıi]z)?|elim|alım|yalım"
+    r"|y?[ea]bilir\w*|me[ny]i\w*|ma[ny]ı\w*)?|\d\S*\s(?:olarak\s)?yap\w+)\b",
     re.IGNORECASE,
 )
 _ASIDE = re.compile(  # a condition, the past or an example
@@ -391,10 +406,13 @@ class Numbers:
         reply = numbers(text)
         said = {n.key for n in reply}
         found: list[tuple[Number, Given]] = []
+        proposed: set[str] = set()
         for n in reply:
             if n.loose:
                 continue
-            if _is_proposal(n) or _is_new(n) or _CODE.search(n.sentence):
+            if _is_change(n):
+                proposed.add(n.digits)
+            if n.digits in proposed or _is_proposal(n) or _is_new(n) or _CODE.search(n.sentence):
                 continue
             this = _given(n, -1, Origin.MODEL)
             best = self._best(this, said)
@@ -474,12 +492,24 @@ def is_quoted(sentence: str, at: int) -> bool:
     return bool(_CITES.search(sentence, 0, at))
 
 
+def _is_change(n: Number) -> bool:
+    """ "Portu 9090 yapın", but not "mettez nginx devant, votre serveur utilise le port 9090"."""
+    start = max((m.end() for m in _PART_END.finditer(n.sentence, 0, n.at)), default=0)
+    end = _PART_END.search(n.sentence, n.at)
+    return bool(_CHANGES.search(n.sentence[start : end.start() if end else len(n.sentence)]))
+
+
+_PART_END = re.compile(r"[,;:]\s")
+
+
 def _is_proposal(n: Number) -> bool:
     """Is it the number of something new, and not said of what there is?"""
     s = n.sentence
     if _ASIDE.search(s, 0, n.at) or is_quoted(s, n.at):
         return True  # "if you move it to port 9090", "it used to run on port 9090"
-    return bool(_ASKS.search(s) or _NEW_STATE.search(s) or _SUGGESTS.search(s, 0, n.at))
+    if _is_change(n) or _SUGGESTS.search(s, 0, n.at):
+        return True
+    return bool(_ASKS.search(s) or _NEW_STATE.search(s))
 
 
 def _is_new(n: Number) -> bool:

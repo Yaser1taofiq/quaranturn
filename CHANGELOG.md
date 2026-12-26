@@ -9,6 +9,7 @@ Rewritten from scratch. Settings, commands, the library interface and the databa
 - Notices changed numbers in every language that puts spaces between words.
 - Also finds references to confirmations that nobody gave, reports of work that nobody did, and later replies that build on an earlier mistake.
 - Corrects the wrong value if possible instead of removing the whole reply.
+- Goes along when you change your mind, or when you do not turn down a change that the model has suggested.
 - Supports the APIs of Ollama and Anthropic and OpenAI's responses in addition to chat completions. All other requests pass through.
 - Recognises tool calls and results that an agent writes into plain text.
 - Does not use the output of web tools as evidence. The setting `untrusted_tools` adds more tools to that list.
