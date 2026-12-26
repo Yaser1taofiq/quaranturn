@@ -78,6 +78,12 @@ The connection is not encrypted. Put a reverse proxy with TLS in front of it if 
 
 If the model server is on another machine, the usual variables `HTTP_PROXY`, `HTTPS_PROXY` and `NO_PROXY` apply to the way there.
 
+## Docker
+
+A program in a container, such as Open WebUI, reaches the proxy at `http://host.docker.internal:8400`. With Docker Desktop on macOS and Windows that works without any settings.
+
+On Linux, a container cannot connect to programs that only listen on `127.0.0.1`. The easiest way is to start it with `--network=host` and to use `http://127.0.0.1:8400` in it. Otherwise let Quaranturn listen on another address, as described above.
+
 ## Sessions
 
 A chat is recognised by its messages. Two chats can be mixed up if they begin with the same question and the same long answer. If several people share one proxy, it is safer to give every chat a name. A client can do that with the request header `x-quaranturn-session`.
